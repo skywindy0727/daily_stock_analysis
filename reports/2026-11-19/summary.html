@@ -1,253 +1,223 @@
-
-        <!DOCTYPE html>
-        <html>
-        <head>
-            <meta charset="utf-8">
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>🎯 2026-11-19 决策仪表盘</title>
-            <style>
-                
-            body {
-                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-                line-height: 1.5;
-                color: #24292e;
-                font-size: 14px;
-                padding: 15px;
-                max-width: 900px;
-                margin: 0 auto;
-            }
-            h1 {
-                font-size: 20px;
-                border-bottom: 1px solid #eaecef;
-                padding-bottom: 0.3em;
-                margin-top: 1.2em;
-                margin-bottom: 0.8em;
-                color: #0366d6;
-            }
-            h2 {
-                font-size: 18px;
-                border-bottom: 1px solid #eaecef;
-                padding-bottom: 0.3em;
-                margin-top: 1.0em;
-                margin-bottom: 0.6em;
-            }
-            h3 {
-                font-size: 16px;
-                margin-top: 0.8em;
-                margin-bottom: 0.4em;
-            }
-            p {
-                margin-top: 0;
-                margin-bottom: 8px;
-            }
-            table {
-                border-collapse: collapse;
-                width: 100%;
-                margin: 12px 0;
-                display: block;
-                overflow-x: auto;
-                font-size: 13px;
-            }
-            th, td {
-                border: 1px solid #dfe2e5;
-                padding: 6px 10px;
-                text-align: left;
-            }
-            th {
-                background-color: #f6f8fa;
-                font-weight: 600;
-            }
-            tr:nth-child(2n) {
-                background-color: #f8f8f8;
-            }
-            tr:hover {
-                background-color: #f1f8ff;
-            }
-            blockquote {
-                color: #6a737d;
-                border-left: 0.25em solid #dfe2e5;
-                padding: 0 1em;
-                margin: 0 0 10px 0;
-            }
-            code {
-                padding: 0.2em 0.4em;
-                margin: 0;
-                font-size: 85%;
-                background-color: rgba(27,31,35,0.05);
-                border-radius: 3px;
-                font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
-            }
-            pre {
-                padding: 12px;
-                overflow: auto;
-                line-height: 1.45;
-                background-color: #f6f8fa;
-                border-radius: 3px;
-                margin-bottom: 10px;
-            }
-            hr {
-                height: 0.25em;
-                padding: 0;
-                margin: 16px 0;
-                background-color: #e1e4e8;
-                border: 0;
-            }
-            ul, ol {
-                padding-left: 20px;
-                margin-bottom: 10px;
-            }
-            li {
-                margin: 2px 0;
-            }
-        
-            </style>
-        </head>
-        <body>
-<p><a href="../../index.html">← 全部报告</a></p>
-            <h1>🎯 2026-11-19 决策仪表盘</h1>
-
+<meta name="generator" content="dsa-report-site 2">
+<meta name="description" content="共分析 12 檔股票 | 🟢買入:0 🟡觀望:2 🔴賣出:10 市場狀態：美股 · 盤中">
+<title>🎯 2026-11-19 決策儀表板</title>
+<style>
+:root {
+  --bg: #f4f6f9; --card: #ffffff; --text: #1f2933; --muted: #66727f; --line: #e3e8ee;
+  --accent: #2563eb; --accent-soft: #e8f0fe; --head: #f7f9fb; --quote: #f1f5ff;
+  --hi: #15803d; --mid: #b7791f; --lo: #c53030;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f141a; --card: #171e26; --text: #e4e9ef; --muted: #98a4b3; --line: #2a333e;
+    --accent: #6ea8fe; --accent-soft: #1d2a3f; --head: #1c242e; --quote: #1a2433;
+    --hi: #4ade80; --mid: #f6c35b; --lo: #f87171;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei",
+    "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 16px; line-height: 1.75; letter-spacing: .01em;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topbar {
+  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px;
+  padding: 10px 16px; background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+.topbar .brand { font-weight: 600; font-size: 15px; color: var(--text); }
+.topbar .back { font-size: 15px; white-space: nowrap; }
+.topbar .spacer { flex: 1; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 16px 16px 40px; }
+.page-head { padding: 8px 2px 4px; }
+.page-head .meta { color: var(--muted); font-size: 14px; }
+.page-head h1 { margin: 4px 0 12px; font-size: 26px; line-height: 1.35; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.toc a {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px;
+  background: var(--accent-soft); color: var(--accent); font-weight: 500;
+}
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 18px 20px; margin: 0 0 16px; box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+  overflow-wrap: anywhere;
+}
+.card > :first-child { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+h2 { font-size: 21px; line-height: 1.4; margin: 1.2em 0 .6em; }
+h3 {
+  font-size: 17px; margin: 1.4em 0 .5em; padding-left: 10px; border-left: 4px solid var(--accent);
+  line-height: 1.4;
+}
+h4 { font-size: 16px; margin: 1.2em 0 .4em; }
+p { margin: 0 0 .8em; }
+ul, ol { margin: 0 0 .9em; padding-left: 1.4em; }
+li { margin: .25em 0; }
+li::marker { color: var(--muted); }
+strong { font-weight: 650; }
+blockquote {
+  margin: 0 0 1em; padding: 10px 14px; background: var(--quote); border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+}
+blockquote p:last-child { margin-bottom: 0; }
+em { color: var(--muted); font-style: normal; font-size: 14px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em;
+  background: var(--head); padding: .1em .35em; border-radius: 4px; }
+pre { background: var(--head); padding: 12px; border-radius: 10px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+img { max-width: 100%; height: auto; }
+.table-wrap {
+  overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 1em;
+  border: 1px solid var(--line); border-radius: 10px;
+}
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--head); font-weight: 600; white-space: nowrap; color: var(--muted); font-size: 14px; }
+tbody tr:last-child td { border-bottom: none; }
+td:first-child, th:first-child { position: sticky; left: 0; background: var(--card); }
+th:first-child { background: var(--head); }
+.stats {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 0 0 1em;
+}
+.stat { background: var(--head); border-radius: 10px; padding: 8px 12px; }
+.stat dt { font-size: 13px; color: var(--muted); }
+.stat dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.picks { list-style: none; padding: 0; margin: 0 0 1em; }
+.picks li { margin: 0; border-bottom: 1px solid var(--line); }
+.picks li:last-child { border-bottom: none; }
+.picks a {
+  display: grid; grid-template-columns: 1.6em 1fr auto auto; grid-template-areas: "icon name action score" "icon name trend score";
+  column-gap: 10px; align-items: center; padding: 10px 2px; color: var(--text);
+}
+.picks a:hover { text-decoration: none; background: var(--head); }
+.pick-icon { grid-area: icon; }
+.pick-name { grid-area: name; font-weight: 600; line-height: 1.4; }
+.pick-name small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; }
+.pick-action { grid-area: action; font-size: 14px; text-align: right; }
+.pick-trend { grid-area: trend; font-size: 13px; color: var(--muted); text-align: right; }
+.pick-score {
+  grid-area: score; min-width: 2.6em; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums;
+  border-radius: 8px; padding: 4px 6px; background: var(--head);
+}
+.pick-score.hi { color: var(--hi); } .pick-score.mid { color: var(--mid); } .pick-score.lo { color: var(--lo); }
+.foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 24px; }
+@media (max-width: 600px) {
+  body { font-size: 16px; line-height: 1.7; }
+  .wrap { padding: 12px 12px 32px; }
+  .card { padding: 14px 14px; border-radius: 12px; }
+  .page-head h1 { font-size: 22px; }
+  h2 { font-size: 19px; }
+  table { font-size: 14px; }
+  th, td { padding: 7px 10px; }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .stat { padding: 6px 10px; }
+  .stat dd { font-size: 15px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="back" href="../../index.html">← 全部報告</a><span class="spacer"></span><span class="brand">每日股票分析報告</span>
+</header>
+<main class="wrap">
+<div class="page-head"><div class="meta">2026-11-19（週四） · 每日彙總</div><h1>🎯 2026-11-19 決策儀表板</h1></div>
+<ul class="toc"><li><a href="#s-SPCX">SPCX</a></li><li><a href="#s-DAL">DAL</a></li><li><a href="#s-MSFT">MSFT</a></li><li><a href="#s-ONDA">ONDA</a></li><li><a href="#s-JPM">JPM</a></li><li><a href="#s-BAC">BAC</a></li><li><a href="#s-NVDA">NVDA</a></li><li><a href="#s-GOOGL">GOOGL</a></li><li><a href="#s-RKLB">RKLB</a></li><li><a href="#s-TSM">TSM</a></li><li><a href="#s-VOO">VOO</a></li><li><a href="#s-RXRX">RXRX</a></li></ul>
+<section class="card">
 <blockquote>
-  <p>共分析 <strong>12</strong> 只股票 | 🟢买入:0 🟡观望:2 🔴卖出:10<br />
-  市场状态：美股 · 盘中</p>
+  <p>共分析 <strong>12</strong> 檔股票 | 🟢買入:0 🟡觀望:2 🔴賣出:10<br />
+  市場狀態：美股 · 盤中</p>
 </blockquote>
 
-<h2>📊 分析结果摘要</h2>
+<h2>📊 分析結果摘要</h2>
 
-<p>⚪ <strong>Space Exploration Technologies(SPCX)</strong>: 观望 | 评分 42 | 震荡<br />
-🟠 <strong>Delta Air Lines, Inc.(DAL)</strong>: 减仓 | 评分 38 | 看空<br />
-🟠 <strong>Microsoft Corporation(MSFT)</strong>: 减仓 | 评分 35 | 看空<br />
-⚪ <strong>Onda Holdings（ONDA）(ONDA)</strong>: 观望 | 评分 32 | 震荡<br />
-🟠 <strong>JP Morgan Chase &amp; Co.(JPM)</strong>: 减仓 | 评分 32 | 看空<br />
-🟠 <strong>Bank of America Corporation(BAC)</strong>: 减仓 | 评分 32 | 看空<br />
-🟠 <strong>NVIDIA Corporation(NVDA)</strong>: 减仓 | 评分 28 | 看空<br />
-🟠 <strong>Alphabet Inc.(GOOGL)</strong>: 减仓 | 评分 28 | 看空<br />
-🟠 <strong>Rocket Lab Corporation(RKLB)</strong>: 减仓 | 评分 28 | 看空<br />
-🟠 <strong>Taiwan Semiconductor Manufactur(TSM)</strong>: 减仓 | 评分 28 | 强烈看空<br />
-🟠 <strong>Vanguard S&amp;P 500 ETF(VOO)</strong>: 减仓 | 评分 28 | 看空<br />
-🔴 <strong>Recursion Pharmaceuticals, Inc.(RXRX)</strong>: 卖出 | 评分 18 | 强烈看空</p>
+<ul class="picks"><li><a href="#s-SPCX"><span class="pick-icon">⚪</span><span class="pick-name">Space Exploration Technologies<small>SPCX</small></span><span class="pick-action">觀望</span><span class="pick-score mid" title="評分">42</span><span class="pick-trend">震盪</span></a></li><li><a href="#s-DAL"><span class="pick-icon">🟠</span><span class="pick-name">Delta Air Lines, Inc.<small>DAL</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">38</span><span class="pick-trend">看空</span></a></li><li><a href="#s-MSFT"><span class="pick-icon">🟠</span><span class="pick-name">Microsoft Corporation<small>MSFT</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">35</span><span class="pick-trend">看空</span></a></li><li><a href="#s-ONDA"><span class="pick-icon">⚪</span><span class="pick-name">Onda Holdings（ONDA）<small>ONDA</small></span><span class="pick-action">觀望</span><span class="pick-score lo" title="評分">32</span><span class="pick-trend">震盪</span></a></li><li><a href="#s-JPM"><span class="pick-icon">🟠</span><span class="pick-name">JP Morgan Chase &amp; Co.<small>JPM</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">32</span><span class="pick-trend">看空</span></a></li><li><a href="#s-BAC"><span class="pick-icon">🟠</span><span class="pick-name">Bank of America Corporation<small>BAC</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">32</span><span class="pick-trend">看空</span></a></li><li><a href="#s-NVDA"><span class="pick-icon">🟠</span><span class="pick-name">NVIDIA Corporation<small>NVDA</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">28</span><span class="pick-trend">看空</span></a></li><li><a href="#s-GOOGL"><span class="pick-icon">🟠</span><span class="pick-name">Alphabet Inc.<small>GOOGL</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">28</span><span class="pick-trend">看空</span></a></li><li><a href="#s-RKLB"><span class="pick-icon">🟠</span><span class="pick-name">Rocket Lab Corporation<small>RKLB</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">28</span><span class="pick-trend">看空</span></a></li><li><a href="#s-TSM"><span class="pick-icon">🟠</span><span class="pick-name">Taiwan Semiconductor Manufactur<small>TSM</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">28</span><span class="pick-trend">強烈看空</span></a></li><li><a href="#s-VOO"><span class="pick-icon">🟠</span><span class="pick-name">Vanguard S&amp;P 500 ETF<small>VOO</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">28</span><span class="pick-trend">看空</span></a></li><li><a href="#s-RXRX"><span class="pick-icon">🔴</span><span class="pick-name">Recursion Pharmaceuticals, Inc.<small>RXRX</small></span><span class="pick-action">賣出</span><span class="pick-score lo" title="評分">18</span><span class="pick-trend">強烈看空</span></a></li></ul>
+</section>
+<section class="card">
+<h2 id="s-SPCX">⚪ Space Exploration Technologies (SPCX)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>⚪ Space Exploration Technologies (SPCX)</h2>
+<p><strong>💭 輿情情緒</strong>: 大盤恐慌情緒升溫，個股當日大跌且新聞面數據缺失，市場情緒偏謹慎，短期看空傾向明顯。<br />
+<strong>📊 業績預期</strong>: 最近報告期（2026-09-30）淨利潤44.04億元，經營現金流96.31億元，顯示盈利品質尚可；但PE高達599.54倍，市場對其定價高度依賴未來成長預期，若成長預期受挫則估值風險極大。ROE資料缺失，無法全面評估資本回報效率。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 大盘恐慌情绪升温，个股当日大跌且新闻面数据缺失，市场情绪偏谨慎，短期看空倾向明显。<br />
-<strong>📊 业绩预期</strong>: 最近报告期（2026-09-30）净利润44.04亿元，经营现金流96.31亿元，显示盈利质量尚可；但PE高达599.54倍，市场对其定价高度依赖未来成长预期，若成长预期受挫则估值风险极大。ROE数据缺失，无法全面评估资本回报效率。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：大盘系统性回调压力——VIX恐慌指数单日暴升10.06%至27.03，进入高波动警戒区（25+），道指领跌1.65%，市场呈全面防御态势，个股承压。</li>
-<li>风险点2：当日大幅下跌-3.91%，开盘144.91元跌至盘中低点135.50元，跌破MA5/MA10/MA20三条均线，均线支撑全面失守，空头力量短期占优。</li>
-<li>风险点3：PE高达599.54，估值极度偏高，一旦市场风险偏好下降，高估值股票面临更大的杀估值压力。</li>
-<li>风险点4：行情数据为降级（fallback）状态，实时价格可信度受限；新闻与筹码数据均缺失，存在信息盲区风险。</li>
+<li>風險點1：大盤系統性回撥壓力——VIX恐慌指數單日暴升10.06%至27.03，進入高波動警戒區（25+），道指領跌1.65%，市場呈全面防禦態勢，個股承壓。</li>
+<li>風險點2：當日大幅下跌-3.91%，開盤144.91元跌至盤中低點135.50元，跌破MA5/MA10/MA20三條均線，均線支撐全面失守，空頭力量短期佔優。</li>
+<li>風險點3：PE高達599.54，估值極度偏高，一旦市場風險偏好下降，高估值股票面臨更大的殺估值壓力。</li>
+<li>風險點4：行情資料為降級（fallback）狀態，即時價格可信度受限；新聞與籌碼資料均缺失，存在資訊盲區風險。</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：乖离率MA5为-1.44%，处于安全范围内，理论上存在均值回归的技术性反弹条件。</li>
-<li>利好2：最近报告期（2026-09-30）营业收入145.75亿、净利润44.04亿、经营现金流96.31亿，基本面现金流较为强劲，具备一定基础支撑。</li>
+<li>利好1：乖離率MA5為-1.44%，處於安全範圍內，理論上存在均值迴歸的技術性反彈條件。</li>
+<li>利好2：最近報告期（2026-09-30）營業收入145.75億、淨利潤44.04億、經營現金流96.31億，基本面現金流較為強勁，具備一定基礎支撐。</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内无可用新闻数据，新闻数据源缺失，无法提供消息面参考。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，新聞資料來源缺失，無法提供訊息面參考。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>⚪ 观望</strong> | 震荡</p>
+<p><strong>⚪ 觀望</strong> | 震盪</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 均线缠绕趋势不明、大盘系统性回调压力下，当日大跌-3.91%尚未企稳，建议观望等待支撑确认。</p>
+  <p><strong>一句話決策</strong>: 均線纏繞趨勢不明、大盤系統性回撥壓力下，當日大跌-3.91%尚未企穩，建議觀望等待支撐確認。</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 不急</p>
+<p>⏰ <strong>時效性</strong>: 不急</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者：坚决不追跌，等待价格在MA20附近（约140.14元）或更低位置获得量缩企稳信号后再行评估，当前禁止建仓。</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：堅決不追跌，等待價格在MA20附近（約140.14元）或更低位置獲得量縮企穩訊號後再行評估，當前禁止建倉。</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者：密切关注是否跌破MA20（140.14元）；若今日收盘价有效跌破MA20，建议减仓至半仓或以下；若收盘守住MA5（139.91元）附近则可继续持有，但须设好止损。</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：密切關注是否跌破MA20（140.14元）；若今日收盤價有效跌破MA20，建議減倉至半倉或以下；若收盤守住MA5（139.91元）附近則可繼續持有，但須設好止損。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>137.90</dd></div><div class="stat"><dt>昨收</dt><dd>143.50</dd></div><div class="stat"><dt>開盤</dt><dd>144.91</dd></div><div class="stat"><dt>最高</dt><dd>147.29</dd></div><div class="stat"><dt>最低</dt><dd>135.50</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-3.91%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-5.60</dd></div><div class="stat"><dt>振幅</dt><dd>8.22%</dd></div><div class="stat"><dt>成交量</dt><dd>8746.19 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>137.90</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 弱勢多頭纏繞：MA5（139.91）&gt; MA10（139.87），但MA10（139.87）≤ MA20（140.14），三線高度粘合，不滿足標準多頭排列條件，趨勢方向不明確。 | 多頭排列: ❌ 否 | 趨勢強度: 42/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>137.90</td>
-  <td>143.50</td>
-  <td>144.91</td>
-  <td>147.29</td>
-  <td>135.50</td>
-  <td>-3.91%</td>
-  <td>-5.60</td>
-  <td>8.22%</td>
-  <td>8746.19 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>137.90</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 弱势多头缠绕：MA5（139.91）&gt; MA10（139.87），但MA10（139.87）≤ MA20（140.14），三线高度粘合，不满足标准多头排列条件，趋势方向不明确。 | 多头排列: ❌ 否 | 趋势强度: 42/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>137.895</td>
 </tr>
 <tr>
@@ -263,303 +233,199 @@
   <td>140.136</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-1.44% 安全</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>135.5</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>144.91</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (平量) | 换手率 None%<br />
-💡 <em>量比数据缺失，无法精确判断；成交量较昨日约1.02倍，量能基本持平，但在价格大跌-3.91%背景下未见明显缩量，抛压尚未充分释放，不构成缩量回调的健康信号。</em></p>
+<p><strong>成交量</strong>: 量比 None (平量) | 換手率 None%<br />
+💡 <em>量比資料缺失，無法精確判斷；成交量較昨日約1.02倍，量能基本持平，但在價格大跌-3.91%背景下未見明顯縮量，拋壓尚未充分釋放，不構成縮量回調的健康訊號。</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>观察</td>
-  <td>2026-11-19 15:30 ET（收盘前30分钟）及16:00 ET收盘后复盘</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>觀察</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19 15:30 ET（收盤前30分鐘）及16:00 ET收盤後復盤</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：收盘前30分钟（约14:30 ET后）是否出现价格回升至MA5（139.91元）上方并伴随成交量收缩——若满足，可纳入次日建仓候选。</li>
-<li>观察条件2：收盘价是否有效跌破MA20（140.14元）并向下延伸——若收盘价低于138.00元，趋势进一步走弱，持仓者应考虑减仓。</li>
+<li>觀察條件1：收盤前30分鐘（約14:30 ET後）是否出現價格回升至MA5（139.91元）上方並伴隨成交量收縮——若滿足，可納入次日建倉候選。</li>
+<li>觀察條件2：收盤價是否有效跌破MA20（140.14元）並向下延伸——若收盤價低於138.00元，趨勢進一步走弱，持倉者應考慮減倉。</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情数据为fallback降级状态，技术数据partial（盘中实时叠加），筹码数据和新闻数据均缺失，综合数据质量受限（75/100），盘中结论置信度为低；当前价格为盘中估算值，收盘前不宜作为最终决策依据。</p>
+<p><strong>置信度理由</strong>: 行情資料為fallback降級狀態，技術資料partial（盤中即時疊加），籌碼資料和新聞資料均缺失，綜合資料品質受限（75/100），盤中結論置信度為低；當前價格為盤中估算值，收盤前不宜作為最終決策依據。</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据降级（fallback），实时价格137.895元为估算值，非精确实时报价，存在偏差风险。</li>
-<li>技术数据partial（intraday<em>realtime</em>overlay），均线数值基于最新可用日线（2026-11-18）叠加盘中估算，今日K线尚未完成，技术判断存在不确定性。</li>
-<li>筹码分布数据缺失（missing），无法评估获利比例、平均成本及筹码集中度。</li>
-<li>新闻数据缺失（missing），消息面存在信息盲区，无法排除未知重大利空事件。</li>
+<li>行情資料降級（fallback），即時價格137.895元為估算值，非精確即時報價，存在偏差風險。</li>
+<li>技術資料partial（intraday<em>realtime</em>overlay），均線數值基於最新可用日線（2026-11-18）疊加盤中估算，今日K線尚未完成，技術判斷存在不確定性。</li>
+<li>籌碼分佈資料缺失（missing），無法評估獲利比例、平均成本及籌碼集中度。</li>
+<li>新聞資料缺失（missing），訊息面存在資訊盲區，無法排除未知重大利空事件。</li>
 <li>quote: fallback</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>139.50元附近（MA5下方缩量企稳确认后，需量能配合收缩）</td>
+  <td>🎯 理想買入點</td>
+  <td>139.50元附近（MA5下方縮量企穩確認後，需量能配合收縮）</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>139.00元附近（MA10附近，需观察收盘能否守住）</td>
+  <td>🔵 次優買入點</td>
+  <td>139.00元附近（MA10附近，需觀察收盤能否守住）</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>134.50元（跌破今日低点135.50元下方约1%，或跌破MA20后持续下行）</td>
+  <td>🛑 止損位</td>
+  <td>134.50元（跌破今日低點135.50元下方約1%，或跌破MA20後持續下行）</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>147.29元（今日最高价/近期压力位）</td>
+  <td>🎊 目標位</td>
+  <td>147.29元（今日最高價/近期壓力位）</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：0成（当前不建仓，观望为主）</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：0成（當前不建倉，觀望為主）</p>
 
 <ul>
-<li>建仓策略: 待价格收盘企稳于MA5（139.91元）上方，且次日出现缩量阳线确认支撑后，可考虑首仓3成试探性介入；若跌破MA20则等待更低位置重新评估。</li>
-<li>风控策略: 当前大盘VIX高企，系统性风险未消，个股止损严格执行，单次亏损不超过总资金2%；仓位控制优先于收益追求。</li>
+<li>建倉策略: 待價格收盤企穩於MA5（139.91元）上方，且次日出現縮量陽線確認支撐後，可考慮首倉3成試探性介入；若跌破MA20則等待更低位置重新評估。</li>
+<li>風控策略: 當前大盤VIX高企，系統性風險未消，個股止損嚴格執行，單次虧損不超過總資金2%；倉位控制優先於收益追求。</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——MA5(139.91)&gt;MA10(139.87)，但MA10(139.87)≤MA20(140.14)，不满足标准MA5>MA10>MA20多头排列，当前均线缠绕震荡。</li>
-<li>✅ 检查项2：乖离率合理——乖离率MA5为-1.44%，处于安全范围（&lt;5%），无追高风险。</li>
-<li>⚠️ 检查项3：量能配合——量比数据缺失，成交量约为昨日1.02倍，价跌量平，未见有效缩量止跌信号，量能配合存疑。</li>
-<li>⚠️ 检查项4：无重大利空——新闻数据缺失，无法确认；但大盘系统性回调（VIX 27.03）构成市场层面利空，需警惕。</li>
-<li>⚠️ 检查项5：筹码健康——筹码分布数据缺失，无法判断，存在信息盲区。</li>
-<li>❌ 检查项6：PE估值合理——PE高达599.54倍，估值极度偏高，在高波动市场环境下面临显著杀估值风险。</li>
+<li>❌ 檢查項1：多頭排列——MA5(139.91)&gt;MA10(139.87)，但MA10(139.87)≤MA20(140.14)，不滿足標準MA5>MA10>MA20多頭排列，當前均線纏繞震盪。</li>
+<li>✅ 檢查項2：乖離率合理——乖離率MA5為-1.44%，處於安全範圍（&lt;5%），無追高風險。</li>
+<li>⚠️ 檢查項3：量能配合——量比資料缺失，成交量約為昨日1.02倍，價跌量平，未見有效縮量止跌訊號，量能配合存疑。</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認；但大盤系統性回撥（VIX 27.03）構成市場層面利空，需警惕。</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料缺失，無法判斷，存在資訊盲區。</li>
+<li>❌ 檢查項6：PE估值合理——PE高達599.54倍，估值極度偏高，在高波動市場環境下面臨顯著殺估值風險。</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 55%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 55%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 25%</li>
-<li>🌐 市场环境: 15%</li>
+<li>🌐 市場環境: 15%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: 乖离率MA5仅-1.44%，价格处于均线附近，理论上存在技术性支撑回踩买点<br />
-<strong>🐻 最强看空信号</strong>: 大盘VIX暴升至27.03高波动警戒区叠加个股当日-3.91%大跌，系统性回调压力为最强看空信号</p>
+<p><strong>🐂 最強看多訊號</strong>: 乖離率MA5僅-1.44%，價格處於均線附近，理論上存在技術性支撐回踩買點<br />
+<strong>🐻 最強看空訊號</strong>: 大盤VIX暴升至27.03高波動警戒區疊加個股當日-3.91%大跌，系統性回撥壓力為最強看空訊號</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-09-30</td>
-  <td style="text-align:right;">145.75 亿美元</td>
-  <td style="text-align:right;">44.04 亿美元</td>
-  <td style="text-align:right;">96.31 亿美元</td>
-  <td style="text-align:right;">N/A</td>
-  <td style="text-align:right;">161.39%</td>
-  <td style="text-align:right;">517.84%</td>
-  <td style="text-align:right;">56.76%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>145.75 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>44.04 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>96.31 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>N/A</dd></div><div class="stat"><dt>營收同比</dt><dd>161.39%</dd></div><div class="stat"><dt>淨利同比</dt><dd>517.84%</dd></div><div class="stat"><dt>毛利率</dt><dd>56.76%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">0.0000 美元</td>
-  <td style="text-align:right;">0</td>
-  <td style="text-align:right;">0.00%</td>
-  <td style="text-align:center;">N/A</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.0000 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>0</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.00%</dd></div><div class="stat"><dt>最近除息日</dt><dd>N/A</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Industrials / Aerospace &amp; Defense</p>
 
-<p><em>📋 数据来源：数据来源：系统分析上下文包（pack<em>version=1.0）；行情数据状态=fallback（降级），日线数据状态=available（最新完整日线2026-11-18），技术数据状态=partial（盘中实时叠加），筹码数据状态=missing，基本面数据状态=available（realtime</em>quote），新闻数据状态=missing；大盘摘要来源=market<em>review</em>runtime（不可信背景数据）；数据质量评分75/100；未执行实时网络搜索。</em></p>
+<p><em>📋 資料來源：資料來源：系統分析上下文包（pack<em>version=1.0）；行情資料狀態=fallback（降級），日線資料狀態=available（最新完整日線2026-11-18），技術資料狀態=partial（盤中即時疊加），籌碼資料狀態=missing，基本面資料狀態=available（realtime</em>quote），新聞資料狀態=missing；大盤摘要來源=market<em>review</em>runtime（不可信背景資料）；資料品質評分75/100；未執行即時網路搜尋。</em></p>
+</section>
+<section class="card">
+<h2 id="s-DAL">🟠 Delta Air Lines, Inc. (DAL)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🟠 Delta Air Lines, Inc. (DAL)</h2>
+<p><strong>💭 輿情情緒</strong>: 訊息面資料缺失，大盤高波動環境下市場情緒偏悲觀，航空板塊承壓。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026Q3營收201.86億美元，淨利潤7.56億美元，經營現金流17.13億美元，ROE15.9%，基本面偏穩健；但技術面尚未確認，屬於"基本面偏多，但技術面尚未確認"情形。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 消息面数据缺失，大盘高波动环境下市场情绪偏悲观，航空板块承压。<br />
-<strong>📊 业绩预期</strong>: 最近报告期2026Q3营收201.86亿美元，净利润7.56亿美元，经营现金流17.13亿美元，ROE15.9%，基本面偏稳健；但技术面尚未确认，属于"基本面偏多，但技术面尚未确认"情形。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：大盘系统性回调——道指跌1.65%、标普跌1.38%、VIX升至27.03，航空股作为周期性板块通常受大盘拖累较重，需防御系统性风险。</li>
-<li>风险点2：均线弱势空头排列——MA5（85.20）已跌破MA10（87.51），短期趋势走弱，若价格进一步跌破MA20（84.79）将触发更强卖出信号。</li>
-<li>风险点3：行情数据为降级来源（fallback），实时价格存在一定误差，决策前建议核实最新报价。</li>
+<li>風險點1：大盤系統性回撥——道指跌1.65%、標普跌1.38%、VIX升至27.03，航空股作為週期性板塊通常受大盤拖累較重，需防禦系統性風險。</li>
+<li>風險點2：均線弱勢空頭排列——MA5（85.20）已跌破MA10（87.51），短期趨勢走弱，若價格進一步跌破MA20（84.79）將觸發更強賣出訊號。</li>
+<li>風險點3：行情資料為降級來源（fallback），即時價格存在一定誤差，決策前建議核實最新報價。</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：基本面尚可——PE约16.76倍估值合理，ROE达15.9%，经营现金流17.13亿美元，财务结构相对健康。</li>
-<li>利好2：当前价格乖离MA5仅-1.45%，处于安全回踩区间，若大盘企稳有反弹基础，但需技术面确认多头排列后方可操作。</li>
+<li>利好1：基本面尚可——PE約16.76倍估值合理，ROE達15.9%，經營現金流17.13億美元，財務結構相對健康。</li>
+<li>利好2：當前價格乖離MA5僅-1.45%，處於安全回踩區間，若大盤企穩有反彈基礎，但需技術面確認多頭排列後方可操作。</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内无可用新闻数据，消息面暂无法评估；请关注达美航空官方公告及航空行业政策动态。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，訊息面暫無法評估；請關注達美航空官方公告及航空行業政策動態。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🟠 减仓</strong> | 看空</p>
+<p><strong>🟠 減倉</strong> | 看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 均线弱势空头叠加大盘系统性回调，建议持仓者减仓防守，空仓者耐心等待多头信号确认。</p>
+  <p><strong>一句話決策</strong>: 均線弱勢空頭疊加大盤系統性回撥，建議持倉者減倉防守，空倉者耐心等待多頭訊號確認。</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 今日内</p>
+<p>⏰ <strong>時效性</strong>: 今日內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者：当前不宜建仓，等待MA5重新站上MA10且多头排列确认后再考虑介入，参考买点85.20元附近。</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：當前不宜建倉，等待MA5重新站上MA10且多頭排列確認後再考慮介入，參考買點85.20元附近。</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者：建议逢反弹至MA5（约85.20元）附近轻减仓位至3成以下，止损设在83.00元，防止进一步下破扩大损失。</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：建議逢反彈至MA5（約85.20元）附近輕減倉位至3成以下，止損設在83.00元，防止進一步下破擴大損失。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>83.96</dd></div><div class="stat"><dt>昨收</dt><dd>84.88</dd></div><div class="stat"><dt>開盤</dt><dd>85.08</dd></div><div class="stat"><dt>最高</dt><dd>85.30</dd></div><div class="stat"><dt>最低</dt><dd>83.32</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-1.08%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-0.92</dd></div><div class="stat"><dt>振幅</dt><dd>2.33%</dd></div><div class="stat"><dt>成交量</dt><dd>386.44 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>83.96</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 弱勢空頭排列：MA5（85.20）&lt; MA10（87.51），MA10（87.51）&gt; MA20（84.79），均線呈中期壓制格局，短期趨勢走弱 | 多頭排列: ❌ 否 | 趨勢強度: 40/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>83.96</td>
-  <td>84.88</td>
-  <td>85.08</td>
-  <td>85.30</td>
-  <td>83.32</td>
-  <td>-1.08%</td>
-  <td>-0.92</td>
-  <td>2.33%</td>
-  <td>386.44 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>83.96</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 弱势空头排列：MA5（85.20）&lt; MA10（87.51），MA10（87.51）&gt; MA20（84.79），均线呈中期压制格局，短期趋势走弱 | 多头排列: ❌ 否 | 趋势强度: 40/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>83.96</td>
 </tr>
 <tr>
@@ -575,306 +441,202 @@
   <td>84.79</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-1.45% 安全</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>83.0</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>85.2</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (平量) | 换手率 None%<br />
-💡 <em>今日成交量约为昨日0.95倍，量能基本持平，未见明显缩量企稳或放量下杀，量价无明确方向信号；量比数据缺失，无法精确判断。</em></p>
+<p><strong>成交量</strong>: 量比 None (平量) | 換手率 None%<br />
+💡 <em>今日成交量約為昨日0.95倍，量能基本持平，未見明顯縮量企穩或放量下殺，量價無明確方向訊號；量比資料缺失，無法精確判斷。</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>观察</td>
-  <td>2026-11-19 15:50 ET（收盘前10分钟，确认尾盘走势和收盘价位置）</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>觀察</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19 15:50 ET（收盤前10分鐘，確認尾盤走勢和收盤價位置）</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：价格是否跌破83.00元（MA20下方关键支撑），若跌破则触发止损/加速减仓</li>
-<li>观察条件2：价格能否在84.79元（MA20）附近获得支撑并企稳，若成功企稳且量能配合可暂缓减仓</li>
-<li>观察条件3：大盘VIX是否持续高于25，若VIX进一步攀升则维持防御姿态</li>
+<li>觀察條件1：價格是否跌破83.00元（MA20下方關鍵支撐），若跌破則觸發止損/加速減倉</li>
+<li>觀察條件2：價格能否在84.79元（MA20）附近獲得支撐並企穩，若成功企穩且量能配合可暫緩減倉</li>
+<li>觀察條件3：大盤VIX是否持續高於25，若VIX進一步攀升則維持防禦姿態</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情数据为fallback降级来源，技术数据为partial部分可用，筹码和新闻数据缺失，综合数据质量75/100，置信度定为中等；盘中未完成日线不作为完整复盘依据。</p>
+<p><strong>置信度理由</strong>: 行情資料為fallback降級來源，技術資料為partial部分可用，籌碼和新聞資料缺失，綜合資料品質75/100，置信度定為中等；盤中未完成日線不作為完整復盤依據。</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据为fallback降级来源，实时价格存在误差，建议通过券商终端核实当前报价</li>
-<li>筹码分布数据缺失，无法评估获利盘比例和筹码健康度</li>
-<li>新闻舆情数据缺失，消息面风险无法量化评估</li>
-<li>量比和换手率数据缺失，量能判断精度受限</li>
+<li>行情資料為fallback降級來源，即時價格存在誤差，建議通過券商終端核實當前報價</li>
+<li>籌碼分佈資料缺失，無法評估獲利盤比例和籌碼健康度</li>
+<li>新聞輿情資料缺失，訊息面風險無法量化評估</li>
+<li>量比和換手率資料缺失，量能判斷精度受限</li>
 <li>quote: fallback</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>85.20元（MA5附近，需等待多头排列重新确认后方可操作）</td>
+  <td>🎯 理想買入點</td>
+  <td>85.20元（MA5附近，需等待多頭排列重新確認後方可操作）</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>84.79元（MA20附近，需确认获得支撑且无跌破信号）</td>
+  <td>🔵 次優買入點</td>
+  <td>84.79元（MA20附近，需確認獲得支撐且無跌破訊號）</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>83.00元（跌破此位意味着MA20失守，趋势进一步恶化，坚决止损）</td>
+  <td>🛑 止損位</td>
+  <td>83.00元（跌破此位意味著MA20失守，趨勢進一步惡化，堅決止損）</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>87.50元（MA10压力位/近期前高区域）</td>
+  <td>🎊 目標位</td>
+  <td>87.50元（MA10壓力位/近期前高區域）</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：2-3成（防御为主，严控仓位）</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：2-3成（防禦為主，嚴控倉位）</p>
 
 <ul>
-<li>建仓策略: 当前不建议新建仓位；若持仓者可于反弹至85.00-85.20元区间逢高减仓；待MA5重新上穿MA10、多头排列确认后，可分两批建仓：首批2成，突破87.50元确认后加至5成。</li>
-<li>风控策略: 止损设在83.00元，跌破坚决执行；大盘VIX维持25以上期间，总仓位不超过3成；盈亏比需达到1:2以上方可操作。</li>
+<li>建倉策略: 當前不建議新建倉位；若持倉者可於反彈至85.00-85.20元區間逢高減倉；待MA5重新上穿MA10、多頭排列確認後，可分兩批建倉：首批2成，突破87.50元確認後加至5成。</li>
+<li>風控策略: 止損設在83.00元，跌破堅決執行；大盤VIX維持25以上期間，總倉位不超過3成；盈虧比需達到1:2以上方可操作。</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——当前MA5（85.20）&lt; MA10（87.51），不满足MA5>MA10>MA20多头排列条件</li>
-<li>✅ 检查项2：乖离率合理——乖离MA5为-1.45%，处于安全范围（&lt;5%），无追高风险</li>
-<li>⚠️ 检查项3：量能配合——成交量约为昨日0.95倍，量能平稳但无明确缩量企稳或放量突破信号，量比数据缺失</li>
-<li>⚠️ 检查项4：无重大利空——新闻数据缺失无法确认，大盘系统性回调构成外部风险，需警惕</li>
-<li>⚠️ 检查项5：筹码健康——筹码分布数据缺失，无法判断</li>
-<li>✅ 检查项6：PE估值合理——动态PE约16.76倍，航空行业估值合理，无明显高估风险</li>
+<li>❌ 檢查項1：多頭排列——當前MA5（85.20）&lt; MA10（87.51），不滿足MA5>MA10>MA20多頭排列條件</li>
+<li>✅ 檢查項2：乖離率合理——乖離MA5為-1.45%，處於安全範圍（&lt;5%），無追高風險</li>
+<li>⚠️ 檢查項3：量能配合——成交量約為昨日0.95倍，量能平穩但無明確縮量企穩或放量突破訊號，量比資料缺失</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失無法確認，大盤系統性回撥構成外部風險，需警惕</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料缺失，無法判斷</li>
+<li>✅ 檢查項6：PE估值合理——動態PE約16.76倍，航空行業估值合理，無明顯高估風險</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 55%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 55%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 25%</li>
-<li>🌐 市场环境: 15%</li>
+<li>🌐 市場環境: 15%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: 乖离率-1.45%处于安全回踩区间，PE估值16.76倍合理，基本面ROE达15.9%<br />
-<strong>🐻 最强看空信号</strong>: 均线弱势空头排列（MA5<MA10），大盘系统性回调VIX升至27.03，整体市场风险偏好下降</p>
+<p><strong>🐂 最強看多訊號</strong>: 乖離率-1.45%處於安全回踩區間，PE估值16.76倍合理，基本面ROE達15.9%<br />
+<strong>🐻 最強看空訊號</strong>: 均線弱勢空頭排列（MA5&lt;MA10），大盤系統性回撥VIX升至27.03，整體市場風險偏好下降</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-09-30</td>
-  <td style="text-align:right;">201.86 亿美元</td>
-  <td style="text-align:right;">7.56 亿美元</td>
-  <td style="text-align:right;">17.13 亿美元</td>
-  <td style="text-align:right;">15.91%</td>
-  <td style="text-align:right;">21.07%</td>
-  <td style="text-align:right;">-46.65%</td>
-  <td style="text-align:right;">17.90%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>201.86 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>7.56 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>17.13 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>15.91%</dd></div><div class="stat"><dt>營收同比</dt><dd>21.07%</dd></div><div class="stat"><dt>淨利同比</dt><dd>-46.65%</dd></div><div class="stat"><dt>毛利率</dt><dd>17.90%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">0.8060 美元</td>
-  <td style="text-align:right;">4</td>
-  <td style="text-align:right;">0.96%</td>
-  <td style="text-align:center;">2026-10-15</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.8060 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.96%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-10-15</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Industrials / Airlines</p>
 
-<p><em>📋 数据来源：数据来源：行情数据（fallback降级来源，实时性存疑）、日线数据（storage.get<em>analysis</em>context，截至2026-11-18）、技术指标（partial部分可用，含盘中实时覆盖）、基本面数据（realtime<em>quote）；筹码分布数据缺失；新闻数据缺失；大盘环境摘要（market</em>review_runtime，不可信背景参考）。数据质量评分75/100。</em></p>
+<p><em>📋 資料來源：資料來源：行情資料（fallback降級來源，即時性存疑）、日線資料（storage.get<em>analysis</em>context，截至2026-11-18）、技術指標（partial部分可用，含盤中即時覆蓋）、基本面資料（realtime<em>quote）；籌碼分佈資料缺失；新聞資料缺失；大盤環境摘要（market</em>review_runtime，不可信背景參考）。資料品質評分75/100。</em></p>
+</section>
+<section class="card">
+<h2 id="s-MSFT">🟠 Microsoft Corporation (MSFT)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🟠 Microsoft Corporation (MSFT)</h2>
+<p><strong>💭 輿情情緒</strong>: 新聞資料缺失，無法評估近期輿情；大盤恐慌情緒升溫（VIX=27），市場整體風險偏好下降，短期情緒偏空<br />
+<strong>📊 業績預期</strong>: 最近報告期2026-09-30，營收922.79億美元，淨利潤366.29億美元，經營現金流580億美元，ROE 34.2%，基本面健康。下一季度財報時間未知，暫無業績預警訊號，但新聞資料缺失，無法排除近期是否有業績指引調整。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 新闻数据缺失，无法评估近期舆情；大盘恐慌情绪升温（VIX=27），市场整体风险偏好下降，短期情绪偏空<br />
-<strong>📊 业绩预期</strong>: 最近报告期2026-09-30，营收922.79亿美元，净利润366.29亿美元，经营现金流580亿美元，ROE 34.2%，基本面健康。下一季度财报时间未知，暂无业绩预警信号，但新闻数据缺失，无法排除近期是否有业绩指引调整。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：均线空头排列（MA5<MA10<MA20），趋势结构持续恶化，技术面无有效支撑信号</li>
-<li>风险点2：大盘VIX暴升至27.03（2026-11-18），系统性卖压显著，美股三大指数全线下行1.38%-1.65%，个股难以独善其身</li>
-<li>风险点3：今日盘中价格已从开盘519.5元跌至502.54元，盘中跌幅约3.3%，跌破MA5支撑，显示日内卖压较重</li>
-<li>风险点4：500元整数关口为重要心理支撑，若失守将引发更大止损盘涌出</li>
+<li>風險點1：均線空頭排列（MA5&lt;MA10&lt;MA20），趨勢結構持續惡化，技術面無有效支撐訊號</li>
+<li>風險點2：大盤VIX暴升至27.03（2026-11-18），系統性賣壓顯著，美股三大指數全線下行1.38%-1.65%，個股難以獨善其身</li>
+<li>風險點3：今日盤中價格已從開盤519.5元跌至502.54元，盤中跌幅約3.3%，跌破MA5支撐，顯示日內賣壓較重</li>
+<li>風險點4：500元整數關口為重要心理支撐，若失守將引發更大止損盤湧出</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：基本面扎实，TTM营收922.79亿美元，净利润366.29亿美元，ROE达34.2%，经营现金流580亿美元，基本面无虞</li>
-<li>利好2：动态PE仅26.2倍，对于微软云业务+AI增长逻辑而言估值并不昂贵，中长期配置价值仍在</li>
-<li>利好3：乖离率MA5仅-1.81%，处于安全范围，若大盘企稳，存在技术性反弹空间</li>
+<li>利好1：基本面紮實，TTM營收922.79億美元，淨利潤366.29億美元，ROE達34.2%，經營現金流580億美元，基本面無虞</li>
+<li>利好2：動態PE僅26.2倍，對於微軟雲業務+AI增長邏輯而言估值並不昂貴，中長期配置價值仍在</li>
+<li>利好3：乖離率MA5僅-1.81%，處於安全範圍，若大盤企穩，存在技術性反彈空間</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日新闻数据缺失，无法提供舆情支撑，以下分析仅基于技术面与基本面数据</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日新聞資料缺失，無法提供輿情支撐，以下分析僅基於技術面與基本面資料</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🟠 减仓</strong> | 看空</p>
+<p><strong>🟠 減倉</strong> | 看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 空头排列叠加大盘系统性下行，持仓者轻仓减持，空仓者耐心等待均线修复</p>
+  <p><strong>一句話決策</strong>: 空頭排列疊加大盤系統性下行，持倉者輕倉減持，空倉者耐心等待均線修復</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 本周内</p>
+<p>⏰ <strong>時效性</strong>: 本週內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者：严禁介入，均线空头排列未修复前不建仓，等待MA5重新站上MA10后再评估</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：嚴禁介入，均線空頭排列未修復前不建倉，等待MA5重新站上MA10後再評估</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者：建议分批减仓至轻仓（3成以下），以502元附近反弹为减仓窗口，跌破500元整数关口需加速离场</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：建議分批減倉至輕倉（3成以下），以502元附近反彈為減倉視窗，跌破500元整數關口需加速離場</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>502.54</dd></div><div class="stat"><dt>昨收</dt><dd>508.29</dd></div><div class="stat"><dt>開盤</dt><dd>519.50</dd></div><div class="stat"><dt>最高</dt><dd>526.49</dd></div><div class="stat"><dt>最低</dt><dd>500.26</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-1.13%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-5.75</dd></div><div class="stat"><dt>振幅</dt><dd>5.16%</dd></div><div class="stat"><dt>成交量</dt><dd>1629.27 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>502.54</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(511.79) &lt; MA10(521.20) &lt; MA20(525.17)，三線向下發散，趨勢結構持續惡化 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>502.54</td>
-  <td>508.29</td>
-  <td>519.50</td>
-  <td>526.49</td>
-  <td>500.26</td>
-  <td>-1.13%</td>
-  <td>-5.75</td>
-  <td>5.16%</td>
-  <td>1629.27 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>502.54</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 空头排列：MA5(511.79) &lt; MA10(521.20) &lt; MA20(525.17)，三线向下发散，趋势结构持续恶化 | 多头排列: ❌ 否 | 趋势强度: 25/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>502.54</td>
 </tr>
 <tr>
@@ -890,286 +652,199 @@
   <td>525.17</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-1.81% 安全</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>500.26</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>511.79</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (缩量) | 换手率 None%<br />
-💡 <em>量比数据缺失，但成交量较昨日仅0.74倍，呈缩量下跌形态；缩量下跌在空头排列中并不代表洗盘，更多反映买盘意愿不足，需警惕后续放量破位风险</em></p>
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>量比資料缺失，但成交量較昨日僅0.74倍，呈縮量下跌形態；縮量下跌在空頭排列中並不代表洗盤，更多反映買盤意願不足，需警惕後續放量破位風險</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>止损止盈预警</td>
-  <td>2026-11-19 收盘后（约美东时间16:00）复盘今日收盘价与成交量，判断是否有效守住500元关口</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>止損止盈預警</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19 收盤後（約美東時間16:00）復盤今日收盤價與成交量，判斷是否有效守住500元關口</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：500.26元（今日最低价/整数关口500元）是否有效守住，若跌破500元且无明显买盘承接，触发加速减仓</li>
-<li>观察条件2：成交量是否在尾盘出现放量异动，放量下跌确认空头趋势延续；放量反弹需观察是否能收复MA5(511.79元)</li>
-<li>观察条件3：大盘（标普500/纳斯达克）尾盘走势，若大盘进一步下行，MSFT大概率跟跌，减仓优先级提升</li>
+<li>觀察條件1：500.26元（今日最低價/整數關口500元）是否有效守住，若跌破500元且無明顯買盤承接，觸發加速減倉</li>
+<li>觀察條件2：成交量是否在尾盤出現放量異動，放量下跌確認空頭趨勢延續；放量反彈需觀察是否能收復MA5(511.79元)</li>
+<li>觀察條件3：大盤（標普500/納斯達克）尾盤走勢，若大盤進一步下行，MSFT大機率跟跌，減倉優先順序提升</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情数据为fallback降级状态，技术数据为partial部分可用，盘中实时价格502.54元为估算值，量比与换手率缺失，筹码与新闻数据均缺失；综合数据质量评分75/100，置信度设为中。当前盘中尚余约120分钟，今日日线未完成，不作收盘复盘判断。</p>
+<p><strong>置信度理由</strong>: 行情資料為fallback降級狀態，技術資料為partial部分可用，盤中即時價格502.54元為估算值，量比與換手率缺失，籌碼與新聞資料均缺失；綜合資料品質評分75/100，置信度設為中。當前盤中尚餘約120分鐘，今日日線未完成，不作收盤復盤判斷。</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据为fallback降级，当前价502.54元为盘中估算值，非实时精确报价，止损止盈执行需以实际成交价为准</li>
-<li>量比与换手率数据缺失，无法精确评估量能强弱；筹码分布数据缺失，筹码结构无法判断；新闻数据缺失，近期舆情风险无法排查</li>
-<li>今日日线尚未完成（距收盘约120分钟），盘中走势仍有变数，技术数据为partial状态，结论需收盘后再次确认</li>
+<li>行情資料為fallback降級，當前價502.54元為盤中估算值，非即時精確報價，止損止盈執行需以實際成交價為準</li>
+<li>量比與換手率資料缺失，無法精確評估量能強弱；籌碼分佈資料缺失，籌碼結構無法判斷；新聞資料缺失，近期輿情風險無法排查</li>
+<li>今日日線尚未完成（距收盤約120分鐘），盤中走勢仍有變數，技術資料為partial狀態，結論需收盤後再次確認</li>
 <li>quote: fallback</li>
 <li>technical: partial</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>暂不设买入点，均线空头排列未修复前不建仓；若MA5重新上穿MA10，可考虑在510-512元附近轻仓试探</td>
+  <td>🎯 理想買入點</td>
+  <td>暫不設買入點，均線空頭排列未修復前不建倉；若MA5重新上穿MA10，可考慮在510-512元附近輕倉試探</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>次优观察点：等待价格企稳于500元上方且MA5止跌走平后再评估，次优介入参考505元附近</td>
+  <td>🔵 次優買入點</td>
+  <td>次優觀察點：等待價格企穩於500元上方且MA5止跌走平後再評估，次優介入參考505元附近</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>498.00元（跌破500元整数关口且收盘确认，触发加速离场）</td>
+  <td>🛑 止損位</td>
+  <td>498.00元（跌破500元整數關口且收盤確認，觸發加速離場）</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>若持仓减仓目标：以511.79元（MA5）为第一减仓目标，反弹至该位置优先减仓</td>
+  <td>🎊 目標位</td>
+  <td>若持倉減倉目標：以511.79元（MA5）為第一減倉目標，反彈至該位置優先減倉</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：持仓者降至3成以下，空仓者保持0仓</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：持倉者降至3成以下，空倉者保持0倉</p>
 
 <ul>
-<li>建仓策略: 不建议新建仓位；持仓者在502-512元区间内分批减仓，每反弹1-2%减仓一批，共分2-3批完成</li>
-<li>风控策略: 核心风控：500元整数关口失守立即止损；大盘VIX维持25+期间不加仓；等待均线系统重新形成多头排列（MA5>MA10>MA20）后再重新评估买入机会</li>
+<li>建倉策略: 不建議新建倉位；持倉者在502-512元區間內分批減倉，每反彈1-2%減倉一批，共分2-3批完成</li>
+<li>風控策略: 核心風控：500元整數關口失守立即止損；大盤VIX維持25+期間不加倉；等待均線系統重新形成多頭排列（MA5>MA10>MA20）後再重新評估買入機會</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——空头排列（MA5 511.79 &lt; MA10 521.20 &lt; MA20 525.17），不满足买入条件</li>
-<li>✅ 检查项2：乖离率合理——MA5乖离率-1.81%，处于安全范围，但空头排列下乖离率安全不代表可买入</li>
-<li>⚠️ 检查项3：量能配合——量比数据缺失，成交量0.74倍缩量，空头排列中缩量下跌买盘不足，非积极信号</li>
-<li>⚠️ 检查项4：无重大利空——新闻数据缺失，无法确认；大盘VIX=27系统性风险显著，需谨慎</li>
-<li>⚠️ 检查项5：筹码健康——筹码数据缺失，无法判断</li>
-<li>✅ 检查项6：PE估值合理——动态PE 26.2倍，对微软而言估值合理，无高估警示</li>
+<li>❌ 檢查項1：多頭排列——空頭排列（MA5 511.79 &lt; MA10 521.20 &lt; MA20 525.17），不滿足買入條件</li>
+<li>✅ 檢查項2：乖離率合理——MA5乖離率-1.81%，處於安全範圍，但空頭排列下乖離率安全不代表可買入</li>
+<li>⚠️ 檢查項3：量能配合——量比資料缺失，成交量0.74倍縮量，空頭排列中縮量下跌買盤不足，非積極訊號</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認；大盤VIX=27系統性風險顯著，需謹慎</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷</li>
+<li>✅ 檢查項6：PE估值合理——動態PE 26.2倍，對微軟而言估值合理，無高估警示</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 60%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 60%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 25%</li>
-<li>🌐 市场环境: 10%</li>
+<li>🌐 市場環境: 10%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: 基本面扎实：ROE 34.2%、经营现金流580亿美元、动态PE 26.2倍，中长期配置价值突出<br />
-<strong>🐻 最强看空信号</strong>: 均线空头排列（MA5<MA10<MA20）叠加大盘VIX暴升至27，系统性卖压主导短期走势</p>
+<p><strong>🐂 最強看多訊號</strong>: 基本面紮實：ROE 34.2%、經營現金流580億美元、動態PE 26.2倍，中長期配置價值突出<br />
+<strong>🐻 最強看空訊號</strong>: 均線空頭排列（MA5&lt;MA10&lt;MA20）疊加大盤VIX暴升至27，系統性賣壓主導短期走勢</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-09-30</td>
-  <td style="text-align:right;">922.79 亿美元</td>
-  <td style="text-align:right;">366.29 亿美元</td>
-  <td style="text-align:right;">580.00 亿美元</td>
-  <td style="text-align:right;">34.22%</td>
-  <td style="text-align:right;">18.80%</td>
-  <td style="text-align:right;">32.01%</td>
-  <td style="text-align:right;">67.66%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>922.79 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>366.29 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>580.00 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>34.22%</dd></div><div class="stat"><dt>營收同比</dt><dd>18.80%</dd></div><div class="stat"><dt>淨利同比</dt><dd>32.01%</dd></div><div class="stat"><dt>毛利率</dt><dd>67.66%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">3.6400 美元</td>
-  <td style="text-align:right;">4</td>
-  <td style="text-align:right;">0.72%</td>
-  <td style="text-align:center;">2026-08-20</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>3.6400 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.72%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-08-20</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Technology / Software - Infrastructure</p>
 
-<p><em>📋 数据来源：数据来源：分析上下文包（pack<em>version=1.0）；行情数据状态=fallback（降级），当前价502.54元为盘中估算值；日线数据状态=available（最新完整日线2026-11-18）；技术数据状态=partial（盘中实时覆盖）；筹码数据=missing（不可用）；基本面数据=available（实时报价）；新闻数据=missing（不可用）；大盘摘要来源=market</em>review_runtime（不可信背景数据，仅供参考）</em></p>
+<p><em>📋 資料來源：資料來源：分析上下文包（pack<em>version=1.0）；行情資料狀態=fallback（降級），當前價502.54元為盤中估算值；日線資料狀態=available（最新完整日線2026-11-18）；技術資料狀態=partial（盤中即時覆蓋）；籌碼資料=missing（不可用）；基本面資料=available（即時報價）；新聞資料=missing（不可用）；大盤摘要來源=market</em>review_runtime（不可信背景資料，僅供參考）</em></p>
+</section>
+<section class="card">
+<h2 id="s-ONDA">⚪ Onda Holdings（ONDA） (ONDA)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>⚪ Onda Holdings（ONDA） (ONDA)</h2>
+<p><strong>💭 輿情情緒</strong>: 訊息面空白、資料全面缺失，疊加大盤系統性高波動，整體情緒偏謹慎防禦。<br />
+<strong>📊 業績預期</strong>: 財報資料缺失，無法判斷營收、淨利潤、ROE及現金流狀況，禁止編造任何業績預期。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 消息面空白、数据全面缺失，叠加大盘系统性高波动，整体情绪偏谨慎防御。<br />
-<strong>📊 业绩预期</strong>: 财报数据缺失，无法判断营收、净利润、ROE及现金流状况，禁止编造任何业绩预期。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：行情、日线、技术指标数据全部缺失（数据质量38/100），信息盲区下操作风险极高。</li>
-<li>风险点2：大盘2026-11-18出现系统性回调，道指跌1.65%，VIX暴升至27.03（高波动警戒区），市场整体风险偏好显著下降。</li>
-<li>风险点3：ONDA为小市值标的，流动性风险在大盘恐慌期间可能被放大，买卖价差扩大。</li>
-<li>风险点4：无近期新闻覆盖，无法排除减持公告、业绩预警或监管事件等潜在利空。</li>
+<li>風險點1：行情、日線、技術指標資料全部缺失（資料品質38/100），資訊盲區下操作風險極高。</li>
+<li>風險點2：大盤2026-11-18出現系統性回撥，道指跌1.65%，VIX暴升至27.03（高波動警戒區），市場整體風險偏好顯著下降。</li>
+<li>風險點3：ONDA為小市值標的，流動性風險在大盤恐慌期間可能被放大，買賣價差擴大。</li>
+<li>風險點4：無近期新聞覆蓋，無法排除減持公告、業績預警或監管事件等潛在利空。</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：近3日内未发现明确利空新闻，消息面暂无确认性负面催化。</li>
-<li>利好2：数据缺失本身不等于利空，待数据恢复后若技术面呈现多头排列则可重新评估。</li>
+<li>利好1：近3日內未發現明確利空新聞，訊息面暫無確認性負面催化。</li>
+<li>利好2：資料缺失本身不等於利空，待資料恢復後若技術面呈現多頭排列則可重新評估。</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内未检索到ONDA相关新闻，消息面空白，无法判断近期催化剂或利空事件。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未檢索到ONDA相關新聞，訊息面空白，無法判斷近期催化劑或利空事件。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>⚪ 观望</strong> | 震荡</p>
+<p><strong>⚪ 觀望</strong> | 震盪</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 数据全面缺失叠加大盘系统性回调，ONDA暂无操作依据，严格观望等待数据恢复。</p>
+  <p><strong>一句話決策</strong>: 資料全面缺失疊加大盤系統性回撥，ONDA暫無操作依據，嚴格觀望等待資料恢復。</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 不急</p>
+<p>⏰ <strong>時效性</strong>: 不急</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者：数据缺失期间严禁建仓，等待行情、均线、量能数据恢复后再评估，切勿盲目介入。</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：資料缺失期間嚴禁建倉，等待行情、均線、量能資料恢復後再評估，切勿盲目介入。</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者：暂不加仓，持仓比例不宜超过轻仓（2成以内），设好心理止损位，一旦数据恢复后若确认趋势走弱应及时减仓。</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：暫不加倉，持倉比例不宜超過輕倉（2成以內），設好心理止損位，一旦資料恢復後若確認趨勢走弱應及時減倉。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>N/A</dd></div><div class="stat"><dt>昨收</dt><dd>N/A</dd></div><div class="stat"><dt>開盤</dt><dd>N/A</dd></div><div class="stat"><dt>最高</dt><dd>N/A</dd></div><div class="stat"><dt>最低</dt><dd>N/A</dd></div><div class="stat"><dt>漲跌幅</dt><dd>N/A</dd></div><div class="stat"><dt>漲跌額</dt><dd>N/A</dd></div><div class="stat"><dt>振幅</dt><dd>N/A</dd></div><div class="stat"><dt>成交量</dt><dd>N/A</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 資料缺失，無法判斷均線排列狀態 | 多頭排列: ❌ 否 | 趨勢強度: 0/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 数据缺失，无法判断均线排列状态 | 多头排列: ❌ 否 | 趋势强度: 0/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>None</td>
 </tr>
 <tr>
@@ -1185,252 +860,190 @@
   <td>None</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
-  <td>None% 数据缺失，无法判断</td>
+  <td>乖離率(MA5)</td>
+  <td>None% 資料缺失，無法判斷</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>None</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>None</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (数据缺失，无法判断) | 换手率 None%<br />
-💡 <em>量能数据完全缺失，无法判断放量或缩量状态，不作任何推断。</em></p>
+<p><strong>成交量</strong>: 量比 None (資料缺失，無法判斷) | 換手率 None%<br />
+💡 <em>量能資料完全缺失，無法判斷放量或縮量狀態，不作任何推斷。</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19收盤後（美東時間16:00）進行盤後復盤，屆時日線資料完整後重新評估趨勢。</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：等待行情資料恢復，獲取當前價格與MA5/MA10/MA20的相對位置，確認均線排列方向。</li>
+<li>觀察條件2：關注大盤VIX是否從27+區間回落，若VIX持續高位則維持保守策略不變。</li>
+<li>觀察條件3：等待ONDA相關新聞出現，排查是否有減持、業績預警或監管利空事件。</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情（missing）、日線（missing）、技術（missing）、籌碼（missing）資料全部缺失，資料品質僅38/100，屬於嚴重資訊盲區；盤中階段今日日線尚未完成，疊加大盤系統性高波動，置信度強制為低。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料缺失（realtime<em>quote</em>missing）：無法獲取當前價格、漲跌幅、成交量等即時資訊。</li>
+<li>日線與技術資料缺失（daily<em>bars</em>missing / trend<em>result</em>missing）：無法計算MA5/MA10/MA20、乖離率、RSI等技術指標，所有技術面結論均無法給出。</li>
+<li>籌碼資料缺失（chip<em>distribution</em>missing）：無法判斷獲利比例、平均成本及籌碼集中度。</li>
+<li>基本面不支援（fundamentals<em>not</em>supported）：PE、PB、營收、淨利潤等估值資料均無法獲取。</li>
+<li>新聞資料缺失（news<em>context</em>missing）：近3日內無新聞，無法進行訊息面分析。</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>盘中跟踪</td>
-  <td>禁止追高</td>
-  <td>2026-11-19收盘后（美东时间16:00）进行盘后复盘，届时日线数据完整后重新评估趋势。</td>
+  <td>🎯 理想買入點</td>
+  <td>資料缺失，無法給出具體價格，待均線資料恢復後在MA5附近評估</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>資料缺失，無法給出具體價格，待資料恢復後在MA10附近評估</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>資料缺失，無法給出具體價格，持倉者建議以買入成本下方8-10%作為參考止損</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>資料缺失，無法給出具體價格，待資料恢復後參考前高或關鍵壓力位</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：0成（空倉等待）</p>
 
 <ul>
-<li>观察条件1：等待行情数据恢复，获取当前价格与MA5/MA10/MA20的相对位置，确认均线排列方向。</li>
-<li>观察条件2：关注大盘VIX是否从27+区间回落，若VIX持续高位则维持保守策略不变。</li>
-<li>观察条件3：等待ONDA相关新闻出现，排查是否有减持、业绩预警或监管利空事件。</li>
+<li>建倉策略: 當前處於資料盲區疊加大盤高波動期，不建議分批建倉；等待：①行情與技術資料恢復；②大盤VIX回落至20以下；③確認多頭排列且乖離率&lt;5%後再考慮輕倉介入。</li>
+<li>風控策略: 若已持倉：設定心理止損，避免在資料缺失期間加倉攤薄；若大盤繼續下行且個股跟跌，優先保護本金，及時止損離場。</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情（missing）、日线（missing）、技术（missing）、筹码（missing）数据全部缺失，数据质量仅38/100，属于严重信息盲区；盘中阶段今日日线尚未完成，叠加大盘系统性高波动，置信度强制为低。</p>
-
-<p><strong>数据限制</strong>:</p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>行情数据缺失（realtime<em>quote</em>missing）：无法获取当前价格、涨跌幅、成交量等实时信息。</li>
-<li>日线与技术数据缺失（daily<em>bars</em>missing / trend<em>result</em>missing）：无法计算MA5/MA10/MA20、乖离率、RSI等技术指标，所有技术面结论均无法给出。</li>
-<li>筹码数据缺失（chip<em>distribution</em>missing）：无法判断获利比例、平均成本及筹码集中度。</li>
-<li>基本面不支持（fundamentals<em>not</em>supported）：PE、PB、营收、净利润等估值数据均无法获取。</li>
-<li>新闻数据缺失（news<em>context</em>missing）：近3日内无新闻，无法进行消息面分析。</li>
+<li>❌ 檢查項1：多頭排列——資料缺失，MA5/MA10/MA20均無法獲取，無法確認</li>
+<li>❌ 檢查項2：乖離率合理（&lt;5%）——資料缺失，無法計算乖離率，嚴禁追高</li>
+<li>❌ 檢查項3：量能配合——成交量資料缺失，無法判斷放量或縮量</li>
+<li>⚠️ 檢查項4：無重大利空——近3日無新聞覆蓋，無法排除潛在利空，保持警惕</li>
+<li>❌ 檢查項5：籌碼健康——籌碼資料不可用，無法判斷</li>
+<li>❌ 檢查項6：PE估值合理——基本面資料缺失，無法判斷估值水平</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>📍 操作点位</strong></p>
-
-<table>
-<thead>
-<tr>
-  <th>操作点位</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>🎯 理想买入点</td>
-  <td>数据缺失，无法给出具体价格，待均线数据恢复后在MA5附近评估</td>
-</tr>
-<tr>
-  <td>🔵 次优买入点</td>
-  <td>数据缺失，无法给出具体价格，待数据恢复后在MA10附近评估</td>
-</tr>
-<tr>
-  <td>🛑 止损位</td>
-  <td>数据缺失，无法给出具体价格，持仓者建议以买入成本下方8-10%作为参考止损</td>
-</tr>
-<tr>
-  <td>🎊 目标位</td>
-  <td>数据缺失，无法给出具体价格，待数据恢复后参考前高或关键压力位</td>
-</tr>
-</tbody>
-</table>
-
-<p><strong>💰 仓位建议</strong>: 建议仓位：0成（空仓等待）</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>建仓策略: 当前处于数据盲区叠加大盘高波动期，不建议分批建仓；等待：①行情与技术数据恢复；②大盘VIX回落至20以下；③确认多头排列且乖离率&lt;5%后再考虑轻仓介入。</li>
-<li>风控策略: 若已持仓：设置心理止损，避免在数据缺失期间加仓摊薄；若大盘继续下行且个股跟跌，优先保护本金，及时止损离场。</li>
-</ul>
-
-<p><strong>✅ 检查清单</strong></p>
-
-<ul>
-<li>❌ 检查项1：多头排列——数据缺失，MA5/MA10/MA20均无法获取，无法确认</li>
-<li>❌ 检查项2：乖离率合理（&lt;5%）——数据缺失，无法计算乖离率，严禁追高</li>
-<li>❌ 检查项3：量能配合——成交量数据缺失，无法判断放量或缩量</li>
-<li>⚠️ 检查项4：无重大利空——近3日无新闻覆盖，无法排除潜在利空，保持警惕</li>
-<li>❌ 检查项5：筹码健康——筹码数据不可用，无法判断</li>
-<li>❌ 检查项6：PE估值合理——基本面数据缺失，无法判断估值水平</li>
-</ul>
-
-<h3>🎯 信号归因分析</h3>
-
-<p><strong>归因权重</strong>:</p>
-
-<ul>
-<li>📈 技术指标: 0%</li>
-<li>📰 新闻舆情: 10%</li>
+<li>📈 技術指標: 0%</li>
+<li>📰 新聞輿情: 10%</li>
 <li>📊 基本面: 0%</li>
-<li>🌐 市场环境: 90%</li>
+<li>🌐 市場環境: 90%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: 无有效看多信号（数据缺失）<br />
-<strong>🐻 最强看空信号</strong>: 大盘系统性回调叠加VIX暴升至27+，市场整体风险偏好急剧下降</p>
+<p><strong>🐂 最強看多訊號</strong>: 無有效看多訊號（資料缺失）<br />
+<strong>🐻 最強看空訊號</strong>: 大盤系統性回撥疊加VIX暴升至27+，市場整體風險偏好急劇下降</p>
 
-<p><em>📋 数据来源：分析上下文包（pack<em>version=1.0）；行情数据：缺失（realtime</em>quote<em>missing）；日线数据：缺失（daily</em>bars<em>missing）；技术指标：缺失（trend</em>result<em>missing）；筹码数据：缺失（chip</em>distribution<em>missing）；基本面：不支持（fundamentals</em>not<em>supported）；新闻：缺失（news</em>context<em>missing）；大盘摘要：market</em>review_runtime（不可信背景数据，仅供参考）；数据质量评分：38/100。</em></p>
+<p><em>📋 資料來源：分析上下文包（pack<em>version=1.0）；行情資料：缺失（realtime</em>quote<em>missing）；日線資料：缺失（daily</em>bars<em>missing）；技術指標：缺失（trend</em>result<em>missing）；籌碼資料：缺失（chip</em>distribution<em>missing）；基本面：不支援（fundamentals</em>not<em>supported）；新聞：缺失（news</em>context<em>missing）；大盤摘要：market</em>review_runtime（不可信背景資料，僅供參考）；資料品質評分：38/100。</em></p>
+</section>
+<section class="card">
+<h2 id="s-JPM">🟠 JP Morgan Chase &amp; Co. (JPM)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🟠 JP Morgan Chase &amp; Co. (JPM)</h2>
+<p><strong>💭 輿情情緒</strong>: 大盤系統性下跌疊加個股空頭排列，市場情緒偏謹慎防禦，短期做多風險大於收益。<br />
+<strong>📊 業績預期</strong>: 最近報告期為2026年9月30日，營業收入501.72億美元，歸母淨利潤149.36億美元，經營現金流331.61億美元，ROE 18.01%，基本面表現紮實。但當前技術面與基本面存在背離，基本面偏多但技術面尚未確認，不構成當前買入依據。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 大盘系统性下跌叠加个股空头排列，市场情绪偏谨慎防御，短期做多风险大于收益。<br />
-<strong>📊 业绩预期</strong>: 最近报告期为2026年9月30日，营业收入501.72亿美元，归母净利润149.36亿美元，经营现金流331.61亿美元，ROE 18.01%，基本面表现扎实。但当前技术面与基本面存在背离，基本面偏多但技术面尚未确认，不构成当前买入依据。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：均线系统呈现标准空头排列（MA5<MA10<MA20），趋势性下行压力持续存在</li>
-<li>风险点2：大盘系统性下跌，VIX恐慌指数升至27.03高波动警戒区，市场整体风险偏好下降</li>
-<li>风险点3：今日开盘326.38元，盘中最低跌至317.43元，日内振幅约3.3%，波动较大</li>
-<li>风险点4：新闻数据缺失，无法排除潜在重大利空事件风险</li>
+<li>風險點1：均線系統呈現標準空頭排列（MA5&lt;MA10&lt;MA20），趨勢性下行壓力持續存在</li>
+<li>風險點2：大盤系統性下跌，VIX恐慌指數升至27.03高波動警戒區，市場整體風險偏好下降</li>
+<li>風險點3：今日開盤326.38元，盤中最低跌至317.43元，日內振幅約3.3%，波動較大</li>
+<li>風險點4：新聞資料缺失，無法排除潛在重大利空事件風險</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：PE仅13.44倍，估值处于历史合理偏低区间，具备一定安全边际</li>
-<li>利好2：ROE达18.01%，盈利能力强劲；TTM股息率1.92%，提供基础收益支撑</li>
-<li>利好3：缩量回调形态，短期抛压相对减轻，若大盘企稳有技术性反弹可能</li>
+<li>利好1：PE僅13.44倍，估值處於歷史合理偏低區間，具備一定安全邊際</li>
+<li>利好2：ROE達18.01%，盈利能力強勁；TTM股息率1.92%，提供基礎收益支撐</li>
+<li>利好3：縮量回調形態，短期拋壓相對減輕，若大盤企穩有技術性反彈可能</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内无可用新闻数据，消息面无法判断；请投资者自行关注摩根大通官方公告及SEC披露。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，訊息面無法判斷；請投資者自行關注摩根大通官方公告及SEC披露。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🟠 减仓</strong> | 看空</p>
+<p><strong>🟠 減倉</strong> | 看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 空头排列叠加大盘系统性下跌，持仓减仓为主，空仓耐心等待趋势反转确认</p>
+  <p><strong>一句話決策</strong>: 空頭排列疊加大盤系統性下跌，持倉減倉為主，空倉耐心等待趨勢反轉確認</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 今日内</p>
+<p>⏰ <strong>時效性</strong>: 今日內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者严禁介入：均线空头排列（MA5<MA10<MA20），大盘VIX高达27，等待MA5重新上穿MA10后再考虑布局</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者嚴禁介入：均線空頭排列（MA5&lt;MA10&lt;MA20），大盤VIX高達27，等待MA5重新上穿MA10後再考慮佈局</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者建议减仓至三成以下，若收盘跌破317元（今日低点）则执行全仓止损，不建议继续持有等待反弹</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者建議減倉至三成以下，若收盤跌破317元（今日低點）則執行全倉止損，不建議繼續持有等待反彈</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>320.33</dd></div><div class="stat"><dt>昨收</dt><dd>324.11</dd></div><div class="stat"><dt>開盤</dt><dd>326.38</dd></div><div class="stat"><dt>最高</dt><dd>328.27</dd></div><div class="stat"><dt>最低</dt><dd>317.43</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-1.17%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-3.78</dd></div><div class="stat"><dt>振幅</dt><dd>3.34%</dd></div><div class="stat"><dt>成交量</dt><dd>330.03 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>320.33</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(331.76) &lt; MA10(336.36) &lt; MA20(337.65)，三線向下發散，趨勢偏空 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>320.33</td>
-  <td>324.11</td>
-  <td>326.38</td>
-  <td>328.27</td>
-  <td>317.43</td>
-  <td>-1.17%</td>
-  <td>-3.78</td>
-  <td>3.34%</td>
-  <td>330.03 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>320.33</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 空头排列：MA5(331.76) &lt; MA10(336.36) &lt; MA20(337.65)，三线向下发散，趋势偏空 | 多头排列: ❌ 否 | 趋势强度: 25/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>320.33</td>
 </tr>
 <tr>
@@ -1446,306 +1059,202 @@
   <td>337.65</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-3.45% 安全</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>317.43</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>331.76</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (缩量) | 换手率 None%<br />
-💡 <em>成交量较昨日仅0.49倍，缩量回调，短期抛压有所减轻，但在空头趋势中缩量下跌并不代表见底，需观察是否在支撑位企稳放量</em></p>
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>成交量較昨日僅0.49倍，縮量回調，短期拋壓有所減輕，但在空頭趨勢中縮量下跌並不代表見底，需觀察是否在支撐位企穩放量</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>观察</td>
-  <td>2026-11-19 15:45（收盘前15分钟，评估尾盘走势决定是否留仓）</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>觀察</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19 15:45（收盤前15分鐘，評估尾盤走勢決定是否留倉）</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：317.43元支撑位是否在收盘前有效守住，若跌破则持仓者立即执行止损</li>
-<li>观察条件2：下午盘量能是否出现放大迹象，若缩量守稳支撑可持仓观察，若放量下破则加速减仓</li>
-<li>观察条件3：大盘标普500是否出现企稳信号，系统性风险未消退前不宜逆势操作</li>
+<li>觀察條件1：317.43元支撐位是否在收盤前有效守住，若跌破則持倉者立即執行止損</li>
+<li>觀察條件2：下午盤量能是否出現放大跡象，若縮量守穩支撐可持倉觀察，若放量下破則加速減倉</li>
+<li>觀察條件3：大盤標普500是否出現企穩訊號，系統性風險未消退前不宜逆勢操作</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情数据为fallback降级状态，技术数据为partial部分可用，筹码与新闻数据均缺失，综合数据质量75/100，置信度定为中级；盘中阶段今日K线尚未完成，结论具有时效限制。</p>
+<p><strong>置信度理由</strong>: 行情資料為fallback降級狀態，技術資料為partial部分可用，籌碼與新聞資料均缺失，綜合資料品質75/100，置信度定為中級；盤中階段今日K線尚未完成，結論具有時效限制。</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据为fallback降级来源，实时价格320.33元为估算值，非交易所直接推送</li>
-<li>技术数据为partial部分可用，量比与换手率缺失，量能判断仅基于成交量对比</li>
-<li>筹码分布数据完全缺失，无法评估筹码健康度与获利盘压力</li>
-<li>新闻数据缺失，消息面风险无法量化评估</li>
+<li>行情資料為fallback降級來源，即時價格320.33元為估算值，非交易所直接推送</li>
+<li>技術資料為partial部分可用，量比與換手率缺失，量能判斷僅基於成交量對比</li>
+<li>籌碼分佈資料完全缺失，無法評估籌碼健康度與獲利盤壓力</li>
+<li>新聞資料缺失，訊息面風險無法量化評估</li>
 <li>quote: fallback</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>暂无（空头排列期间不设买点，等待MA5重新站上MA10后在MA5附近约332元考虑轻仓）</td>
+  <td>🎯 理想買入點</td>
+  <td>暫無（空頭排列期間不設買點，等待MA5重新站上MA10後在MA5附近約332元考慮輕倉）</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>若股价企稳放量并确认MA5上穿MA10，可在330-332元区间分批介入</td>
+  <td>🔵 次優買入點</td>
+  <td>若股價企穩放量並確認MA5上穿MA10，可在330-332元區間分批介入</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>317.43元（今日低点/近期支撑），跌破此位立即止损，或设定跌破MA20（337.65元）反弹失败时止损</td>
+  <td>🛑 止損位</td>
+  <td>317.43元（今日低點/近期支撐），跌破此位立即止損，或設定跌破MA20（337.65元）反彈失敗時止損</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>持仓者若短期反弹至MA5（331.76元）附近，应视为减仓机会而非加仓时机</td>
+  <td>🎊 目標位</td>
+  <td>持倉者若短期反彈至MA5（331.76元）附近，應視為減倉機會而非加倉時機</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：持仓者降至两成以下；空仓者保持空仓</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：持倉者降至兩成以下；空倉者保持空倉</p>
 
 <ul>
-<li>建仓策略: 当前阶段不建议新建仓位。若未来技术面转好（MA5上穿MA10，量能放大确认），可首批建仓三成，站稳后再加至五成</li>
-<li>风控策略: 严格执行317.43元止损线；大盘VIX持续高于25期间，仓位上限不超过三成；禁止在空头排列期间逆势加仓</li>
+<li>建倉策略: 當前階段不建議新建倉位。若未來技術面轉好（MA5上穿MA10，量能放大確認），可首批建倉三成，站穩後再加至五成</li>
+<li>風控策略: 嚴格執行317.43元止損線；大盤VIX持續高於25期間，倉位上限不超過三成；禁止在空頭排列期間逆勢加倉</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——当前为空头排列（MA5 331.76 &lt; MA10 336.36 &lt; MA20 337.65），不满足</li>
-<li>✅ 检查项2：乖离率合理——相对MA5乖离率-3.45%，处于安全范围内（&lt;5%），满足</li>
-<li>⚠️ 检查项3：量能配合——缩量回调（0.49倍），抛压减轻但未见明显放量支撑，信号中性</li>
-<li>⚠️ 检查项4：无重大利空——新闻数据缺失，无法确认，需自行核查；大盘VIX高企为系统性风险</li>
-<li>⚠️ 检查项5：筹码健康——筹码数据缺失，无法判断</li>
-<li>✅ 检查项6：PE估值合理——PE 13.44倍，PB 2.42倍，银行股估值处于合理偏低区间，满足</li>
+<li>❌ 檢查項1：多頭排列——當前為空頭排列（MA5 331.76 &lt; MA10 336.36 &lt; MA20 337.65），不滿足</li>
+<li>✅ 檢查項2：乖離率合理——相對MA5乖離率-3.45%，處於安全範圍內（&lt;5%），滿足</li>
+<li>⚠️ 檢查項3：量能配合——縮量回調（0.49倍），拋壓減輕但未見明顯放量支撐，訊號中性</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認，需自行核查；大盤VIX高企為系統性風險</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷</li>
+<li>✅ 檢查項6：PE估值合理——PE 13.44倍，PB 2.42倍，銀行股估值處於合理偏低區間，滿足</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 65%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 20%</li>
-<li>🌐 市场环境: 10%</li>
+<li>🌐 市場環境: 10%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: PE估值13.44倍处于合理区间，ROE 18%盈利能力强劲，具备基本面安全边际<br />
-<strong>🐻 最强看空信号</strong>: 均线空头排列（MA5<MA10<MA20）叠加大盘VIX高达27，系统性下行风险主导</p>
+<p><strong>🐂 最強看多訊號</strong>: PE估值13.44倍處於合理區間，ROE 18%盈利能力強勁，具備基本面安全邊際<br />
+<strong>🐻 最強看空訊號</strong>: 均線空頭排列（MA5&lt;MA10&lt;MA20）疊加大盤VIX高達27，系統性下行風險主導</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-09-30</td>
-  <td style="text-align:right;">501.72 亿美元</td>
-  <td style="text-align:right;">149.36 亿美元</td>
-  <td style="text-align:right;">331.61 亿美元</td>
-  <td style="text-align:right;">18.01%</td>
-  <td style="text-align:right;">8.06%</td>
-  <td style="text-align:right;">6.36%</td>
-  <td style="text-align:right;">0.00%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>501.72 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>149.36 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>331.61 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>18.01%</dd></div><div class="stat"><dt>營收同比</dt><dd>8.06%</dd></div><div class="stat"><dt>淨利同比</dt><dd>6.36%</dd></div><div class="stat"><dt>毛利率</dt><dd>0.00%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">6.1500 美元</td>
-  <td style="text-align:right;">4</td>
-  <td style="text-align:right;">1.92%</td>
-  <td style="text-align:center;">2026-10-06</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>6.1500 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>1.92%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-10-06</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Financial Services / Banks - Diversified</p>
 
-<p><em>📋 数据来源：行情数据：fallback降级来源（实时价格为估算值）；日线数据：storage.get<em>analysis</em>context（最新完整日线2026-11-18）；技术数据：partial部分可用（含盘中实时叠加）；基本面数据：realtime<em>quote；筹码数据：缺失；新闻数据：缺失；大盘摘要：market</em>review_runtime（不可信背景参考）</em></p>
+<p><em>📋 資料來源：行情資料：fallback降級來源（即時價格為估算值）；日線資料：storage.get<em>analysis</em>context（最新完整日線2026-11-18）；技術資料：partial部分可用（含盤中即時疊加）；基本面資料：realtime<em>quote；籌碼資料：缺失；新聞資料：缺失；大盤摘要：market</em>review_runtime（不可信背景參考）</em></p>
+</section>
+<section class="card">
+<h2 id="s-BAC">🟠 Bank of America Corporation (BAC)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🟠 Bank of America Corporation (BAC)</h2>
+<p><strong>💭 輿情情緒</strong>: 技術面空頭排列疊加大盤高波動，市場情緒偏謹慎防禦，短期多頭訊號缺失。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026年Q3（截至2026-09-30）：營業收入299.58億美元，歸母淨利潤65.41億美元，ROE為10.73%，基本面尚可；但經營現金流為負需持續關注，暫無更新業績預告資料。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 技术面空头排列叠加大盘高波动，市场情绪偏谨慎防御，短期多头信号缺失。<br />
-<strong>📊 业绩预期</strong>: 最近报告期2026年Q3（截至2026-09-30）：营业收入299.58亿美元，归母净利润65.41亿美元，ROE为10.73%，基本面尚可；但经营现金流为负需持续关注，暂无更新业绩预告数据。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：均线空头排列（MA5<MA10<MA20），三条均线均在现价上方形成压力，技术面趋势向下。</li>
-<li>风险点2：大盘系统性下行，VIX单日暴升10%至27.03，道指跌1.65%，市场整体风险偏好显著下降，银行股受系统性压力。</li>
-<li>风险点3：经营现金流为负（-64.99亿美元），需关注后续财报改善情况。</li>
-<li>风险点4：行情数据为降级（fallback）状态，实时数据质量受限，盘中判断存在不确定性。</li>
+<li>風險點1：均線空頭排列（MA5&lt;MA10&lt;MA20），三條均線均在現價上方形成壓力，技術面趨勢向下。</li>
+<li>風險點2：大盤系統性下行，VIX單日暴升10%至27.03，道指跌1.65%，市場整體風險偏好顯著下降，銀行股受系統性壓力。</li>
+<li>風險點3：經營現金流為負（-64.99億美元），需關注後續財報改善情況。</li>
+<li>風險點4：行情資料為降級（fallback）狀態，即時資料品質受限，盤中判斷存在不確定性。</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：PE仅11.60倍，PB仅1.24倍，估值处于历史偏低区间，具备一定安全边际。</li>
-<li>利好2：TTM股息率约2.39%，分红稳定（年内4次分红），对长线价值投资者有一定吸引力。</li>
-<li>利好3：乖离率-2.05%，价格在MA5附近，若大盘企稳可能出现技术性反弹。</li>
+<li>利好1：PE僅11.60倍，PB僅1.24倍，估值處於歷史偏低區間，具備一定安全邊際。</li>
+<li>利好2：TTM股息率約2.39%，分紅穩定（年內4次分紅），對長線價值投資者有一定吸引力。</li>
+<li>利好3：乖離率-2.05%，價格在MA5附近，若大盤企穩可能出現技術性反彈。</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内无可用新闻数据，消息面无法判断，请自行关注美联储政策动态及银行业监管动向。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，訊息面無法判斷，請自行關注美聯儲政策動態及銀行業監管動向。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🟠 减仓</strong> | 看空</p>
+<p><strong>🟠 減倉</strong> | 看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 空头排列叠加大盘系统性回调，美国银行当前不宜持仓，建议减仓观望等待趋势反转确认。</p>
+  <p><strong>一句話決策</strong>: 空頭排列疊加大盤系統性回撥，美國銀行當前不宜持倉，建議減倉觀望等待趨勢反轉確認。</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 今日内</p>
+<p>⏰ <strong>時效性</strong>: 今日內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者严禁介入：均线空头排列（MA5<MA10<MA20），大盘VIX升至27高波动区，等待均线重新多头排列后再考虑建仓，当前观望。</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者嚴禁介入：均線空頭排列（MA5&lt;MA10&lt;MA20），大盤VIX升至27高波動區，等待均線重新多頭排列後再考慮建倉，當前觀望。</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者建议减仓：可先减至2成以下轻仓，若价格跌破48.00美元止损线则清仓离场，不宜加仓摊平。</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者建議減倉：可先減至2成以下輕倉，若價格跌破48.00美元止損線則清倉離場，不宜加倉攤平。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>48.59</dd></div><div class="stat"><dt>昨收</dt><dd>48.91</dd></div><div class="stat"><dt>開盤</dt><dd>49.31</dd></div><div class="stat"><dt>最高</dt><dd>49.37</dd></div><div class="stat"><dt>最低</dt><dd>48.04</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-0.65%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-0.32</dd></div><div class="stat"><dt>振幅</dt><dd>2.71%</dd></div><div class="stat"><dt>成交量</dt><dd>1802.39 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>48.59</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(49.61) &lt; MA10(49.99) &lt; MA20(50.21)，三線均位於現價上方，形成系統性壓制 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>48.59</td>
-  <td>48.91</td>
-  <td>49.31</td>
-  <td>49.37</td>
-  <td>48.04</td>
-  <td>-0.65%</td>
-  <td>-0.32</td>
-  <td>2.71%</td>
-  <td>1802.39 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>48.59</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 空头排列：MA5(49.61) &lt; MA10(49.99) &lt; MA20(50.21)，三线均位于现价上方，形成系统性压制 | 多头排列: ❌ 否 | 趋势强度: 25/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>48.59</td>
 </tr>
 <tr>
@@ -1761,305 +1270,201 @@
   <td>50.212</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-2.05% 安全</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>48.0</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>49.61</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (缩量) | 换手率 None%<br />
-💡 <em>成交量较昨日仅0.45倍，明显缩量；但在空头排列背景下，缩量回调更多反映买盘不足而非主力洗盘，需谨慎解读。</em></p>
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>成交量較昨日僅0.45倍，明顯縮量；但在空頭排列背景下，縮量回調更多反映買盤不足而非主力洗盤，需謹慎解讀。</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>观察</td>
-  <td>2026-11-19T15:50:00-05:00（收盘前10分钟确认日线收盘位置）</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>觀察</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19T15:50:00-05:00（收盤前10分鐘確認日線收盤位置）</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：关注48.00美元支撑是否守住，若跌破则执行止损清仓</li>
-<li>观察条件2：关注成交量是否出现放量企稳信号（量比&gt;1.5倍且价格收复48.59美元上方）</li>
-<li>观察条件3：关注大盘VIX是否回落至25以下，若继续上行则加快减仓节奏</li>
+<li>觀察條件1：關注48.00美元支撐是否守住，若跌破則執行止損清倉</li>
+<li>觀察條件2：關注成交量是否出現放量企穩訊號（量比&gt;1.5倍且價格收復48.59美元上方）</li>
+<li>觀察條件3：關注大盤VIX是否回落至25以下，若繼續上行則加快減倉節奏</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情数据为fallback降级状态，技术数据partial部分可用，筹码数据缺失，新闻数据缺失，综合数据质量评分75/100；盘中实时数据存在不确定性，结论置信度设为低。</p>
+<p><strong>置信度理由</strong>: 行情資料為fallback降級狀態，技術資料partial部分可用，籌碼資料缺失，新聞資料缺失，綜合資料品質評分75/100；盤中即時資料存在不確定性，結論置信度設為低。</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据为fallback降级，盘中估算价48.59美元非实时确认价，存在偏差风险</li>
-<li>技术数据partial部分可用，量比、换手率等关键盘中指标缺失，无法全面判断盘中资金动向</li>
-<li>筹码分布数据完全缺失，无法判断筹码结构健康度</li>
-<li>新闻数据完全缺失，消息面风险无法评估</li>
+<li>行情資料為fallback降級，盤中估算價48.59美元非即時確認價，存在偏差風險</li>
+<li>技術資料partial部分可用，量比、換手率等關鍵盤中指標缺失，無法全面判斷盤中資金動向</li>
+<li>籌碼分佈資料完全缺失，無法判斷籌碼結構健康度</li>
+<li>新聞資料完全缺失，訊息面風險無法評估</li>
 <li>quote: fallback</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>暂不设置买点，需等待均线重新多头排列（MA5>MA10>MA20）后再考虑，参考价位约47.00美元附近若出现止跌信号。</td>
+  <td>🎯 理想買入點</td>
+  <td>暫不設定買點，需等待均線重新多頭排列（MA5>MA10>MA20）後再考慮，參考價位約47.00美元附近若出現止跌訊號。</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>若价格企稳于47.50美元并放量收阳，可轻仓试探，仓位不超过2成。</td>
+  <td>🔵 次優買入點</td>
+  <td>若價格企穩於47.50美元並放量收陽，可輕倉試探，倉位不超過2成。</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>48.00美元（跌破则清仓，约为当前价下跌1.2%）</td>
+  <td>🛑 止損位</td>
+  <td>48.00美元（跌破則清倉，約為當前價下跌1.2%）</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>若持有轻仓，短期压力位49.61美元（MA5），突破后看49.99美元（MA10）</td>
+  <td>🎊 目標位</td>
+  <td>若持有輕倉，短期壓力位49.61美元（MA5），突破後看49.99美元（MA10）</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：0-2成（当前阶段以空仓或极轻仓为主）</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：0-2成（當前階段以空倉或極輕倉為主）</p>
 
 <ul>
-<li>建仓策略: 当前不建议新建仓位；持仓者分批减仓，第一批减至半仓，若跌破48.00美元清仓；等待均线多头排列确认后再分批建仓。</li>
-<li>风控策略: 设置硬止损48.00美元；大盘VIX持续高于25期间不加仓；仓位不超过总资金2成；禁止在空头排列中摊平成本。</li>
+<li>建倉策略: 當前不建議新建倉位；持倉者分批減倉，第一批減至半倉，若跌破48.00美元清倉；等待均線多頭排列確認後再分批建倉。</li>
+<li>風控策略: 設定硬止損48.00美元；大盤VIX持續高於25期間不加倉；倉位不超過總資金2成；禁止在空頭排列中攤平成本。</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——当前为空头排列（MA5<MA10<MA20），不满足买入条件</li>
-<li>✅ 检查项2：乖离率合理——乖离率-2.05%，处于安全范围内（&lt;5%）</li>
-<li>⚠️ 检查项3：量能配合——成交量0.45倍缩量，但空头背景下缩量意义存疑，非明确洗盘信号</li>
-<li>⚠️ 检查项4：无重大利空——新闻数据缺失无法判断，大盘系统性下行构成环境利空</li>
-<li>⚠️ 检查项5：筹码健康——筹码数据缺失，无法判断</li>
-<li>✅ 检查项6：PE估值合理——PE约11.60倍，PB约1.24倍，估值合理偏低</li>
+<li>❌ 檢查項1：多頭排列——當前為空頭排列（MA5&lt;MA10&lt;MA20），不滿足買入條件</li>
+<li>✅ 檢查項2：乖離率合理——乖離率-2.05%，處於安全範圍內（&lt;5%）</li>
+<li>⚠️ 檢查項3：量能配合——成交量0.45倍縮量，但空頭背景下縮量意義存疑，非明確洗盤訊號</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失無法判斷，大盤系統性下行構成環境利空</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷</li>
+<li>✅ 檢查項6：PE估值合理——PE約11.60倍，PB約1.24倍，估值合理偏低</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 55%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 55%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 25%</li>
-<li>🌐 市场环境: 15%</li>
+<li>🌐 市場環境: 15%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: PE/PB估值偏低（PE=11.60，PB=1.24），具备安全边际<br />
-<strong>🐻 最强看空信号</strong>: 均线空头排列（MA5<MA10<MA20），三线全部压制现价</p>
+<p><strong>🐂 最強看多訊號</strong>: PE/PB估值偏低（PE=11.60，PB=1.24），具備安全邊際<br />
+<strong>🐻 最強看空訊號</strong>: 均線空頭排列（MA5&lt;MA10&lt;MA20），三線全部壓制現價</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-09-30</td>
-  <td style="text-align:right;">299.58 亿美元</td>
-  <td style="text-align:right;">65.41 亿美元</td>
-  <td style="text-align:right;">-64.99 亿美元</td>
-  <td style="text-align:right;">10.73%</td>
-  <td style="text-align:right;">3.16%</td>
-  <td style="text-align:right;">-17.23%</td>
-  <td style="text-align:right;">0.00%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>299.58 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>65.41 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>-64.99 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>10.73%</dd></div><div class="stat"><dt>營收同比</dt><dd>3.16%</dd></div><div class="stat"><dt>淨利同比</dt><dd>-17.23%</dd></div><div class="stat"><dt>毛利率</dt><dd>0.00%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">1.1600 美元</td>
-  <td style="text-align:right;">4</td>
-  <td style="text-align:right;">2.39%</td>
-  <td style="text-align:center;">2026-09-04</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>1.1600 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>2.39%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-09-04</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Financial Services / Banks - Diversified</p>
 
-<p><em>📋 数据来源：数据来源：行情数据（fallback降级）、日线数据（storage可用，截至2026-11-18）、技术数据（partial部分可用，含盘中实时叠加）、基本面数据（realtime_quote可用）；筹码数据缺失、新闻数据缺失；综合数据质量评分75/100，置信度低。</em></p>
+<p><em>📋 資料來源：資料來源：行情資料（fallback降級）、日線資料（storage可用，截至2026-11-18）、技術資料（partial部分可用，含盤中即時疊加）、基本面資料（realtime_quote可用）；籌碼資料缺失、新聞資料缺失；綜合資料品質評分75/100，置信度低。</em></p>
+</section>
+<section class="card">
+<h2 id="s-NVDA">🟠 NVIDIA Corporation (NVDA)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🟠 NVIDIA Corporation (NVDA)</h2>
+<p><strong>💭 輿情情緒</strong>: 新聞資料缺失，結合大盤環境判斷市場情緒偏悲觀防禦，NVDA短期情緒承壓。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026-10-31，營業收入約3618億元，歸母淨利潤約2263億元，經營現金流240.77億元，ROE 117.36%，基本面極為強勁。但當前技術面弱勢與基本面形成背離，屬於"基本面偏多，技術面尚未確認"，需等待技術面反轉訊號。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 新闻数据缺失，结合大盘环境判断市场情绪偏悲观防御，NVDA短期情绪承压。<br />
-<strong>📊 业绩预期</strong>: 最近报告期2026-10-31，营业收入约3618亿元，归母净利润约2263亿元，经营现金流240.77亿元，ROE 117.36%，基本面极为强劲。但当前技术面弱势与基本面形成背离，属于"基本面偏多，技术面尚未确认"，需等待技术面反转信号。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：大盘系统性风险——VIX指数单日暴升10.06%至27.03，三大指数全线下跌，道指领跌1.65%，整体市场进入高波动防御模式，NVDA作为高Beta股票下行压力更大。</li>
-<li>风险点2：均线空头排列发散——MA5/MA10/MA20呈强势空头排列且三线距离持续扩大，趋势强度仅10/100，技术面无反转信号。</li>
-<li>风险点3：实时行情数据降级——当前行情数据为fallback，技术数据为partial，价格及量能数据可信度受限，决策需保守对待。</li>
-<li>风险点4：日内大幅低开——今日开盘152.92元，盘中最低147.82元，盘中跌幅超3%，显示当日抛压持续。</li>
+<li>風險點1：大盤系統性風險——VIX指數單日暴升10.06%至27.03，三大指數全線下跌，道指領跌1.65%，整體市場進入高波動防禦模式，NVDA作為高Beta股票下行壓力更大。</li>
+<li>風險點2：均線空頭排列發散——MA5/MA10/MA20呈強勢空頭排列且三線距離持續擴大，趨勢強度僅10/100，技術面無反轉訊號。</li>
+<li>風險點3：即時行情資料降級——當前行情資料為fallback，技術資料為partial，價格及量能資料可信度受限，決策需保守對待。</li>
+<li>風險點4：日內大幅低開——今日開盤152.92元，盤中最低147.82元，盤中跌幅超3%，顯示當日拋壓持續。</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：RSI超卖（18.4&lt;30）——极度超卖区域理论上存在技术性反弹动能，但需等待价格实际企稳确认，不可单独作为买入依据。</li>
-<li>利好2：基本面强劲——PE仅15.94（对AI芯片龙头属于合理估值），ROE高达117.36%，营收及净利润数据优异，长期基本面支撑股价底部。</li>
+<li>利好1：RSI超賣（18.4&lt;30）——極度超賣區域理論上存在技術性反彈動能，但需等待價格實際企穩確認，不可單獨作為買入依據。</li>
+<li>利好2：基本面強勁——PE僅15.94（對AI晶片龍頭屬於合理估值），ROE高達117.36%，營收及淨利潤資料優異，長期基本面支撐股價底部。</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内无可用新闻数据，消息面无法判断，请关注NVDA官方公告及英伟达财报动态。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，訊息面無法判斷，請關注NVDA官方公告及輝達財報動態。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🟠 减仓</strong> | 看空</p>
+<p><strong>🟠 減倉</strong> | 看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 空头排列发散下行，RSI超卖但趋势未反转，持仓者轻仓防守、空仓者严禁抄底</p>
+  <p><strong>一句話決策</strong>: 空頭排列發散下行，RSI超賣但趨勢未反轉，持倉者輕倉防守、空倉者嚴禁抄底</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 本周内</p>
+<p>⏰ <strong>時效性</strong>: 本週內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者：严禁抄底！空头排列未破坏前不建仓，等待均线重新多头排列（MA5>MA10>MA20）后再考虑介入，当前仅观察RSI是否出现底背离确认。</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：嚴禁抄底！空頭排列未破壞前不建倉，等待均線重新多頭排列（MA5>MA10>MA20）後再考慮介入，當前僅觀察RSI是否出現底背離確認。</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者：建议逢反弹至MA5（约154.76元）附近减仓至2成以下，若价格跌破147.82元日内低点则立即止损清仓，不建议加仓摊薄。</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：建議逢反彈至MA5（約154.76元）附近減倉至2成以下，若價格跌破147.82元日內低點則立即止損清倉，不建議加倉攤薄。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>148.39</dd></div><div class="stat"><dt>昨收</dt><dd>150.96</dd></div><div class="stat"><dt>開盤</dt><dd>152.92</dd></div><div class="stat"><dt>最高</dt><dd>158.13</dd></div><div class="stat"><dt>最低</dt><dd>147.82</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-1.70%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-2.57</dd></div><div class="stat"><dt>振幅</dt><dd>6.83%</dd></div><div class="stat"><dt>成交量</dt><dd>2.11 億股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>148.39</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 強勢空頭排列：MA5(154.76) &lt; MA10(164.79) &lt; MA20(185.85)，三線發散下行，趨勢惡化明顯 | 多頭排列: ❌ 否 | 趨勢強度: 10/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>148.39</td>
-  <td>150.96</td>
-  <td>152.92</td>
-  <td>158.13</td>
-  <td>147.82</td>
-  <td>-1.70%</td>
-  <td>-2.57</td>
-  <td>6.83%</td>
-  <td>2.11 亿股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>148.39</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 强势空头排列：MA5(154.76) &lt; MA10(164.79) &lt; MA20(185.85)，三线发散下行，趋势恶化明显 | 多头排列: ❌ 否 | 趋势强度: 10/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>148.39</td>
 </tr>
 <tr>
@@ -2075,305 +1480,201 @@
   <td>185.85</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-4.12% 警戒</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>147.82</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>154.76</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (缩量) | 换手率 None%<br />
-💡 <em>成交量较昨日0.61倍，缩量下跌理论上抛压有所减轻，但在空头排列背景下缩量下跌可能是主力不护盘、自然下滑，反弹高度存疑，量比与换手率数据缺失，无法精确判断。</em></p>
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>成交量較昨日0.61倍，縮量下跌理論上拋壓有所減輕，但在空頭排列背景下縮量下跌可能是主力不護盤、自然下滑，反彈高度存疑，量比與換手率資料缺失，無法精確判斷。</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>止损止盈预警</td>
-  <td>今日美东时间15:30（收盘前30分钟），观察尾盘是否出现护盘或抛售加速；明日盘前关注是否有重大公告。</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>止損止盈預警</dd></div><div class="stat"><dt>下次檢查</dt><dd>今日美東時間15:30（收盤前30分鐘），觀察尾盤是否出現護盤或拋售加速；明日盤前關注是否有重大公告。</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：147.82元是否守住——若跌破今日最低点147.82元，持仓者立即止损，空仓者继续观望。</li>
-<li>观察条件2：是否出现放量企稳——若在147-149元区间出现放量（成交量较近日均量明显放大）且收出阳线，可视为短期超卖反弹信号，但不改变空头排列大趋势。</li>
-<li>观察条件3：大盘VIX动向——若VIX继续上行超过30，NVDA下行压力将进一步加大，需更保守应对。</li>
+<li>觀察條件1：147.82元是否守住——若跌破今日最低點147.82元，持倉者立即止損，空倉者繼續觀望。</li>
+<li>觀察條件2：是否出現放量企穩——若在147-149元區間出現放量（成交量較近日均量明顯放大）且收出陽線，可視為短期超賣反彈訊號，但不改變空頭排列大趨勢。</li>
+<li>觀察條件3：大盤VIX動向——若VIX繼續上行超過30，NVDA下行壓力將進一步加大，需更保守應對。</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 置信度为低：行情数据为fallback降级、技术数据为partial部分可用、筹码数据缺失、新闻数据缺失，多项关键数据质量受限，当前结论主要基于均线系统和趋势强度判断，实时精确性不足。</p>
+<p><strong>置信度理由</strong>: 置信度為低：行情資料為fallback降級、技術資料為partial部分可用、籌碼資料缺失、新聞資料缺失，多項關鍵資料品質受限，當前結論主要基於均線系統和趨勢強度判斷，即時精確性不足。</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据为fallback降级来源，当前盘中价格148.39元为估算值，实际成交价可能存在偏差。</li>
-<li>技术数据为partial，量比、换手率等关键量能指标缺失，无法完整判断资金流向。</li>
-<li>筹码分布数据完全缺失，无法判断获利比例、平均成本及筹码集中度。</li>
-<li>新闻数据完全缺失，消息面风险（减持、业绩预警、监管动态等）无法排查。</li>
+<li>行情資料為fallback降級來源，當前盤中價格148.39元為估算值，實際成交價可能存在偏差。</li>
+<li>技術資料為partial，量比、換手率等關鍵量能指標缺失，無法完整判斷資金流向。</li>
+<li>籌碼分佈資料完全缺失，無法判斷獲利比例、平均成本及籌碼集中度。</li>
+<li>新聞資料完全缺失，訊息面風險（減持、業績預警、監管動態等）無法排查。</li>
 <li>quote: fallback</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>暂无理想买入点：空头排列未破坏前严禁建仓，若未来MA5上穿MA10且价格回踩MA5获支撑，可考虑在MA5附近（届时价格待观察）轻仓介入。</td>
+  <td>🎯 理想買入點</td>
+  <td>暫無理想買入點：空頭排列未破壞前嚴禁建倉，若未來MA5上穿MA10且價格回踩MA5獲支撐，可考慮在MA5附近（屆時價格待觀察）輕倉介入。</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>暂无，等待均线多头排列重建后再评估MA10支撑位。</td>
+  <td>🔵 次優買入點</td>
+  <td>暫無，等待均線多頭排列重建後再評估MA10支撐位。</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>147.82元（今日日内低点，跌破则加速下行风险极大，持仓者立即止损）</td>
+  <td>🛑 止損位</td>
+  <td>147.82元（今日日內低點，跌破則加速下行風險極大，持倉者立即止損）</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>反弹目标位：154.76元（MA5压力位），若有持仓可在此减仓；若反弹至164.79元（MA10）则为超预期反弹，仍建议减仓不加仓。</td>
+  <td>🎊 目標位</td>
+  <td>反彈目標位：154.76元（MA5壓力位），若有持倉可在此減倉；若反彈至164.79元（MA10）則為超預期反彈，仍建議減倉不加倉。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：0-2成（极轻仓或空仓）</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：0-2成（極輕倉或空倉）</p>
 
 <ul>
-<li>建仓策略: 当前不建议新建仓位。若已持仓，反弹至MA5（154.76元）附近分批减仓，第一批减至5成，第二批减至2成以下，不追加。</li>
-<li>风控策略: 严格执行止损：跌破147.82元日内低点立即清仓；反弹不超MA5则不加仓；大盘VIX维持25+期间保持低仓位；等待均线系统重新多头排列后再重新评估。</li>
+<li>建倉策略: 當前不建議新建倉位。若已持倉，反彈至MA5（154.76元）附近分批減倉，第一批減至5成，第二批減至2成以下，不追加。</li>
+<li>風控策略: 嚴格執行止損：跌破147.82元日內低點立即清倉；反彈不超MA5則不加倉；大盤VIX維持25+期間保持低倉位；等待均線系統重新多頭排列後再重新評估。</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——MA5(154.76)<MA10(164.79)<MA20(185.85)，强势空头排列发散，不满足做多前提</li>
-<li>✅ 检查项2：乖离率合理——相对MA5乖离率-4.12%，处于安全范围内（&lt;5%），但方向向下</li>
-<li>⚠️ 检查项3：量能配合——成交量0.61倍缩量，缩量下跌抛压略减，但量比/换手率数据缺失，无法完整判断</li>
-<li>⚠️ 检查项4：无重大利空——新闻数据缺失无法判断消息面，大盘VIX暴升至27.03构成系统性风险</li>
-<li>⚠️ 检查项5：筹码健康——筹码分布数据缺失，无法判断获利比例和集中度</li>
-<li>✅ 检查项6：PE估值合理——PE动态仅15.94，对AI芯片龙头属于合理甚至偏低估值，基本面无高估风险</li>
+<li>❌ 檢查項1：多頭排列——MA5(154.76)&lt;MA10(164.79)&lt;MA20(185.85)，強勢空頭排列發散，不滿足做多前提</li>
+<li>✅ 檢查項2：乖離率合理——相對MA5乖離率-4.12%，處於安全範圍內（&lt;5%），但方向向下</li>
+<li>⚠️ 檢查項3：量能配合——成交量0.61倍縮量，縮量下跌拋壓略減，但量比/換手率資料缺失，無法完整判斷</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失無法判斷訊息面，大盤VIX暴升至27.03構成系統性風險</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料缺失，無法判斷獲利比例和集中度</li>
+<li>✅ 檢查項6：PE估值合理——PE動態僅15.94，對AI晶片龍頭屬於合理甚至偏低估值，基本面無高估風險</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 70%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 70%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 20%</li>
-<li>🌐 市场环境: 5%</li>
+<li>🌐 市場環境: 5%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: RSI超卖（18.4&lt;30）极度超卖，叠加基本面强劲（PE15.94、ROE117%），长期价值支撑<br />
-<strong>🐻 最强看空信号</strong>: 强势空头排列发散（MA5<MA10<MA20，趋势强度10/100），大盘VIX暴升至27.03系统性风险</p>
+<p><strong>🐂 最強看多訊號</strong>: RSI超賣（18.4&lt;30）極度超賣，疊加基本面強勁（PE15.94、ROE117%），長期價值支撐<br />
+<strong>🐻 最強看空訊號</strong>: 強勢空頭排列發散（MA5&lt;MA10&lt;MA20，趨勢強度10/100），大盤VIX暴升至27.03系統性風險</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-10-31</td>
-  <td style="text-align:right;">3618.08 亿美元</td>
-  <td style="text-align:right;">2262.57 亿美元</td>
-  <td style="text-align:right;">240.77 亿美元</td>
-  <td style="text-align:right;">117.36%</td>
-  <td style="text-align:right;">103.20%</td>
-  <td style="text-align:right;">107.70%</td>
-  <td style="text-align:right;">74.92%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-10-31</dd></div><div class="stat"><dt>營業收入</dt><dd>3618.08 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>2262.57 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>240.77 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>117.36%</dd></div><div class="stat"><dt>營收同比</dt><dd>103.20%</dd></div><div class="stat"><dt>淨利同比</dt><dd>107.70%</dd></div><div class="stat"><dt>毛利率</dt><dd>74.92%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">0.5200 美元</td>
-  <td style="text-align:right;">4</td>
-  <td style="text-align:right;">0.35%</td>
-  <td style="text-align:center;">2026-09-10</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.5200 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.35%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-09-10</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Technology / Semiconductors</p>
 
-<p><em>📋 数据来源：数据来源：分析上下文包（pack<em>version=1.0）；行情数据来源=fallback（降级）；日线数据来源=storage.get</em>analysis<em>context（可用）；技术数据来源=partial（部分可用，含盘中实时覆盖）；筹码数据=缺失；基本面数据来源=realtime</em>quote（可用）；新闻数据=缺失；大盘摘要来源=market<em>review</em>runtime（不可信背景数据）。数据质量评分75/100，综合置信度：低。</em></p>
+<p><em>📋 資料來源：資料來源：分析上下文包（pack<em>version=1.0）；行情資料來源=fallback（降級）；日線資料來源=storage.get</em>analysis<em>context（可用）；技術資料來源=partial（部分可用，含盤中即時覆蓋）；籌碼資料=缺失；基本面資料來源=realtime</em>quote（可用）；新聞資料=缺失；大盤摘要來源=market<em>review</em>runtime（不可信背景資料）。資料品質評分75/100，綜合置信度：低。</em></p>
+</section>
+<section class="card">
+<h2 id="s-GOOGL">🟠 Alphabet Inc. (GOOGL)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🟠 Alphabet Inc. (GOOGL)</h2>
+<p><strong>💭 輿情情緒</strong>: 技術面空頭、大盤恐慌、新聞缺失三重壓力疊加，短期情緒偏空，基本面優質構成中長期支撐但短期無法對抗趨勢。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026年9月30日季報顯示營收1275.77億美元、淨利潤261.70億美元、經營現金流422.90億美元，盈利能力強勁，ROE44.3%遠超行業均值。基本面無明顯惡化跡象，當前下跌更多反映市場情緒而非基本面變化。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 技术面空头、大盘恐慌、新闻缺失三重压力叠加，短期情绪偏空，基本面优质构成中长期支撑但短期无法对抗趋势。<br />
-<strong>📊 业绩预期</strong>: 最近报告期2026年9月30日季报显示营收1275.77亿美元、净利润261.70亿美元、经营现金流422.90亿美元，盈利能力强劲，ROE44.3%远超行业均值。基本面无明显恶化迹象，当前下跌更多反映市场情绪而非基本面变化。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：技术面空头排列确立，MA5<MA10<MA20三线向下发散，趋势系统性恶化，做多胜率低。</li>
-<li>风险点2：大盘环境高度恶化，VIX暴升至27.03高波动警戒区，道指领跌1.65%，系统性卖压下个股难以独善其身。</li>
-<li>风险点3：今日盘中已从开盘294.12元大幅下探至279元区域，单日振幅超5%，盘中走势极度疲弱，跌破今日低点278.75元将打开更大下行空间。</li>
-<li>风险点4：新闻数据完全缺失，无法排除潜在利空消息（监管动态、竞争格局变化等），信息不对称风险上升。</li>
+<li>風險點1：技術面空頭排列確立，MA5&lt;MA10&lt;MA20三線向下發散，趨勢系統性惡化，做多勝率低。</li>
+<li>風險點2：大盤環境高度惡化，VIX暴升至27.03高波動警戒區，道指領跌1.65%，系統性賣壓下個股難以獨善其身。</li>
+<li>風險點3：今日盤中已從開盤294.12元大幅下探至279元區域，單日振幅超5%，盤中走勢極度疲弱，跌破今日低點278.75元將開啟更大下行空間。</li>
+<li>風險點4：新聞資料完全缺失，無法排除潛在利空訊息（監管動態、競爭格局變化等），資訊不對稱風險上升。</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：基本面扎实，PE仅14.57倍处于历史低位，ROE高达44.3%，经营现金流422.9亿美元，估值具备长期吸引力。</li>
-<li>利好2：乖离率-1.84%处于安全区间，若大盘企稳则技术面存在反弹修复空间，但需等待技术确认。</li>
+<li>利好1：基本面紮實，PE僅14.57倍處於歷史低位，ROE高達44.3%，經營現金流422.9億美元，估值具備長期吸引力。</li>
+<li>利好2：乖離率-1.84%處於安全區間，若大盤企穩則技術面存在反彈修復空間，但需等待技術確認。</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内无可用新闻数据，新闻数据源缺失，无法提供舆情参考，请投资者自行关注官方公告及主流财经媒体。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，新聞資料來源缺失，無法提供輿情參考，請投資者自行關注官方公告及主流財經媒體。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🟠 减仓</strong> | 看空</p>
+<p><strong>🟠 減倉</strong> | 看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 空头排列叠加大盘系统性下跌，减仓降低风险，等待技术企稳再重新布局。</p>
+  <p><strong>一句話決策</strong>: 空頭排列疊加大盤系統性下跌，減倉降低風險，等待技術企穩再重新佈局。</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 今日内</p>
+<p>⏰ <strong>時效性</strong>: 今日內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者严禁建仓：均线空头排列、大盘VIX高达27，等待MA5重新上穿MA10且价格企稳于280元上方再观察入场机会，切勿抄底。</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者嚴禁建倉：均線空頭排列、大盤VIX高達27，等待MA5重新上穿MA10且價格企穩於280元上方再觀察入場機會，切勿抄底。</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者建议减仓至2成以下底仓：当前价格已跌破MA5/MA10/MA20，若价格跌破278.75元（今日低点）应果断止损，基本面底仓可留待技术面修复。</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者建議減倉至2成以下底倉：當前價格已跌破MA5/MA10/MA20，若價格跌破278.75元（今日低點）應果斷止損，基本面底倉可留待技術面修復。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>279.01</dd></div><div class="stat"><dt>昨收</dt><dd>282.44</dd></div><div class="stat"><dt>開盤</dt><dd>294.12</dd></div><div class="stat"><dt>最高</dt><dd>295.43</dd></div><div class="stat"><dt>最低</dt><dd>278.75</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-1.21%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-3.43</dd></div><div class="stat"><dt>振幅</dt><dd>5.91%</dd></div><div class="stat"><dt>成交量</dt><dd>2650.66 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>279.01</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(284.23) &lt; MA10(287.36) &lt; MA20(292.51)，三線向下發散，趨勢持續惡化 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>279.01</td>
-  <td>282.44</td>
-  <td>294.12</td>
-  <td>295.43</td>
-  <td>278.75</td>
-  <td>-1.21%</td>
-  <td>-3.43</td>
-  <td>5.91%</td>
-  <td>2650.66 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>279.01</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 空头排列：MA5(284.23) &lt; MA10(287.36) &lt; MA20(292.51)，三线向下发散，趋势持续恶化 | 多头排列: ❌ 否 | 趋势强度: 25/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>279.01</td>
 </tr>
 <tr>
@@ -2389,305 +1690,201 @@
   <td>292.51</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-1.84% 安全</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>278.75</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>284.23</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (平量) | 换手率 None%<br />
-💡 <em>量比数据缺失，仅知成交量约2650万股、较昨日0.97倍接近平量；下跌过程中量能未明显萎缩，抛压尚未完全释放，不具备缩量企稳特征。</em></p>
+<p><strong>成交量</strong>: 量比 None (平量) | 換手率 None%<br />
+💡 <em>量比資料缺失，僅知成交量約2650萬股、較昨日0.97倍接近平量；下跌過程中量能未明顯萎縮，拋壓尚未完全釋放，不具備縮量企穩特徵。</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>止损止盈预警</td>
-  <td>2026-11-19 15:30 ET（收盘前30分钟，评估尾盘走势与均线位置关系）</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>止損止盈預警</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19 15:30 ET（收盤前30分鐘，評估尾盤走勢與均線位置關係）</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：价格是否跌破今日低点278.75元——若跌破，持仓者立即全部止损出局。</li>
-<li>观察条件2：收盘前30分钟（约15:30 ET）价格是否收复MA5(284.23元)上方——若收复则下调卖出紧迫性，若未收复则确认减仓执行。</li>
-<li>观察条件3：大盘VIX是否进一步上升超过28——若VIX继续走高，加速减仓节奏。</li>
+<li>觀察條件1：價格是否跌破今日低點278.75元——若跌破，持倉者立即全部止損出局。</li>
+<li>觀察條件2：收盤前30分鐘（約15:30 ET）價格是否收復MA5(284.23元)上方——若收復則下調賣出緊迫性，若未收復則確認減倉執行。</li>
+<li>觀察條件3：大盤VIX是否進一步上升超過28——若VIX繼續走高，加速減倉節奏。</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情数据为fallback降级状态、技术数据部分可用、筹码与新闻数据均缺失，盘中实时价格为估算值，综合置信度为中等。空头排列与大盘环境判断相对确定，但精确价位与量能判断受数据质量限制。</p>
+<p><strong>置信度理由</strong>: 行情資料為fallback降級狀態、技術資料部分可用、籌碼與新聞資料均缺失，盤中即時價格為估算值，綜合置信度為中等。空頭排列與大盤環境判斷相對確定，但精確價位與量能判斷受資料品質限制。</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据为fallback降级，盘中价格279.01元为估算值，非实时精确报价，实际价格可能存在偏差。</li>
-<li>技术数据部分可用（intraday<em>realtime</em>overlay），量比与换手率数据缺失，量能分析存在盲区。</li>
-<li>筹码分布数据完全缺失，无法评估筹码结构健康度。</li>
-<li>新闻数据完全缺失，无法排除近期潜在利空事件影响。</li>
+<li>行情資料為fallback降級，盤中價格279.01元為估算值，非即時精確報價，實際價格可能存在偏差。</li>
+<li>技術資料部分可用（intraday<em>realtime</em>overlay），量比與換手率資料缺失，量能分析存在盲區。</li>
+<li>籌碼分佈資料完全缺失，無法評估籌碼結構健康度。</li>
+<li>新聞資料完全缺失，無法排除近期潛在利空事件影響。</li>
 <li>quote: fallback</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>暂不设置——空头排列期间禁止建仓，等待MA5重新站上MA10（即MA5>284.23元且MA10>287.36元）后回踩确认再考虑。</td>
+  <td>🎯 理想買入點</td>
+  <td>暫不設定——空頭排列期間禁止建倉，等待MA5重新站上MA10（即MA5>284.23元且MA10>287.36元）後回踩確認再考慮。</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>次优观察点：若价格在278-280元区间缩量企稳、RSI回升至40以上且MA5拐头向上，可轻仓试探，仓位不超过2成。</td>
+  <td>🔵 次優買入點</td>
+  <td>次優觀察點：若價格在278-280元區間縮量企穩、RSI回升至40以上且MA5拐頭向上，可輕倉試探，倉位不超過2成。</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>278.75元（今日低点），跌破则全部清仓，不设侥幸。</td>
+  <td>🛑 止損位</td>
+  <td>278.75元（今日低點），跌破則全部清倉，不設僥倖。</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>持仓者减仓后留底仓，若技术企稳后反弹目标参考MA5阻力284.23元，突破后再看MA10阻力287.36元。</td>
+  <td>🎊 目標位</td>
+  <td>持倉者減倉後留底倉，若技術企穩後反彈目標參考MA5阻力284.23元，突破後再看MA10阻力287.36元。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：持仓者减至2成以下；空仓者保持0仓。</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：持倉者減至2成以下；空倉者保持0倉。</p>
 
 <ul>
-<li>建仓策略: 当前阶段不建议新建仓位。待技术面出现以下信号后分批介入：①MA5上穿MA10；②价格站稳MA5上方；③成交量出现缩量企稳后放量突破信号。届时首仓2成，确认后加至4成。</li>
-<li>风控策略: 严格执行278.75元止损线；大盘VIX维持25以上期间全程控制仓位上限4成；不在空头排列中加仓；每次操作前确认均线排列状态。</li>
+<li>建倉策略: 當前階段不建議新建倉位。待技術面出現以下訊號後分批介入：①MA5上穿MA10；②價格站穩MA5上方；③成交量出現縮量企穩後放量突破訊號。屆時首倉2成，確認後加至4成。</li>
+<li>風控策略: 嚴格執行278.75元止損線；大盤VIX維持25以上期間全程控制倉位上限4成；不在空頭排列中加倉；每次操作前確認均線排列狀態。</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——空头排列MA5(284.23)<MA10(287.36)<MA20(292.51)，不满足做多前提条件。</li>
-<li>✅ 检查项2：乖离率合理——乖离率-1.84%处于安全范围内（&lt;5%），但在空头排列中此项不构成买入理由。</li>
-<li>⚠️ 检查项3：量能配合——量比数据缺失，成交量较昨日约0.97倍平量，下跌中未见明显缩量企稳，量能配合情况不明。</li>
-<li>⚠️ 检查项4：无重大利空——新闻数据完全缺失，无法确认是否存在重大利空，信息不完整，谨慎对待。</li>
-<li>⚠️ 检查项5：筹码健康——筹码分布数据缺失，无法判断获利比例与筹码集中度，存在不确定性。</li>
-<li>✅ 检查项6：PE估值合理——动态PE仅14.57倍，PB为5.20倍，对于ROE44%的科技龙头估值偏低，基本面无高估风险。</li>
+<li>❌ 檢查項1：多頭排列——空頭排列MA5(284.23)&lt;MA10(287.36)&lt;MA20(292.51)，不滿足做多前提條件。</li>
+<li>✅ 檢查項2：乖離率合理——乖離率-1.84%處於安全範圍內（&lt;5%），但在空頭排列中此項不構成買入理由。</li>
+<li>⚠️ 檢查項3：量能配合——量比資料缺失，成交量較昨日約0.97倍平量，下跌中未見明顯縮量企穩，量能配合情況不明。</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料完全缺失，無法確認是否存在重大利空，資訊不完整，謹慎對待。</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料缺失，無法判斷獲利比例與籌碼集中度，存在不確定性。</li>
+<li>✅ 檢查項6：PE估值合理——動態PE僅14.57倍，PB為5.20倍，對於ROE44%的科技龍頭估值偏低，基本面無高估風險。</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 55%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 55%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 30%</li>
-<li>🌐 市场环境: 10%</li>
+<li>🌐 市場環境: 10%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: 基本面优质：PE14.57倍历史低位+ROE44.3%+经营现金流422.9亿美元，估值安全边际充足<br />
-<strong>🐻 最强看空信号</strong>: 空头排列确立：MA5<MA10<MA20三线向下发散，系统信号强烈卖出，叠加大盘VIX27高波动环境</p>
+<p><strong>🐂 最強看多訊號</strong>: 基本面優質：PE14.57倍歷史低位+ROE44.3%+經營現金流422.9億美元，估值安全邊際充足<br />
+<strong>🐻 最強看空訊號</strong>: 空頭排列確立：MA5&lt;MA10&lt;MA20三線向下發散，系統訊號強烈賣出，疊加大盤VIX27高波動環境</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-09-30</td>
-  <td style="text-align:right;">1275.77 亿美元</td>
-  <td style="text-align:right;">261.70 亿美元</td>
-  <td style="text-align:right;">422.90 亿美元</td>
-  <td style="text-align:right;">44.29%</td>
-  <td style="text-align:right;">24.65%</td>
-  <td style="text-align:right;">-25.18%</td>
-  <td style="text-align:right;">60.86%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>1275.77 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>261.70 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>422.90 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>44.29%</dd></div><div class="stat"><dt>營收同比</dt><dd>24.65%</dd></div><div class="stat"><dt>淨利同比</dt><dd>-25.18%</dd></div><div class="stat"><dt>毛利率</dt><dd>60.86%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">0.8600 美元</td>
-  <td style="text-align:right;">4</td>
-  <td style="text-align:right;">0.31%</td>
-  <td style="text-align:center;">2026-09-04</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.8600 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.31%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-09-04</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Communication Services / Internet Content &amp; Information</p>
 
-<p><em>📋 数据来源：数据来源：分析上下文包（pack<em>version=1.0）；行情数据状态=fallback（降级）；日线数据状态=available（storage.get</em>analysis<em>context）；技术数据状态=partial（intraday</em>realtime<em>overlay）；筹码数据=缺失；基本面数据=available（realtime</em>quote）；新闻数据=缺失；大盘摘要来源=market<em>review</em>runtime（不可信背景数据）；数据质量评分75/100。</em></p>
+<p><em>📋 資料來源：資料來源：分析上下文包（pack<em>version=1.0）；行情資料狀態=fallback（降級）；日線資料狀態=available（storage.get</em>analysis<em>context）；技術資料狀態=partial（intraday</em>realtime<em>overlay）；籌碼資料=缺失；基本面資料=available（realtime</em>quote）；新聞資料=缺失；大盤摘要來源=market<em>review</em>runtime（不可信背景資料）；資料品質評分75/100。</em></p>
+</section>
+<section class="card">
+<h2 id="s-RKLB">🟠 Rocket Lab Corporation (RKLB)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🟠 Rocket Lab Corporation (RKLB)</h2>
+<p><strong>💭 輿情情緒</strong>: 技術面空頭訊號明確，大盤殺跌施壓，訊息面缺失，整體情緒偏空。<br />
+<strong>📊 業績預期</strong>: 2026Q3營業收入約2.68億美元，淨虧損約7967萬美元，ROE為-6.4%，公司仍處於虧損階段。經營現金流小幅轉正（715萬美元）為積極訊號，但短期業績壓力仍存。近3日無業績預告或快報資料，無法判斷Q4預期。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 技术面空头信号明确，大盘杀跌施压，消息面缺失，整体情绪偏空。<br />
-<strong>📊 业绩预期</strong>: 2026Q3营业收入约2.68亿美元，净亏损约7967万美元，ROE为-6.4%，公司仍处于亏损阶段。经营现金流小幅转正（715万美元）为积极信号，但短期业绩压力仍存。近3日无业绩预告或快报数据，无法判断Q4预期。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：大盘系统性风险——美股三大指数全线下跌，VIX暴升至27.03，市场处于高波动警戒区，RKLB单日跌幅-3.71%受大盘拖累明显。</li>
-<li>风险点2：均线死叉——MA5已跌破MA10，短期趋势转空，且股价全面低于MA5/MA10/MA20三条均线，技术面偏弱。</li>
-<li>风险点3：基本面亏损——最新季报（2026Q3）显示净亏损约7967万美元，ROE为-6.4%，公司仍处于亏损扩张阶段，无业绩支撑。</li>
-<li>风险点4：乖离率过大——当前股价较MA5乖离率达-8.13%，虽为下行乖离，但反弹空间不确定，且若继续下跌将进一步扩大跌幅。</li>
+<li>風險點1：大盤系統性風險——美股三大指數全線下跌，VIX暴升至27.03，市場處於高波動警戒區，RKLB單日跌幅-3.71%受大盤拖累明顯。</li>
+<li>風險點2：均線死叉——MA5已跌破MA10，短期趨勢轉空，且股價全面低於MA5/MA10/MA20三條均線，技術面偏弱。</li>
+<li>風險點3：基本面虧損——最新季報（2026Q3）顯示淨虧損約7967萬美元，ROE為-6.4%，公司仍處於虧損擴張階段，無業績支撐。</li>
+<li>風險點4：乖離率過大——當前股價較MA5乖離率達-8.13%，雖為下行乖離，但反彈空間不確定，且若繼續下跌將進一步擴大跌幅。</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>潜在利好1：RSI处于中性偏低区域（40.3），短期超卖迹象初现，若大盘企稳可能触发技术性反弹，但需放量确认。</li>
-<li>潜在利好2：经营现金流转正（约715万美元），显示公司运营层面有所改善，但尚不足以抵消净亏损压力。</li>
+<li>潛在利好1：RSI處於中性偏低區域（40.3），短期超賣跡象初現，若大盤企穩可能觸發技術性反彈，但需放量確認。</li>
+<li>潛在利好2：經營現金流轉正（約715萬美元），顯示公司運營層面有所改善，但尚不足以抵消淨虧損壓力。</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内未检索到RKLB相关新闻，消息面数据缺失，无法判断是否存在事件驱动。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未檢索到RKLB相關新聞，訊息面資料缺失，無法判斷是否存在事件驅動。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🟠 减仓</strong> | 看空</p>
+<p><strong>🟠 減倉</strong> | 看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 均线死叉+大盘杀跌，趋势走弱，持仓者轻仓减持等待企稳确认</p>
+  <p><strong>一句話決策</strong>: 均線死叉+大盤殺跌，趨勢走弱，持倉者輕倉減持等待企穩確認</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 今日内</p>
+<p>⏰ <strong>時效性</strong>: 今日內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者严禁抄底：当前均线空头排列、股价大幅偏离均线，无明确企稳信号前不建仓，等待股价回踩MA20并获得支撑后再观察。</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者嚴禁抄底：當前均線空頭排列、股價大幅偏離均線，無明確企穩訊號前不建倉，等待股價回踩MA20並獲得支撐後再觀察。</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者建议分批减仓至轻仓（2成以内）：若收盘仍无法收复MA5（55.62），则继续降低仓位；严格执行止损，跌破49.50则清仓离场。</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者建議分批減倉至輕倉（2成以內）：若收盤仍無法收復MA5（55.62），則繼續降低倉位；嚴格執行止損，跌破49.50則清倉離場。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>51.10</dd></div><div class="stat"><dt>昨收</dt><dd>53.07</dd></div><div class="stat"><dt>開盤</dt><dd>55.21</dd></div><div class="stat"><dt>最高</dt><dd>56.83</dd></div><div class="stat"><dt>最低</dt><dd>50.45</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-3.71%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-1.97</dd></div><div class="stat"><dt>振幅</dt><dd>12.02%</dd></div><div class="stat"><dt>成交量</dt><dd>1007.89 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>51.10</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 弱勢空頭：MA5（55.62）&lt; MA10（58.30）；MA10≥MA20（56.25），三線未形成標準多頭排列，短期已死叉，中期趨勢走弱 | 多頭排列: ❌ 否 | 趨勢強度: 31/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>51.10</td>
-  <td>53.07</td>
-  <td>55.21</td>
-  <td>56.83</td>
-  <td>50.45</td>
-  <td>-3.71%</td>
-  <td>-1.97</td>
-  <td>12.02%</td>
-  <td>1007.89 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>51.10</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 弱势空头：MA5（55.62）&lt; MA10（58.30）；MA10≥MA20（56.25），三线未形成标准多头排列，短期已死叉，中期趋势走弱 | 多头排列: ❌ 否 | 趋势强度: 31/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>51.1</td>
 </tr>
 <tr>
@@ -2703,305 +1900,201 @@
   <td>56.25</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
-  <td>-8.13% 危险</td>
+  <td>乖離率(MA5)</td>
+  <td>-8.13% 危險</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>49.5</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>55.62</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (缩量) | 换手率 None%<br />
-💡 <em>今日成交量为昨日0.69倍，属于缩量下跌；缩量下跌理论上抛压有限，但当前价格已大幅低于三条均线，缩量并不构成企稳信号，需等待缩量止跌后的放量阳线确认。量比与换手率数据缺失，无法精确判断。</em></p>
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>今日成交量為昨日0.69倍，屬於縮量下跌；縮量下跌理論上拋壓有限，但當前價格已大幅低於三條均線，縮量並不構成企穩訊號，需等待縮量止跌後的放量陽線確認。量比與換手率資料缺失，無法精確判斷。</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>止損止盈預警</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19 15:30 ET（收盤前30分鐘確認收盤形態）；次日盤前09:15 ET復盤日線形態</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：收盤前30分鐘是否出現放量企穩（成交量明顯放大且價格止跌回升至51.50以上），若出現可暫緩減倉</li>
+<li>觀察條件2：是否跌破今日低點50.45元，若跌破則加快減倉節奏，硬止損49.50元必須執行</li>
+<li>觀察條件3：大盤VIX是否繼續上升或出現回落，VIX繼續上行則堅定減倉</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情資料為fallback降級、技術資料為partial部分可用，量比與換手率缺失，籌碼資料缺失，新聞資料缺失；綜合資料品質75/100，多項關鍵資料不完整，置信度定為低。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料為fallback降級，盤中估算價51.10元可能存在誤差，不代表即時精確成交價</li>
+<li>技術資料partial（盤中即時疊加），均線數值基於前一日收盤計算，今日盤中均線可能有微小偏差</li>
+<li>量比、換手率、市盈率、流通市值、60日漲跌幅資料缺失，無法完整評估量能和估值</li>
+<li>籌碼分佈資料完全缺失，籌碼結構健康度無法判斷</li>
+<li>近3日新聞資料缺失，訊息面風險無法排查</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>盘中跟踪</td>
-  <td>止损止盈预警</td>
-  <td>2026-11-19 15:30 ET（收盘前30分钟确认收盘形态）；次日盘前09:15 ET复盘日线形态</td>
+  <td>🎯 理想買入點</td>
+  <td>暫無（當前不具備買入條件，等待MA5>MA10>MA20多頭排列重建後再考慮，參考價位約55.62元附近企穩）</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>暫無（跌破所有均線，次優買點需等待股價重新站上MA20即56.25元並有效確認後再評估）</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>49.50元（跌破近期低點50.45元下方約1.9%，或以5%為硬止損約48.55元，取較近者執行）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>目標位（若反彈）：55.62元（MA5壓力位），突破後看58.30元（MA10）</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：持倉者降至2成以內；空倉者保持0倉</p>
 
 <ul>
-<li>观察条件1：收盘前30分钟是否出现放量企稳（成交量明显放大且价格止跌回升至51.50以上），若出现可暂缓减仓</li>
-<li>观察条件2：是否跌破今日低点50.45元，若跌破则加快减仓节奏，硬止损49.50元必须执行</li>
-<li>观察条件3：大盘VIX是否继续上升或出现回落，VIX继续上行则坚定减仓</li>
+<li>建倉策略: 不建議當前建倉。若後續出現：①股價收復MA20（56.25）②均線重新多頭排列③縮量回踩後放量陽線確認，則可考慮首倉3成試探性介入。</li>
+<li>風控策略: 持倉者設定硬止損49.50元，觸發後無條件清倉。每日收盤觀察是否收復MA5，連續3日未收復則繼續減倉。大盤VIX未回落至20以下前保持低倉位。</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情数据为fallback降级、技术数据为partial部分可用，量比与换手率缺失，筹码数据缺失，新闻数据缺失；综合数据质量75/100，多项关键数据不完整，置信度定为低。</p>
-
-<p><strong>数据限制</strong>:</p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>行情数据为fallback降级，盘中估算价51.10元可能存在误差，不代表实时精确成交价</li>
-<li>技术数据partial（盘中实时叠加），均线数值基于前一日收盘计算，今日盘中均线可能有微小偏差</li>
-<li>量比、换手率、市盈率、流通市值、60日涨跌幅数据缺失，无法完整评估量能和估值</li>
-<li>筹码分布数据完全缺失，筹码结构健康度无法判断</li>
-<li>近3日新闻数据缺失，消息面风险无法排查</li>
+<li>❌ 檢查項1：多頭排列——MA5(55.62)&lt;MA10(58.30)，未滿足MA5>MA10>MA20，當前為弱勢空頭排列</li>
+<li>❌ 檢查項2：乖離率合理——當前乖離MA5達-8.13%（下行偏離），股價大幅低於所有均線，趨勢破位風險高</li>
+<li>⚠️ 檢查項3：量能配合——成交量為昨日0.69倍，縮量下跌，量比/換手率資料缺失，無法完整判斷；縮量跌未見明確止跌訊號</li>
+<li>⚠️ 檢查項4：無重大利空——近3日新聞資料缺失，無法確認；大盤系統性風險已確認存在</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料不可用，無法判斷</li>
+<li>❌ 檢查項6：PE估值合理——市盈率資料缺失；公司當前淨虧損，ROE為-6.4%，估值支撐依賴成長預期，風險偏高</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>📍 操作点位</strong></p>
-
-<table>
-<thead>
-<tr>
-  <th>操作点位</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>🎯 理想买入点</td>
-  <td>暂无（当前不具备买入条件，等待MA5>MA10>MA20多头排列重建后再考虑，参考价位约55.62元附近企稳）</td>
-</tr>
-<tr>
-  <td>🔵 次优买入点</td>
-  <td>暂无（跌破所有均线，次优买点需等待股价重新站上MA20即56.25元并有效确认后再评估）</td>
-</tr>
-<tr>
-  <td>🛑 止损位</td>
-  <td>49.50元（跌破近期低点50.45元下方约1.9%，或以5%为硬止损约48.55元，取较近者执行）</td>
-</tr>
-<tr>
-  <td>🎊 目标位</td>
-  <td>目标位（若反弹）：55.62元（MA5压力位），突破后看58.30元（MA10）</td>
-</tr>
-</tbody>
-</table>
-
-<p><strong>💰 仓位建议</strong>: 建议仓位：持仓者降至2成以内；空仓者保持0仓</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>建仓策略: 不建议当前建仓。若后续出现：①股价收复MA20（56.25）②均线重新多头排列③缩量回踩后放量阳线确认，则可考虑首仓3成试探性介入。</li>
-<li>风控策略: 持仓者设置硬止损49.50元，触发后无条件清仓。每日收盘观察是否收复MA5，连续3日未收复则继续减仓。大盘VIX未回落至20以下前保持低仓位。</li>
-</ul>
-
-<p><strong>✅ 检查清单</strong></p>
-
-<ul>
-<li>❌ 检查项1：多头排列——MA5(55.62)<MA10(58.30)，未满足MA5>MA10>MA20，当前为弱势空头排列</li>
-<li>❌ 检查项2：乖离率合理——当前乖离MA5达-8.13%（下行偏离），股价大幅低于所有均线，趋势破位风险高</li>
-<li>⚠️ 检查项3：量能配合——成交量为昨日0.69倍，缩量下跌，量比/换手率数据缺失，无法完整判断；缩量跌未见明确止跌信号</li>
-<li>⚠️ 检查项4：无重大利空——近3日新闻数据缺失，无法确认；大盘系统性风险已确认存在</li>
-<li>⚠️ 检查项5：筹码健康——筹码分布数据不可用，无法判断</li>
-<li>❌ 检查项6：PE估值合理——市盈率数据缺失；公司当前净亏损，ROE为-6.4%，估值支撑依赖成长预期，风险偏高</li>
-</ul>
-
-<h3>🎯 信号归因分析</h3>
-
-<p><strong>归因权重</strong>:</p>
-
-<ul>
-<li>📈 技术指标: 65%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 20%</li>
-<li>🌐 市场环境: 10%</li>
+<li>🌐 市場環境: 10%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: RSI处于中性偏低区域（40.3），短期超卖初现，缩量下跌抛压相对有限<br />
-<strong>🐻 最强看空信号</strong>: MA5死叉MA10，股价全面低于三条均线，乖离率-8.13%，大盘VIX暴升至27高波动警戒区</p>
+<p><strong>🐂 最強看多訊號</strong>: RSI處於中性偏低區域（40.3），短期超賣初現，縮量下跌拋壓相對有限<br />
+<strong>🐻 最強看空訊號</strong>: MA5死叉MA10，股價全面低於三條均線，乖離率-8.13%，大盤VIX暴升至27高波動警戒區</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-09-30</td>
-  <td style="text-align:right;">2.68 亿美元</td>
-  <td style="text-align:right;">-7967.70 万美元</td>
-  <td style="text-align:right;">715.30 万美元</td>
-  <td style="text-align:right;">-6.41%</td>
-  <td style="text-align:right;">72.71%</td>
-  <td style="text-align:right;">-336.42%</td>
-  <td style="text-align:right;">36.21%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>2.68 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>-7967.70 萬美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>715.30 萬美元</dd></div><div class="stat"><dt>ROE</dt><dd>-6.41%</dd></div><div class="stat"><dt>營收同比</dt><dd>72.71%</dd></div><div class="stat"><dt>淨利同比</dt><dd>-336.42%</dd></div><div class="stat"><dt>毛利率</dt><dd>36.21%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">0.0000 美元</td>
-  <td style="text-align:right;">0</td>
-  <td style="text-align:right;">0.00%</td>
-  <td style="text-align:center;">N/A</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.0000 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>0</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.00%</dd></div><div class="stat"><dt>最近除息日</dt><dd>N/A</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Industrials / Aerospace &amp; Defense</p>
 
-<p><em>📋 数据来源：数据来源：分析上下文包（storage.get<em>analysis</em>context）；行情数据为fallback降级（realtime<em>provider</em>fallback）；技术数据为partial（intraday<em>realtime</em>overlay）；筹码数据缺失（chip<em>distribution</em>missing）；新闻数据缺失（news<em>context</em>missing）；基本面数据来自realtime<em>quote；大盘摘要来自market</em>review_runtime（不可信背景数据）。数据质量评分75/100，置信度：低。</em></p>
+<p><em>📋 資料來源：資料來源：分析上下文包（storage.get<em>analysis</em>context）；行情資料為fallback降級（realtime<em>provider</em>fallback）；技術資料為partial（intraday<em>realtime</em>overlay）；籌碼資料缺失（chip<em>distribution</em>missing）；新聞資料缺失（news<em>context</em>missing）；基本面資料來自realtime<em>quote；大盤摘要來自market</em>review_runtime（不可信背景資料）。資料品質評分75/100，置信度：低。</em></p>
+</section>
+<section class="card">
+<h2 id="s-TSM">🟠 Taiwan Semiconductor Manufactur (TSM)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🟠 Taiwan Semiconductor Manufactur (TSM)</h2>
+<p><strong>💭 輿情情緒</strong>: 新聞資料缺失，輿情無法量化；技術面與大盤環境共同傳遞明確空頭訊號，市場情緒偏防禦。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026-09-30，營業收入約1.49萬億臺幣，歸母淨利潤約7630億臺幣，經營現金流約9198億臺幣，財務品質優秀。ROE 41.86%顯示資本回報率極高。TTM股息率約1.09%。基本面偏多，但技術面尚未確認，事件先行、技術待確認。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 新闻数据缺失，舆情无法量化；技术面与大盘环境共同传递明确空头信号，市场情绪偏防御。<br />
-<strong>📊 业绩预期</strong>: 最近报告期2026-09-30，营业收入约1.49万亿台币，归母净利润约7630亿台币，经营现金流约9198亿台币，财务质量优秀。ROE 41.86%显示资本回报率极高。TTM股息率约1.09%。基本面偏多，但技术面尚未确认，事件先行、技术待确认。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：均线强势空头排列，MA5/MA10/MA20三线发散下行，技术面趋势明确向下，持仓风险持续累积。</li>
-<li>风险点2：大盘系统性回调——道指跌1.65%、VIX升至27.03（高波动警戒区），市场整体风险偏好下降，半导体板块受压明显。</li>
-<li>风险点3：今日盘中价355.0美元较开盘369.55下跌约3.9%，日内振幅超过6%（高低点差23.6美元），波动率显著放大，短线风险极高。</li>
-<li>风险点4：RSI处于弱势区域（34.1），接近超卖但在空头趋势中超卖可持续深化，不宜作为买入信号。</li>
+<li>風險點1：均線強勢空頭排列，MA5/MA10/MA20三線發散下行，技術面趨勢明確向下，持倉風險持續累積。</li>
+<li>風險點2：大盤系統性回撥——道指跌1.65%、VIX升至27.03（高波動警戒區），市場整體風險偏好下降，半導體板塊受壓明顯。</li>
+<li>風險點3：今日盤中價355.0美元較開盤369.55下跌約3.9%，日內振幅超過6%（高低點差23.6美元），波動率顯著放大，短線風險極高。</li>
+<li>風險點4：RSI處於弱勢區域（34.1），接近超賣但在空頭趨勢中超賣可持續深化，不宜作為買入訊號。</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：基本面扎实——ROE高达41.86%，TTM净利润约763亿（台币），经营现金流强劲，长期竞争壁垒显著。</li>
-<li>利好2：估值相对合理——动态PE约23倍，在全球顶级半导体企业中处于合理区间，提供一定安全边际（但技术面尚未确认）。</li>
+<li>利好1：基本面紮實——ROE高達41.86%，TTM淨利潤約763億（臺幣），經營現金流強勁，長期競爭壁壘顯著。</li>
+<li>利好2：估值相對合理——動態PE約23倍，在全球頂級半導體企業中處於合理區間，提供一定安全邊際（但技術面尚未確認）。</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内无可用新闻数据，新闻数据源缺失，无法提供具体消息面参考。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，新聞資料來源缺失，無法提供具體訊息面參考。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🟠 减仓</strong> | 强烈看空</p>
+<p><strong>🟠 減倉</strong> | 強烈看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 空头排列趋势明确，台积电当前应减仓观望，切勿抄底。</p>
+  <p><strong>一句話決策</strong>: 空頭排列趨勢明確，台積電當前應減倉觀望，切勿抄底。</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 本周内</p>
+<p>⏰ <strong>時效性</strong>: 本週內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者：坚决不介入，等待均线重新多头排列（MA5>MA10>MA20）后再考虑建仓，当前任何买入均属逆势操作。</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：堅決不介入，等待均線重新多頭排列（MA5>MA10>MA20）後再考慮建倉，當前任何買入均屬逆勢操作。</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者：建议分批减仓至轻仓（2成以下），若跌破350美元关键支撑则果断清仓止损，不要期待V形反转。</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：建議分批減倉至輕倉（2成以下），若跌破350美元關鍵支撐則果斷清倉止損，不要期待V形反轉。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>355.00</dd></div><div class="stat"><dt>昨收</dt><dd>362.62</dd></div><div class="stat"><dt>開盤</dt><dd>369.55</dd></div><div class="stat"><dt>最高</dt><dd>374.77</dd></div><div class="stat"><dt>最低</dt><dd>351.14</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-2.10%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-7.62</dd></div><div class="stat"><dt>振幅</dt><dd>6.52%</dd></div><div class="stat"><dt>成交量</dt><dd>1203.24 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>355.00</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 強勢空頭排列：MA5(369.90) &lt; MA10(382.89) &lt; MA20(396.92)，三線發散下行，趨勢持續惡化 | 多頭排列: ❌ 否 | 趨勢強度: 10/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>355.00</td>
-  <td>362.62</td>
-  <td>369.55</td>
-  <td>374.77</td>
-  <td>351.14</td>
-  <td>-2.10%</td>
-  <td>-7.62</td>
-  <td>6.52%</td>
-  <td>1203.24 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>355.00</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 强势空头排列：MA5(369.90) &lt; MA10(382.89) &lt; MA20(396.92)，三线发散下行，趋势持续恶化 | 多头排列: ❌ 否 | 趋势强度: 10/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>355.0</td>
 </tr>
 <tr>
@@ -3017,306 +2110,202 @@
   <td>396.918</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-4.03% 警戒</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>350.0</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>369.9</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (平量) | 换手率 None%<br />
-💡 <em>量比数据不可用；今日成交量约1203万股，较昨日变化约1.0倍，属平量下跌。平量阴跌显示抛压持续但未见恐慌性踩踏，同时也未见资金承接迹象，趋势延续概率较高。</em></p>
+<p><strong>成交量</strong>: 量比 None (平量) | 換手率 None%<br />
+💡 <em>量比資料不可用；今日成交量約1203萬股，較昨日變化約1.0倍，屬平量下跌。平量陰跌顯示拋壓持續但未見恐慌性踩踏，同時也未見資金承接跡象，趨勢延續機率較高。</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>止损止盈预警</td>
-  <td>2026-11-19 收盘后（16:00 ET）复盘日线形态，确认是否守住350支撑；次日盘前关注开盘跳空方向</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>止損止盈預警</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19 收盤後（16:00 ET）復盤日線形態，確認是否守住350支撐；次日盤前關注開盤跳空方向</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：350美元支撑是否守住——若收盘跌破350美元，触发硬止损，持仓者必须清仓</li>
-<li>观察条件2：尾盘（14:30-16:00 ET）量能是否放大承接——若出现放量长下影线企稳，可小幅降低减仓紧迫性，但不改变整体空头判断</li>
-<li>观察条件3：VIX是否继续上行——若VIX进一步突破28-30，市场系统性风险加剧，应加快减仓节奏</li>
+<li>觀察條件1：350美元支撐是否守住——若收盤跌破350美元，觸發硬止損，持倉者必須清倉</li>
+<li>觀察條件2：尾盤（14:30-16:00 ET）量能是否放大承接——若出現放量長下影線企穩，可小幅降低減倉緊迫性，但不改變整體空頭判斷</li>
+<li>觀察條件3：VIX是否繼續上行——若VIX進一步突破28-30，市場系統性風險加劇，應加快減倉節奏</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情数据为fallback降级来源，技术数据为partial（盘中实时叠加），筹码数据缺失，新闻数据缺失；综合数据质量75/100，置信度定为中。趋势方向（空头排列）判断相对可靠，但具体价位精度受数据质量限制。</p>
+<p><strong>置信度理由</strong>: 行情資料為fallback降級來源，技術資料為partial（盤中即時疊加），籌碼資料缺失，新聞資料缺失；綜合資料品質75/100，置信度定為中。趨勢方向（空頭排列）判斷相對可靠，但具體價位精度受資料品質限制。</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据降级（fallback），盘中估算价355.0美元可能存在偏差，请以实际交易平台报价为准</li>
-<li>技术数据为partial（盘中实时叠加），均线数值基于昨日收盘日线计算，今日实时均线可能略有偏移</li>
-<li>筹码分布数据缺失，无法评估持仓成本结构和获利盘压力</li>
-<li>新闻数据缺失，消息面风险无法量化，存在未知信息盲区</li>
+<li>行情資料降級（fallback），盤中估算價355.0美元可能存在偏差，請以實際交易平臺報價為準</li>
+<li>技術資料為partial（盤中即時疊加），均線數值基於昨日收盤日線計算，今日即時均線可能略有偏移</li>
+<li>籌碼分佈資料缺失，無法評估持倉成本結構和獲利盤壓力</li>
+<li>新聞資料缺失，訊息面風險無法量化，存在未知資訊盲區</li>
 <li>quote: fallback</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>暂无——当前不具备买入条件，需等待均线重新多头排列后回踩MA5（届时约350-355美元区域）再评估</td>
+  <td>🎯 理想買入點</td>
+  <td>暫無——當前不具備買入條件，需等待均線重新多頭排列後回踩MA5（屆時約350-355美元區域）再評估</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>暂无——跌破MA20（396.92）后趋势已确认向下，次优买点同样不成立，等待趋势反转确认</td>
+  <td>🔵 次優買入點</td>
+  <td>暫無——跌破MA20（396.92）後趨勢已確認向下，次優買點同樣不成立，等待趨勢反轉確認</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>350.00美元（当前盘中低点351.14附近，跌破则加速减仓，清仓止损）</td>
+  <td>🛑 止損位</td>
+  <td>350.00美元（當前盤中低點351.14附近，跌破則加速減倉，清倉止損）</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>目标位（减仓参考）：若反弹至MA5（369.90美元）附近遇阻，为减仓良机；若有效突破382.89（MA10）才可重新评估</td>
+  <td>🎊 目標位</td>
+  <td>目標位（減倉參考）：若反彈至MA5（369.90美元）附近遇阻，為減倉良機；若有效突破382.89（MA10）才可重新評估</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：0-2成（空仓或极轻仓观望）</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：0-2成（空倉或極輕倉觀望）</p>
 
 <ul>
-<li>建仓策略: 当前不建议建仓。若已持仓，建议今日或本周内分两批减仓：第一批减至5成以下，若收盘仍低于MA5（369.90）则第二批继续减至清仓或2成以下。</li>
-<li>风控策略: 硬止损：350.00美元，跌破无条件清仓。大盘VIX>25环境下，半导体高贝塔标的波动放大，仓位控制优先于收益预期。</li>
+<li>建倉策略: 當前不建議建倉。若已持倉，建議今日或本週內分兩批減倉：第一批減至5成以下，若收盤仍低於MA5（369.90）則第二批繼續減至清倉或2成以下。</li>
+<li>風控策略: 硬止損：350.00美元，跌破無條件清倉。大盤VIX>25環境下，半導體高貝塔標的波動放大，倉位控制優先於收益預期。</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——当前为强势空头排列（MA5<MA10<MA20，均线发散下行），不满足</li>
-<li>⚠️ 检查项2：乖离率合理——乖离率-4.03%，数值上在5%以内，但方向向下（价格低于MA5），属于空头下跌中的短暂接近，不构成安全买点</li>
-<li>⚠️ 检查项3：量能配合——量比数据不可用；平量下跌，未见缩量企稳或放量承接，量能不支持买入</li>
-<li>⚠️ 检查项4：无重大利空——新闻数据缺失，无法确认；大盘系统性回调构成环境利空，需警惕</li>
-<li>⚠️ 检查项5：筹码健康——筹码分布数据不可用，无法判断</li>
-<li>✅ 检查项6：PE估值合理——动态PE约23倍，估值处于合理区间，基本面无明显高估风险</li>
+<li>❌ 檢查項1：多頭排列——當前為強勢空頭排列（MA5&lt;MA10&lt;MA20，均線發散下行），不滿足</li>
+<li>⚠️ 檢查項2：乖離率合理——乖離率-4.03%，數值上在5%以內，但方向向下（價格低於MA5），屬於空頭下跌中的短暫接近，不構成安全買點</li>
+<li>⚠️ 檢查項3：量能配合——量比資料不可用；平量下跌，未見縮量企穩或放量承接，量能不支援買入</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認；大盤系統性回撥構成環境利空，需警惕</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料不可用，無法判斷</li>
+<li>✅ 檢查項6：PE估值合理——動態PE約23倍，估值處於合理區間，基本面無明顯高估風險</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 65%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 20%</li>
-<li>🌐 市场环境: 10%</li>
+<li>🌐 市場環境: 10%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: 基本面扎实：ROE 41.86%、PE 23倍估值合理、经营现金流强劲<br />
-<strong>🐻 最强看空信号</strong>: 强势空头排列：MA5<MA10<MA20三线发散下行，趋势强度仅10/100，系统信号强烈卖出</p>
+<p><strong>🐂 最強看多訊號</strong>: 基本面紮實：ROE 41.86%、PE 23倍估值合理、經營現金流強勁<br />
+<strong>🐻 最強看空訊號</strong>: 強勢空頭排列：MA5&lt;MA10&lt;MA20三線發散下行，趨勢強度僅10/100，系統訊號強烈賣出</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-09-30</td>
-  <td style="text-align:right;">14942.43 亿新台币</td>
-  <td style="text-align:right;">7630.64 亿新台币</td>
-  <td style="text-align:right;">9197.75 亿新台币</td>
-  <td style="text-align:right;">41.86%</td>
-  <td style="text-align:right;">50.95%</td>
-  <td style="text-align:right;">68.71%</td>
-  <td style="text-align:right;">65.85%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>14942.43 億新臺幣</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>7630.64 億新臺幣</dd></div><div class="stat"><dt>經營現金流</dt><dd>9197.75 億新臺幣</dd></div><div class="stat"><dt>ROE</dt><dd>41.86%</dd></div><div class="stat"><dt>營收同比</dt><dd>50.95%</dd></div><div class="stat"><dt>淨利同比</dt><dd>68.71%</dd></div><div class="stat"><dt>毛利率</dt><dd>65.85%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">3.8530 美元</td>
-  <td style="text-align:right;">4</td>
-  <td style="text-align:right;">1.09%</td>
-  <td style="text-align:center;">2026-09-16</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>3.8530 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>1.09%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-09-16</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Technology / Semiconductors</p>
 
-<p><em>📋 数据来源：数据来源说明：行情数据来源为fallback降级（非实时），日线数据来源为storage.get<em>analysis</em>context（截至2026-11-18），技术数据为partial（盘中实时叠加），基本面数据来源为realtime_quote，筹码分布数据缺失，新闻数据缺失。数据质量评分75/100，置信度为中。</em></p>
+<p><em>📋 資料來源：資料來源說明：行情資料來源為fallback降級（非即時），日線資料來源為storage.get<em>analysis</em>context（截至2026-11-18），技術資料為partial（盤中即時疊加），基本面資料來源為realtime_quote，籌碼分佈資料缺失，新聞資料缺失。資料品質評分75/100，置信度為中。</em></p>
+</section>
+<section class="card">
+<h2 id="s-VOO">🟠 Vanguard S&amp;P 500 ETF (VOO)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🟠 Vanguard S&amp;P 500 ETF (VOO)</h2>
+<p><strong>💭 輿情情緒</strong>: 市場情緒偏空，VIX高企疊加指數空頭排列，短期防禦為主，多空博弈中空方佔優。<br />
+<strong>📊 業績預期</strong>: VOO為指數跟蹤ETF，業績預期基於標普500成分股整體表現。當前財報季進行中，需關注標普500成分股龍頭（科技、消費等）的整體盈利修正方向；指數層面無獨立財報，財報欄位資料缺失，無法提供具體數值判斷。</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 市场情绪偏空，VIX高企叠加指数空头排列，短期防御为主，多空博弈中空方占优。<br />
-<strong>📊 业绩预期</strong>: VOO为指数跟踪ETF，业绩预期基于标普500成分股整体表现。当前财报季进行中，需关注标普500成分股龙头（科技、消费等）的整体盈利修正方向；指数层面无独立财报，财报字段数据缺失，无法提供具体数值判断。</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：大盘系统性下行——2026-11-18美股三大指数全线下跌，道指-1.65%、标普500-1.38%、纳斯达克-1.48%，VOO作为标普500跟踪ETF直接承压。</li>
-<li>风险点2：VIX恐慌指数单日暴升10.06%至27.03，已进入高波动警戒区（&gt;25），市场尾部风险溢价快速上升，短期波动率将维持高位。</li>
-<li>风险点3：均线空头排列趋势确立，MA5/MA10/MA20三线向下发散，技术面无止跌信号，趋势性资金可能持续流出。</li>
-<li>风险点4：今日盘中价格较开盘677.94已下跌约2.5%，日内跌幅扩大，显示盘中卖压持续。</li>
+<li>風險點1：大盤系統性下行——2026-11-18美股三大指數全線下跌，道指-1.65%、標普500-1.38%、納斯達克-1.48%，VOO作為標普500跟蹤ETF直接承壓。</li>
+<li>風險點2：VIX恐慌指數單日暴升10.06%至27.03，已進入高波動警戒區（&gt;25），市場尾部風險溢價快速上升，短期波動率將維持高位。</li>
+<li>風險點3：均線空頭排列趨勢確立，MA5/MA10/MA20三線向下發散，技術面無止跌訊號，趨勢性資金可能持續流出。</li>
+<li>風險點4：今日盤中價格較開盤677.94已下跌約2.5%，日內跌幅擴大，顯示盤中賣壓持續。</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>利好1：RSI=30.6接近超卖区域（&lt;30为超卖），短期存在技术性反弹可能，若跌至超卖区域可能吸引短线资金。</li>
-<li>利好2：VOO跟踪标普500，具备极高流动性和分散化特征，市盈率22.3倍处于合理区间，长期持有价值不变，适合定投策略投资者维持定投节奏。</li>
-<li>利好3：TTM股息率1.12%，年度分红4次，具备一定防御性收益支撑。</li>
+<li>利好1：RSI=30.6接近超賣區域（&lt;30為超賣），短期存在技術性反彈可能，若跌至超賣區域可能吸引短線資金。</li>
+<li>利好2：VOO跟蹤標普500，具備極高流動性和分散化特徵，市盈率22.3倍處於合理區間，長期持有價值不變，適合定投策略投資者維持定投節奏。</li>
+<li>利好3：TTM股息率1.12%，年度分紅4次，具備一定防禦性收益支撐。</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内无可用新闻数据，无法提供具体新闻摘要；请关注美联储政策动态、标普500成分股财报进展及宏观经济数据发布。</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，無法提供具體新聞摘要；請關注美聯儲政策動態、標普500成分股財報進展及宏觀經濟資料釋出。</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🟠 减仓</strong> | 看空</p>
+<p><strong>🟠 減倉</strong> | 看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 空头排列叠加大盘系统性下行，建议持仓者分批减仓控风险，空仓者暂勿介入。</p>
+  <p><strong>一句話決策</strong>: 空頭排列疊加大盤系統性下行，建議持倉者分批減倉控風險，空倉者暫勿介入。</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 本周内</p>
+<p>⏰ <strong>時效性</strong>: 本週內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者：当前空头排列趋势未逆转，严禁抄底建仓，等待MA5重新上穿MA10形成多头排列后再考虑介入。</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：當前空頭排列趨勢未逆轉，嚴禁抄底建倉，等待MA5重新上穿MA10形成多頭排列後再考慮介入。</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者：建议分批减仓至轻仓（3成以下），以660元附近为参考，若跌破650元支撑则加速减仓；持有长期定投仓位者可维持不动，但短线仓位应控制风险。</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：建議分批減倉至輕倉（3成以下），以660元附近為參考，若跌破650元支撐則加速減倉；持有長期定投倉位者可維持不動，但短線倉位應控制風險。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>660.88</dd></div><div class="stat"><dt>昨收</dt><dd>671.31</dd></div><div class="stat"><dt>開盤</dt><dd>677.94</dd></div><div class="stat"><dt>最高</dt><dd>680.14</dd></div><div class="stat"><dt>最低</dt><dd>659.62</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-1.55%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-10.43</dd></div><div class="stat"><dt>振幅</dt><dd>3.06%</dd></div><div class="stat"><dt>成交量</dt><dd>883.33 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>660.88</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5（675.80）&lt; MA10（683.07）&lt; MA20（690.79），三線向下發散，下行趨勢確立 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>660.88</td>
-  <td>671.31</td>
-  <td>677.94</td>
-  <td>680.14</td>
-  <td>659.62</td>
-  <td>-1.55%</td>
-  <td>-10.43</td>
-  <td>3.06%</td>
-  <td>883.33 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>660.88</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 空头排列：MA5（675.80）&lt; MA10（683.07）&lt; MA20（690.79），三线向下发散，下行趋势确立 | 多头排列: ❌ 否 | 趋势强度: 25/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>660.875</td>
 </tr>
 <tr>
@@ -3332,273 +2321,194 @@
   <td>690.79375</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-2.21% 安全</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>650.0</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>675.8</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (平量) | 换手率 None%<br />
-💡 <em>今日成交量约为昨日0.89倍，略有萎缩，下跌伴随轻微缩量，短期抛压未显著放大，但趋势性下行中缩量下跌并不代表企稳，需警惕后续放量破位。量比与换手率数据缺失，无法精确判断。</em></p>
+<p><strong>成交量</strong>: 量比 None (平量) | 換手率 None%<br />
+💡 <em>今日成交量約為昨日0.89倍，略有萎縮，下跌伴隨輕微縮量，短期拋壓未顯著放大，但趨勢性下行中縮量下跌並不代表企穩，需警惕後續放量破位。量比與換手率資料缺失，無法精確判斷。</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>止损止盈预警</td>
-  <td>2026-11-19 16:00（美东时间收盘后）进行盘后复盘，确认日线收盘形态及成交量。</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>止損止盈預警</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19 16:00（美東時間收盤後）進行盤後復盤，確認日線收盤形態及成交量。</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：若VOO盘中跌破650.00元整数关口，需立即执行减仓止损操作。</li>
-<li>观察条件2：若盘中出现放量企稳（成交量较昨日放大1.5倍以上且价格止跌回升），可暂缓减仓，等待收盘确认。</li>
-<li>观察条件3：关注VIX是否进一步上升超过30，若VIX>30则市场恐慌加剧，应加速降低仓位至最低。</li>
+<li>觀察條件1：若VOO盤中跌破650.00元整數關口，需立即執行減倉止損操作。</li>
+<li>觀察條件2：若盤中出現放量企穩（成交量較昨日放大1.5倍以上且價格止跌回升），可暫緩減倉，等待收盤確認。</li>
+<li>觀察條件3：關注VIX是否進一步上升超過30，若VIX>30則市場恐慌加劇，應加速降低倉位至最低。</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 置信度为中：行情数据为fallback降级来源，技术数据为partial部分可用，实时量比/换手率缺失，筹码数据不可用，新闻数据缺失；核心均线数据和趋势判断可用，但盘中实时精度受限，不得标注为高置信度。</p>
+<p><strong>置信度理由</strong>: 置信度為中：行情資料為fallback降級來源，技術資料為partial部分可用，即時量比/換手率缺失，籌碼資料不可用，新聞資料缺失；核心均線資料和趨勢判斷可用，但盤中即時精度受限，不得標註為高置信度。</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据为fallback降级来源，实时价格精度存在偏差，盘中估算价660.875元仅供参考。</li>
-<li>量比、换手率数据缺失，无法精确判断盘中资金流向强度。</li>
-<li>筹码分布数据不可用，筹码结构健康度无法评估。</li>
-<li>新闻数据缺失，消息面判断仅基于大盘环境摘要，近3日个股具体催化剂未知。</li>
+<li>行情資料為fallback降級來源，即時價格精度存在偏差，盤中估算價660.875元僅供參考。</li>
+<li>量比、換手率資料缺失，無法精確判斷盤中資金流向強度。</li>
+<li>籌碼分佈資料不可用，籌碼結構健康度無法評估。</li>
+<li>新聞資料缺失，訊息面判斷僅基於大盤環境摘要，近3日個股具體催化劑未知。</li>
 <li>quote: fallback</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>暂不设买入点——空头排列未逆转前不建议建仓；待MA5重新上穿MA10后，回踩MA5（届时约675元附近）可考虑轻仓介入。</td>
+  <td>🎯 理想買入點</td>
+  <td>暫不設買入點——空頭排列未逆轉前不建議建倉；待MA5重新上穿MA10後，回踩MA5（屆時約675元附近）可考慮輕倉介入。</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>若RSI跌破30进入超卖且出现明显缩量止跌K线，可在650.00元附近极轻仓试探（不超过2成仓），严格止损。</td>
+  <td>🔵 次優買入點</td>
+  <td>若RSI跌破30進入超賣且出現明顯縮量止跌K線，可在650.00元附近極輕倉試探（不超過2成倉），嚴格止損。</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>650.00元（近期关键整数支撑位，跌破则加速离场）；持仓者若已在660元以上持有，止损设在650元，约-1.6%。</td>
+  <td>🛑 止損位</td>
+  <td>650.00元（近期關鍵整數支撐位，跌破則加速離場）；持倉者若已在660元以上持有，止損設在650元，約-1.6%。</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>反弹目标参考MA5阻力位675.80元；若趋势逆转，中期目标看690元（MA20附近）。</td>
+  <td>🎊 目標位</td>
+  <td>反彈目標參考MA5阻力位675.80元；若趨勢逆轉，中期目標看690元（MA20附近）。</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：短线仓位降至2-3成；长期定投仓位维持不变</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：短線倉位降至2-3成；長期定投倉位維持不變</p>
 
 <ul>
-<li>建仓策略: 当前阶段以减仓为主，不建议新增仓位。若未来出现多头排列信号（MA5>MA10>MA20），可分三批建仓：第一批30%在MA5回踩确认时，第二批30%在放量突破MA10时，第三批40%在站稳MA20后补仓。</li>
-<li>风控策略: 严格执行650元止损线；大盘VIX持续高于25时保持低仓位；单次亏损超过3%立即执行止损；避免在空头排列中逆势加仓。</li>
+<li>建倉策略: 當前階段以減倉為主，不建議新增倉位。若未來出現多頭排列訊號（MA5>MA10>MA20），可分三批建倉：第一批30%在MA5回踩確認時，第二批30%在放量突破MA10時，第三批40%在站穩MA20後補倉。</li>
+<li>風控策略: 嚴格執行650元止損線；大盤VIX持續高於25時保持低倉位；單次虧損超過3%立即執行止損；避免在空頭排列中逆勢加倉。</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——当前为空头排列（MA5 675.80 &lt; MA10 683.07 &lt; MA20 690.79），不满足买入前提条件。</li>
-<li>✅ 检查项2：乖离率合理——乖离率-2.21%处于安全范围（&lt;5%），但在空头排列背景下此项不构成买入依据。</li>
-<li>⚠️ 检查项3：量能配合——今日成交量为昨日0.89倍，轻微缩量下跌，量比数据缺失无法精确判断，量能信号不明确。</li>
-<li>⚠️ 检查项4：无重大利空——无具体新闻数据，但大盘系统性下行、VIX高企构成宏观层面利空，需持续关注。</li>
-<li>⚠️ 检查项5：筹码健康——筹码分布数据不可用，无法判断筹码结构健康度。</li>
-<li>✅ 检查项6：PE估值合理——动态PE=22.33倍，处于标普500历史合理估值区间，无高估值风险警示。</li>
+<li>❌ 檢查項1：多頭排列——當前為空頭排列（MA5 675.80 &lt; MA10 683.07 &lt; MA20 690.79），不滿足買入前提條件。</li>
+<li>✅ 檢查項2：乖離率合理——乖離率-2.21%處於安全範圍（&lt;5%），但在空頭排列背景下此項不構成買入依據。</li>
+<li>⚠️ 檢查項3：量能配合——今日成交量為昨日0.89倍，輕微縮量下跌，量比資料缺失無法精確判斷，量能訊號不明確。</li>
+<li>⚠️ 檢查項4：無重大利空——無具體新聞資料，但大盤系統性下行、VIX高企構成宏觀層面利空，需持續關注。</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料不可用，無法判斷籌碼結構健康度。</li>
+<li>✅ 檢查項6：PE估值合理——動態PE=22.33倍，處於標普500歷史合理估值區間，無高估值風險警示。</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 65%</li>
-<li>📰 新闻舆情: 10%</li>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 10%</li>
 <li>📊 基本面: 15%</li>
-<li>🌐 市场环境: 10%</li>
+<li>🌐 市場環境: 10%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: RSI=30.6接近超卖区域，存在技术性反弹潜力<br />
-<strong>🐻 最强看空信号</strong>: 均线空头排列（MA5<MA10<MA20）叠加大盘系统性下行，趋势性卖压主导</p>
+<p><strong>🐂 最強看多訊號</strong>: RSI=30.6接近超賣區域，存在技術性反彈潛力<br />
+<strong>🐻 最強看空訊號</strong>: 均線空頭排列（MA5&lt;MA10&lt;MA20）疊加大盤系統性下行，趨勢性賣壓主導</p>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">7.4280 美元</td>
-  <td style="text-align:right;">4</td>
-  <td style="text-align:right;">1.12%</td>
-  <td style="text-align:center;">2026-09-28</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>7.4280 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>1.12%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-09-28</dd></div></dl>
 
-<p><em>📋 数据来源：数据来源：分析上下文包（pack<em>version=1.0）；行情数据状态=fallback降级，技术数据状态=partial部分可用，日线数据状态=available（最新完整日线2026-11-18），筹码数据=missing不可用，新闻数据=missing不可用，基本面数据=partial部分可用；数据质量评分73/100；大盘环境摘要来源=market</em>review_runtime（不可信背景数据，仅作参考）。</em></p>
+<p><em>📋 資料來源：資料來源：分析上下文包（pack<em>version=1.0）；行情資料狀態=fallback降級，技術資料狀態=partial部分可用，日線資料狀態=available（最新完整日線2026-11-18），籌碼資料=missing不可用，新聞資料=missing不可用，基本面資料=partial部分可用；資料品質評分73/100；大盤環境摘要來源=market</em>review_runtime（不可信背景資料，僅作參考）。</em></p>
+</section>
+<section class="card">
+<h2 id="s-RXRX">🔴 Recursion Pharmaceuticals, Inc. (RXRX)</h2>
 
-<hr />
+<h3>📰 重要資訊速覽</h3>
 
-<h2>🔴 Recursion Pharmaceuticals, Inc. (RXRX)</h2>
+<p><strong>💭 輿情情緒</strong>: 技術面強烈看空，基本面持續虧損，大盤系統性回撥，多重利空疊加，市場情緒極度悲觀<br />
+<strong>📊 業績預期</strong>: 最近報告期（2026-09-30）營業收入僅1806萬美元，淨虧損1.19億美元，經營現金流持續為負，短期內扭虧為盈機率極低，基本面對股價無支撐</p>
 
-<h3>📰 重要信息速览</h3>
-
-<p><strong>💭 舆情情绪</strong>: 技术面强烈看空，基本面持续亏损，大盘系统性回调，多重利空叠加，市场情绪极度悲观<br />
-<strong>📊 业绩预期</strong>: 最近报告期（2026-09-30）营业收入仅1806万美元，净亏损1.19亿美元，经营现金流持续为负，短期内扭亏为盈概率极低，基本面对股价无支撑</p>
-
-<p><strong>🚨 风险警报</strong>:</p>
+<p><strong>🚨 風險警報</strong>:</p>
 
 <ul>
-<li>风险点1：均线呈强势空头发散排列（MA5<MA10<MA20），趋势强度仅10/100，技术面极度疲弱</li>
-<li>风险点2：公司持续亏损，最近报告期归母净利润为-1.19亿美元，经营现金流为-7741万美元，ROE为-48.7%，基本面承压</li>
-<li>风险点3：大盘环境恶化，VIX升至27.03高波动警戒区，道指单日跌1.65%，系统性卖压下个股承压更甚</li>
-<li>风险点4：市净率1.71，生物科技亏损公司估值支撑较弱，若账面价值继续被净亏损侵蚀，PB保护作用有限</li>
-<li>风险点5：行情数据为fallback降级来源，技术数据仅部分可用，实际走势可能与估算存在偏差</li>
+<li>風險點1：均線呈強勢空頭髮散排列（MA5&lt;MA10&lt;MA20），趨勢強度僅10/100，技術面極度疲弱</li>
+<li>風險點2：公司持續虧損，最近報告期歸母淨利潤為-1.19億美元，經營現金流為-7741萬美元，ROE為-48.7%，基本面承壓</li>
+<li>風險點3：大盤環境惡化，VIX升至27.03高波動警戒區，道指單日跌1.65%，系統性賣壓下個股承壓更甚</li>
+<li>風險點4：市淨率1.71，生物科技虧損公司估值支撐較弱，若賬面價值繼續被淨虧損侵蝕，PB保護作用有限</li>
+<li>風險點5：行情資料為fallback降級來源，技術資料僅部分可用，實際走勢可能與估算存在偏差</li>
 </ul>
 
 <p><strong>✨ 利好催化</strong>:</p>
 
 <ul>
-<li>潜在利好1：乖离MA5为-4.27%，处于安全范围内，短线存在技术性反弹至MA5的可能（需技术面确认）</li>
-<li>潜在利好2：RSI约33，接近超卖区域，若大盘企稳可能触发技术性反弹，但属事件先行、技术待确认，不构成买点</li>
+<li>潛在利好1：乖離MA5為-4.27%，處於安全範圍內，短線存在技術性反彈至MA5的可能（需技術面確認）</li>
+<li>潛在利好2：RSI約33，接近超賣區域，若大盤企穩可能觸發技術性反彈，但屬事件先行、技術待確認，不構成買點</li>
 </ul>
 
-<p><strong>📢 最新动态</strong>: 【最新消息】近3日内无可用新闻数据，新闻数据缺失，无法判断消息面催化</p>
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，新聞資料缺失，無法判斷訊息面催化</p>
 
-<h3>📌 核心结论</h3>
+<h3>📌 核心結論</h3>
 
-<p><strong>🔴 卖出</strong> | 强烈看空</p>
+<p><strong>🔴 賣出</strong> | 強烈看空</p>
 
 <blockquote>
-  <p><strong>一句话决策</strong>: 空头排列发散下行，系统评分31分，趋势明确向下，坚决回避或离场</p>
+  <p><strong>一句話決策</strong>: 空頭排列發散下行，系統評分31分，趨勢明確向下，堅決迴避或離場</p>
 </blockquote>
 
-<p>⏰ <strong>时效性</strong>: 今日内</p>
+<p>⏰ <strong>時效性</strong>: 今日內</p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>持仓情况</th>
-  <th>操作建议</th>
+  <th>持倉情況</th>
+  <th>操作建議</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🆕 <strong>空仓者</strong></td>
-  <td>空仓者：严禁建仓，空头排列未破坏前绝对不参与，耐心等待趋势逆转确认</td>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：嚴禁建倉，空頭排列未破壞前絕對不參與，耐心等待趨勢逆轉確認</td>
 </tr>
 <tr>
-  <td>💼 <strong>持仓者</strong></td>
-  <td>持仓者：建议逢反弹至MA5（约2.88元）附近轻仓减持，若继续跌破2.73元低点则加速清仓</td>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：建議逢反彈至MA5（約2.88元）附近輕倉減持，若繼續跌破2.73元低點則加速清倉</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>📈 当日行情</h3>
+<h3>📈 當日行情</h3>
 
-<table>
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>2.76</dd></div><div class="stat"><dt>昨收</dt><dd>2.83</dd></div><div class="stat"><dt>開盤</dt><dd>2.86</dd></div><div class="stat"><dt>最高</dt><dd>2.96</dd></div><div class="stat"><dt>最低</dt><dd>2.73</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-2.48%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-0.07</dd></div><div class="stat"><dt>振幅</dt><dd>8.14%</dd></div><div class="stat"><dt>成交量</dt><dd>2768.33 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>2.76</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 強勢空頭排列：MA5(2.878) &lt; MA10(3.218) &lt; MA20(3.562)，均線發散下行，趨勢明確向下 | 多頭排列: ❌ 否 | 趨勢強度: 10/100</p>
+
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>收盘</th>
-  <th>昨收</th>
-  <th>开盘</th>
-  <th>最高</th>
-  <th>最低</th>
-  <th>涨跌幅</th>
-  <th>涨跌额</th>
-  <th>振幅</th>
-  <th>成交量</th>
-  <th>成交额</th>
+  <th>價格指標</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>2.76</td>
-  <td>2.83</td>
-  <td>2.86</td>
-  <td>2.96</td>
-  <td>2.73</td>
-  <td>-2.48%</td>
-  <td>-0.07</td>
-  <td>8.14%</td>
-  <td>2768.33 万股</td>
-  <td>N/A</td>
-</tr>
-</tbody>
-</table>
-
-<table>
-<thead>
-<tr>
-  <th>当前价</th>
-  <th>量比</th>
-  <th>换手率</th>
-  <th>行情来源</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>2.76</td>
-  <td>N/A</td>
-  <td>N/A</td>
-  <td>降级兜底</td>
-</tr>
-</tbody>
-</table>
-
-<h3>📊 数据透视</h3>
-
-<p><strong>均线排列</strong>: 强势空头排列：MA5(2.878) &lt; MA10(3.218) &lt; MA20(3.562)，均线发散下行，趋势明确向下 | 多头排列: ❌ 否 | 趋势强度: 10/100</p>
-
-<table>
-<thead>
-<tr>
-  <th>价格指标</th>
-  <th>当前价</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>当前价</td>
+  <td>當前價</td>
   <td>2.755</td>
 </tr>
 <tr>
@@ -3614,188 +2524,131 @@
   <td>3.562</td>
 </tr>
 <tr>
-  <td>乖离率(MA5)</td>
+  <td>乖離率(MA5)</td>
   <td>-4.27% 警戒</td>
 </tr>
 <tr>
-  <td>支撑位</td>
+  <td>支撐位</td>
   <td>2.73</td>
 </tr>
 <tr>
-  <td>压力位</td>
+  <td>壓力位</td>
   <td>2.878</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>成交量</strong>: 量比 None (缩量) | 换手率 None%<br />
-💡 <em>成交量较昨日仅0.67倍，缩量下跌，但空头趋势下缩量并不代表企稳，需警惕后续放量加速下行</em></p>
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>成交量較昨日僅0.67倍，縮量下跌，但空頭趨勢下縮量並不代表企穩，需警惕後續放量加速下行</em></p>
 
-<p><strong>筹码</strong>: 筹码分布未启用或数据源暂不可用，未纳入筹码判断。</p>
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
 
-<h3>🛡️ 盘中决策护栏</h3>
+<h3>🛡️ 盤中決策護欄</h3>
 
-<table>
-<thead>
-<tr>
-  <th>行动窗口</th>
-  <th>当前动作</th>
-  <th>下次检查</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>盘中跟踪</td>
-  <td>禁止追高；持仓者观察2.73元支撑是否有效，若跌破则止损离场</td>
-  <td>2026-11-19 收盘（美东时间16:00）确认日线收盘位置及量能</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高；持倉者觀察2.73元支撐是否有效，若跌破則止損離場</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-11-19 收盤（美東時間16:00）確認日線收盤位置及量能</dd></div></dl>
 
-<p><strong>观察条件</strong>:</p>
+<p><strong>觀察條件</strong>:</p>
 
 <ul>
-<li>观察条件1：2.73元（今日低点）能否守住，若跌破则加速离场</li>
-<li>观察条件2：若反弹至2.88元（MA5）附近，观察是否有明显压力和缩量，若有则减仓机会</li>
-<li>观察条件3：大盘VIX是否继续上行，若VIX持续&gt;27则个股系统性风险加剧</li>
+<li>觀察條件1：2.73元（今日低點）能否守住，若跌破則加速離場</li>
+<li>觀察條件2：若反彈至2.88元（MA5）附近，觀察是否有明顯壓力和縮量，若有則減倉機會</li>
+<li>觀察條件3：大盤VIX是否繼續上行，若VIX持續&gt;27則個股系統性風險加劇</li>
 </ul>
 
-<p><strong>置信度理由</strong>: 行情数据为fallback降级来源，技术数据仅部分可用，筹码数据缺失，新闻数据缺失，置信度评定为低；盘中估算价存在偏差风险</p>
+<p><strong>置信度理由</strong>: 行情資料為fallback降級來源，技術資料僅部分可用，籌碼資料缺失，新聞資料缺失，置信度評定為低；盤中估算價存在偏差風險</p>
 
-<p><strong>数据限制</strong>:</p>
+<p><strong>資料限制</strong>:</p>
 
 <ul>
-<li>行情数据为fallback降级，实时价格为估算值，存在偏差风险</li>
-<li>技术数据部分可用（intraday<em>realtime</em>overlay），均线数值基于历史日线，盘中实时技术指标不完整</li>
-<li>筹码分布数据缺失，无法评估筹码健康度</li>
-<li>新闻数据缺失，无法评估近期消息面催化</li>
+<li>行情資料為fallback降級，即時價格為估算值，存在偏差風險</li>
+<li>技術資料部分可用（intraday<em>realtime</em>overlay），均線數值基於歷史日線，盤中即時技術指標不完整</li>
+<li>籌碼分佈資料缺失，無法評估籌碼健康度</li>
+<li>新聞資料缺失，無法評估近期訊息面催化</li>
 <li>quote: fallback</li>
 </ul>
 
-<h3>🎯 作战计划</h3>
+<h3>🎯 作戰計劃</h3>
 
-<p><strong>📍 操作点位</strong></p>
+<p><strong>📍 操作點位</strong></p>
 
-<table>
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>操作点位</th>
-  <th>当前价</th>
+  <th>操作點位</th>
+  <th>當前價</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>🎯 理想买入点</td>
-  <td>暂无理想买入点：空头排列未破坏前禁止建仓，观察MA5>MA10>MA20多头排列重建后再评估</td>
+  <td>🎯 理想買入點</td>
+  <td>暫無理想買入點：空頭排列未破壞前禁止建倉，觀察MA5>MA10>MA20多頭排列重建後再評估</td>
 </tr>
 <tr>
-  <td>🔵 次优买入点</td>
-  <td>暂无，需等待趋势逆转确认信号（如放量突破MA20且多头排列形成）</td>
+  <td>🔵 次優買入點</td>
+  <td>暫無，需等待趨勢逆轉確認訊號（如放量突破MA20且多頭排列形成）</td>
 </tr>
 <tr>
-  <td>🛑 止损位</td>
-  <td>持仓者跌破今日低点2.73元立即止损，不设侥幸心理</td>
+  <td>🛑 止損位</td>
+  <td>持倉者跌破今日低點2.73元立即止損，不設僥倖心理</td>
 </tr>
 <tr>
-  <td>🎊 目标位</td>
-  <td>本次不适用；若持仓反弹至2.88元（MA5）附近即为减仓机会</td>
+  <td>🎊 目標位</td>
+  <td>本次不適用；若持倉反彈至2.88元（MA5）附近即為減倉機會</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<p><strong>💰 仓位建议</strong>: 建议仓位：0成（空仓），严禁新建多头仓位</p>
+<p><strong>💰 倉位建議</strong>: 建議倉位：0成（空倉），嚴禁新建多頭倉位</p>
 
 <ul>
-<li>建仓策略: 当前阶段不建仓；若未来MA5重新站上MA10，且MA10有上穿MA20趋势，可考虑以1-2成轻仓试探，分批验证</li>
-<li>风控策略: 持仓者设硬止损于2.73元，反弹至MA5（2.878元）附近分批减仓；大盘VIX>25期间仓位控制在最低水平</li>
+<li>建倉策略: 當前階段不建倉；若未來MA5重新站上MA10，且MA10有上穿MA20趨勢，可考慮以1-2成輕倉試探，分批驗證</li>
+<li>風控策略: 持倉者設硬止損於2.73元，反彈至MA5（2.878元）附近分批減倉；大盤VIX>25期間倉位控制在最低水平</li>
 </ul>
 
-<p><strong>✅ 检查清单</strong></p>
+<p><strong>✅ 檢查清單</strong></p>
 
 <ul>
-<li>❌ 检查项1：多头排列——空头排列（MA5<MA10<MA20），均线发散下行，不满足</li>
-<li>⚠️ 检查项2：乖离率合理——乖离MA5为-4.27%，技术上在安全范围，但空头趋势下此项意义有限</li>
-<li>⚠️ 检查项3：量能配合——成交量0.67倍昨日，缩量下跌，量能不支持反转</li>
-<li>❌ 检查项4：无重大利空——持续巨额亏损、大盘系统性下跌、行情数据降级，多重利空存在</li>
-<li>⚠️ 检查项5：筹码健康——筹码数据缺失，无法判断</li>
-<li>⚠️ 检查项6：PE估值合理——PE数据缺失；PB为1.71，公司持续亏损，估值保护有限</li>
+<li>❌ 檢查項1：多頭排列——空頭排列（MA5&lt;MA10&lt;MA20），均線發散下行，不滿足</li>
+<li>⚠️ 檢查項2：乖離率合理——乖離MA5為-4.27%，技術上在安全範圍，但空頭趨勢下此項意義有限</li>
+<li>⚠️ 檢查項3：量能配合——成交量0.67倍昨日，縮量下跌，量能不支援反轉</li>
+<li>❌ 檢查項4：無重大利空——持續鉅額虧損、大盤系統性下跌、行情資料降級，多重利空存在</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷</li>
+<li>⚠️ 檢查項6：PE估值合理——PE資料缺失；PB為1.71，公司持續虧損，估值保護有限</li>
 </ul>
 
-<h3>🎯 信号归因分析</h3>
+<h3>🎯 訊號歸因分析</h3>
 
-<p><strong>归因权重</strong>:</p>
+<p><strong>歸因權重</strong>:</p>
 
 <ul>
-<li>📈 技术指标: 65%</li>
-<li>📰 新闻舆情: 5%</li>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
 <li>📊 基本面: 25%</li>
-<li>🌐 市场环境: 5%</li>
+<li>🌐 市場環境: 5%</li>
 </ul>
 
-<p><strong>🐂 最强看多信号</strong>: 乖离MA5为-4.27%处于安全范围，RSI接近超卖区域（约33）<br />
-<strong>🐻 最强看空信号</strong>: 强势空头排列均线发散下行，趋势强度仅10/100，系统信号强烈卖出</p>
+<p><strong>🐂 最強看多訊號</strong>: 乖離MA5為-4.27%處於安全範圍，RSI接近超賣區域（約33）<br />
+<strong>🐻 最強看空訊號</strong>: 強勢空頭排列均線發散下行，趨勢強度僅10/100，系統訊號強烈賣出</p>
 
-<h3>💼 财务摘要</h3>
+<h3>💼 財務摘要</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:center;">报告期</th>
-  <th style="text-align:right;">营业收入</th>
-  <th style="text-align:right;">归母净利润</th>
-  <th style="text-align:right;">经营现金流</th>
-  <th style="text-align:right;">ROE</th>
-  <th style="text-align:right;">营收同比</th>
-  <th style="text-align:right;">净利同比</th>
-  <th style="text-align:right;">毛利率</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:center;">2026-09-30</td>
-  <td style="text-align:right;">1805.50 万美元</td>
-  <td style="text-align:right;">-1.19 亿美元</td>
-  <td style="text-align:right;">-7740.60 万美元</td>
-  <td style="text-align:right;">-48.72%</td>
-  <td style="text-align:right;">262.33%</td>
-  <td style="text-align:right;">26.64%</td>
-  <td style="text-align:right;">0.00%</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>1805.50 萬美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>-1.19 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>-7740.60 萬美元</dd></div><div class="stat"><dt>ROE</dt><dd>-48.72%</dd></div><div class="stat"><dt>營收同比</dt><dd>262.33%</dd></div><div class="stat"><dt>淨利同比</dt><dd>26.64%</dd></div><div class="stat"><dt>毛利率</dt><dd>0.00%</dd></div></dl>
 
-<h3>💵 股东回报</h3>
+<h3>💵 股東回報</h3>
 
-<table>
-<thead>
-<tr>
-  <th style="text-align:right;">近12月每股现金分红(税前)</th>
-  <th style="text-align:right;">近12月分红次数</th>
-  <th style="text-align:right;">TTM 股息率</th>
-  <th style="text-align:center;">最近除息日</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td style="text-align:right;">0.0000 美元</td>
-  <td style="text-align:right;">0</td>
-  <td style="text-align:right;">0.00%</td>
-  <td style="text-align:center;">N/A</td>
-</tr>
-</tbody>
-</table>
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.0000 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>0</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.00%</dd></div><div class="stat"><dt>最近除息日</dt><dd>N/A</dd></div></dl>
 
-<h3>🧩 关联板块</h3>
+<h3>🧩 關聯板塊</h3>
 
 <p>Healthcare / Biotechnology</p>
 
-<p><em>📋 数据来源：日线数据：storage.get<em>analysis</em>context（可用）；行情数据：fallback降级来源（告警：realtime<em>provider</em>fallback）；技术数据：部分可用（告警：intraday<em>realtime</em>overlay）；筹码数据：缺失；新闻数据：缺失；基本面数据：realtime<em>quote（可用）；大盘摘要：market</em>review_runtime（不可信背景数据）</em></p>
-
-<hr />
-
-<p><em>报告生成时间：2026-11-19 19:20:21</em><br />
+<p><em>📋 資料來源：日線資料：storage.get<em>analysis</em>context（可用）；行情資料：fallback降級來源（告警：realtime<em>provider</em>fallback）；技術資料：部分可用（告警：intraday<em>realtime</em>overlay）；籌碼資料：缺失；新聞資料：缺失；基本面資料：realtime<em>quote（可用）；大盤摘要：market</em>review_runtime（不可信背景資料）</em></p>
+</section>
+<section class="card">
+<p><em>報告生成時間：2026-11-19 19:20:21</em><br />
 <em>分析模型：claude-sonnet-4-6</em></p>
-
-        </body>
-        </html>
-        
+</section>
+<p class="foot">內容由 AI 依公開資料自動產生，僅供參考，不構成投資建議。</p>
+</main>
+</body>
+</html>

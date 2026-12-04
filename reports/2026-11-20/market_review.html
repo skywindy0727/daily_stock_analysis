@@ -1,163 +1,187 @@
-
-        <!DOCTYPE html>
-        <html>
-        <head>
-            <meta charset="utf-8">
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>🎯 大盘复盘</title>
-            <style>
-                
-            body {
-                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-                line-height: 1.5;
-                color: #24292e;
-                font-size: 14px;
-                padding: 15px;
-                max-width: 900px;
-                margin: 0 auto;
-            }
-            h1 {
-                font-size: 20px;
-                border-bottom: 1px solid #eaecef;
-                padding-bottom: 0.3em;
-                margin-top: 1.2em;
-                margin-bottom: 0.8em;
-                color: #0366d6;
-            }
-            h2 {
-                font-size: 18px;
-                border-bottom: 1px solid #eaecef;
-                padding-bottom: 0.3em;
-                margin-top: 1.0em;
-                margin-bottom: 0.6em;
-            }
-            h3 {
-                font-size: 16px;
-                margin-top: 0.8em;
-                margin-bottom: 0.4em;
-            }
-            p {
-                margin-top: 0;
-                margin-bottom: 8px;
-            }
-            table {
-                border-collapse: collapse;
-                width: 100%;
-                margin: 12px 0;
-                display: block;
-                overflow-x: auto;
-                font-size: 13px;
-            }
-            th, td {
-                border: 1px solid #dfe2e5;
-                padding: 6px 10px;
-                text-align: left;
-            }
-            th {
-                background-color: #f6f8fa;
-                font-weight: 600;
-            }
-            tr:nth-child(2n) {
-                background-color: #f8f8f8;
-            }
-            tr:hover {
-                background-color: #f1f8ff;
-            }
-            blockquote {
-                color: #6a737d;
-                border-left: 0.25em solid #dfe2e5;
-                padding: 0 1em;
-                margin: 0 0 10px 0;
-            }
-            code {
-                padding: 0.2em 0.4em;
-                margin: 0;
-                font-size: 85%;
-                background-color: rgba(27,31,35,0.05);
-                border-radius: 3px;
-                font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
-            }
-            pre {
-                padding: 12px;
-                overflow: auto;
-                line-height: 1.45;
-                background-color: #f6f8fa;
-                border-radius: 3px;
-                margin-bottom: 10px;
-            }
-            hr {
-                height: 0.25em;
-                padding: 0;
-                margin: 16px 0;
-                background-color: #e1e4e8;
-                border: 0;
-            }
-            ul, ol {
-                padding-left: 20px;
-                margin-bottom: 10px;
-            }
-            li {
-                margin: 2px 0;
-            }
-        
-            </style>
-        </head>
-        <body>
-<p><a href="../../index.html">← 全部报告</a></p>
-            <h1>🎯 大盘复盘</h1>
-
-<h2>2026-11-20 大盘复盘</h2>
+<meta name="generator" content="dsa-report-site 2">
+<meta name="description" content="三大指數集體重挫、納指領跌逾3.6%，VIX單日跳升13%至32上方，市場情緒急劇惡化，明日首要任務是確認恐慌是否進一步蔓延或出現企穩訊號。">
+<title>🎯 大盤復盤</title>
+<style>
+:root {
+  --bg: #f4f6f9; --card: #ffffff; --text: #1f2933; --muted: #66727f; --line: #e3e8ee;
+  --accent: #2563eb; --accent-soft: #e8f0fe; --head: #f7f9fb; --quote: #f1f5ff;
+  --hi: #15803d; --mid: #b7791f; --lo: #c53030;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f141a; --card: #171e26; --text: #e4e9ef; --muted: #98a4b3; --line: #2a333e;
+    --accent: #6ea8fe; --accent-soft: #1d2a3f; --head: #1c242e; --quote: #1a2433;
+    --hi: #4ade80; --mid: #f6c35b; --lo: #f87171;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei",
+    "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 16px; line-height: 1.75; letter-spacing: .01em;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topbar {
+  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px;
+  padding: 10px 16px; background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+.topbar .brand { font-weight: 600; font-size: 15px; color: var(--text); }
+.topbar .back { font-size: 15px; white-space: nowrap; }
+.topbar .spacer { flex: 1; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 16px 16px 40px; }
+.page-head { padding: 8px 2px 4px; }
+.page-head .meta { color: var(--muted); font-size: 14px; }
+.page-head h1 { margin: 4px 0 12px; font-size: 26px; line-height: 1.35; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.toc a {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px;
+  background: var(--accent-soft); color: var(--accent); font-weight: 500;
+}
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 18px 20px; margin: 0 0 16px; box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+  overflow-wrap: anywhere;
+}
+.card > :first-child { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+h2 { font-size: 21px; line-height: 1.4; margin: 1.2em 0 .6em; }
+h3 {
+  font-size: 17px; margin: 1.4em 0 .5em; padding-left: 10px; border-left: 4px solid var(--accent);
+  line-height: 1.4;
+}
+h4 { font-size: 16px; margin: 1.2em 0 .4em; }
+p { margin: 0 0 .8em; }
+ul, ol { margin: 0 0 .9em; padding-left: 1.4em; }
+li { margin: .25em 0; }
+li::marker { color: var(--muted); }
+strong { font-weight: 650; }
+blockquote {
+  margin: 0 0 1em; padding: 10px 14px; background: var(--quote); border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+}
+blockquote p:last-child { margin-bottom: 0; }
+em { color: var(--muted); font-style: normal; font-size: 14px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em;
+  background: var(--head); padding: .1em .35em; border-radius: 4px; }
+pre { background: var(--head); padding: 12px; border-radius: 10px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+img { max-width: 100%; height: auto; }
+.table-wrap {
+  overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 1em;
+  border: 1px solid var(--line); border-radius: 10px;
+}
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--head); font-weight: 600; white-space: nowrap; color: var(--muted); font-size: 14px; }
+tbody tr:last-child td { border-bottom: none; }
+td:first-child, th:first-child { position: sticky; left: 0; background: var(--card); }
+th:first-child { background: var(--head); }
+.stats {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 0 0 1em;
+}
+.stat { background: var(--head); border-radius: 10px; padding: 8px 12px; }
+.stat dt { font-size: 13px; color: var(--muted); }
+.stat dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.picks { list-style: none; padding: 0; margin: 0 0 1em; }
+.picks li { margin: 0; border-bottom: 1px solid var(--line); }
+.picks li:last-child { border-bottom: none; }
+.picks a {
+  display: grid; grid-template-columns: 1.6em 1fr auto auto; grid-template-areas: "icon name action score" "icon name trend score";
+  column-gap: 10px; align-items: center; padding: 10px 2px; color: var(--text);
+}
+.picks a:hover { text-decoration: none; background: var(--head); }
+.pick-icon { grid-area: icon; }
+.pick-name { grid-area: name; font-weight: 600; line-height: 1.4; }
+.pick-name small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; }
+.pick-action { grid-area: action; font-size: 14px; text-align: right; }
+.pick-trend { grid-area: trend; font-size: 13px; color: var(--muted); text-align: right; }
+.pick-score {
+  grid-area: score; min-width: 2.6em; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums;
+  border-radius: 8px; padding: 4px 6px; background: var(--head);
+}
+.pick-score.hi { color: var(--hi); } .pick-score.mid { color: var(--mid); } .pick-score.lo { color: var(--lo); }
+.foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 24px; }
+@media (max-width: 600px) {
+  body { font-size: 16px; line-height: 1.7; }
+  .wrap { padding: 12px 12px 32px; }
+  .card { padding: 14px 14px; border-radius: 12px; }
+  .page-head h1 { font-size: 22px; }
+  h2 { font-size: 19px; }
+  table { font-size: 14px; }
+  th, td { padding: 7px 10px; }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .stat { padding: 6px 10px; }
+  .stat dd { font-size: 15px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="back" href="../../index.html">← 全部報告</a><span class="spacer"></span><span class="brand">每日股票分析報告</span>
+</header>
+<main class="wrap">
+<div class="page-head"><div class="meta">2026-11-20（週五） · 大盤復盤</div><h1>🎯 大盤復盤</h1></div>
+<section class="card">
+<h2>2026-11-20 大盤復盤</h2>
 
 <blockquote>
-  <p>三大指数集体重挫、纳指领跌逾3.6%，VIX单日跳升13%至32上方，市场情绪急剧恶化，明日首要任务是确认恐慌是否进一步蔓延或出现企稳信号。</p>
+  <p>三大指數集體重挫、納指領跌逾3.6%，VIX單日跳升13%至32上方，市場情緒急劇惡化，明日首要任務是確認恐慌是否進一步蔓延或出現企穩訊號。</p>
 </blockquote>
+</section>
+<section class="card">
+<h3>一、盤面總覽 📊</h3>
 
-<hr />
-
-<h3>一、盘面总览 📊</h3>
-
-<p>今日美股遭遇全面抛售，标普500、纳斯达克与道琼斯三大指数同向下行，方向高度一致，无明显护盘力量介入。纳指单日跌幅达3.64%，显示科技与成长类资产承压最重；道指相对抗跌，跌幅收窄至0.84%，但仍未能独立支撑市场情绪。VIX恐慌指数收于32.26，单日暴涨逾13%，已进入历史高波动区间，表明市场对尾部风险的定价在快速重估。由于今日暂无具体新闻催化信息，本次下跌的触发因素存在不确定性，需结合后续消息面进行验证。</p>
-
-<hr />
-
+<p>今日美股遭遇全面拋售，標普500、納斯達克與道瓊斯三大指數同向下行，方向高度一致，無明顯護盤力量介入。納指單日跌幅達3.64%，顯示科技與成長類資產承壓最重；道指相對抗跌，跌幅收窄至0.84%，但仍未能獨立支撐市場情緒。VIX恐慌指數收於32.26，單日暴漲逾13%，已進入歷史高波動區間，表明市場對尾部風險的定價在快速重估。由於今日暫無具體新聞催化資訊，本次下跌的觸發因素存在不確定性，需結合後續訊息面進行驗證。</p>
+</section>
+<section class="card">
 <ul>
-<li><strong>盘面信号</strong>：41/100（震荡，需观察）</li>
-<li><strong>信号依据</strong>：主要指数平均涨跌幅 -2.25%</li>
-<li><strong>操作建议</strong>：信号分化，控制仓位并等待量价确认。</li>
+<li><strong>盤面訊號</strong>：41/100（震盪，需觀察）</li>
+<li><strong>訊號依據</strong>：主要指數平均漲跌幅 -2.25%</li>
+<li><strong>操作建議</strong>：訊號分化，控制倉位並等待量價確認。</li>
 </ul>
 
-<h3>二、指数结构 📉</h3>
+<h3>二、指數結構 📉</h3>
 
-<p><strong>标普500（7013.27，↓2.27%）</strong><br />
-标普500跌破7100一线，7000整数关口岌岌可危。这一点位在技术上具有重要心理意义，若明日开盘无法收复7050以上，则进一步下探至6900附近的支撑区域概率上升。当前跌幅处于中等偏重水平，反映的是宽基市场的系统性风险偏好收缩，而非个别板块的局部调整。</p>
+<p><strong>標普500（7013.27，↓2.27%）</strong><br />
+標普500跌破7100一線，7000整數關口岌岌可危。這一點位在技術上具有重要心理意義，若明日開盤無法收復7050以上，則進一步下探至6900附近的支撐區域機率上升。當前跌幅處於中等偏重水平，反映的是寬基市場的系統性風險偏好收縮，而非個別板塊的區域性調整。</p>
 
-<p><strong>纳斯达克（23010.75，↓3.64%）</strong><br />
-纳指是今日最弱的主要指数，单日跌幅接近标普的1.6倍，说明高估值、高贝塔的科技成长股遭到集中减仓。23000点是近期重要整数关口，今日已接近该位置收盘，一旦有效跌破，下方22000至22500区间将成为下一个观察窗口。纳指的相对弱势通常预示市场风险偏好尚未触底。</p>
+<p><strong>納斯達克（23010.75，↓3.64%）</strong><br />
+納指是今日最弱的主要指數，單日跌幅接近標普的1.6倍，說明高估值、高貝塔的科技成長股遭到集中減倉。23000點是近期重要整數關口，今日已接近該位置收盤，一旦有效跌破，下方22000至22500區間將成為下一個觀察視窗。納指的相對弱勢通常預示市場風險偏好尚未觸底。</p>
 
-<p><strong>道琼斯（48684.80，↓0.84%）</strong><br />
-道指跌幅显著小于另外两大指数，体现出价值股、传统工业与防御性蓝筹在资金切换中的相对韧性。但需注意，道指的抗跌并非来自主动买入，更可能是成长股遭抛售后的被动相对强势，不宜解读为市场已出现结构性底部支撑。</p>
+<p><strong>道瓊斯（48684.80，↓0.84%）</strong><br />
+道指跌幅顯著小於另外兩大指數，體現出價值股、傳統工業與防禦性藍籌在資金切換中的相對韌性。但需注意，道指的抗跌並非來自主動買入，更可能是成長股遭拋售後的被動相對強勢，不宜解讀為市場已出現結構性底部支撐。</p>
 
 <p><strong>VIX（32.26，↑13.43%）</strong><br />
-VIX突破30是重要的警戒信号。历史经验显示，VIX持续在30以上运行时，市场往往处于主动去风险阶段，反弹难以持续。当前读数意味着期权市场正在为更大幅度的波动定价，仓位管理需要相应提高安全边际。</p>
-
-<hr />
-
-<table>
+VIX突破30是重要的警戒訊號。歷史經驗顯示，VIX持續在30以上執行時，市場往往處於主動去風險階段，反彈難以持續。當前讀數意味著期權市場正在為更大幅度的波動定價，倉位管理需要相應提高安全邊際。</p>
+</section>
+<section class="card">
+<div class="table-wrap"><table>
 <thead>
 <tr>
-  <th>指数</th>
+  <th>指數</th>
   <th>最新</th>
-  <th>涨跌幅</th>
-  <th>开盘</th>
+  <th>漲跌幅</th>
+  <th>開盤</th>
   <th>最高</th>
   <th>最低</th>
   <th>振幅</th>
-  <th>成交额(亿)</th>
+  <th>成交額(億)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td>标普500指数</td>
+  <td>標普500指數</td>
   <td>7013.27</td>
   <td>🔴 -2.27%</td>
   <td>7150.39</td>
@@ -167,7 +191,7 @@ VIX突破30是重要的警戒信号。历史经验显示，VIX持续在30以上�
   <td>N/A</td>
 </tr>
 <tr>
-  <td>纳斯达克综合指数</td>
+  <td>納斯達克綜合指數</td>
   <td>23010.75</td>
   <td>🔴 -3.64%</td>
   <td>23592.67</td>
@@ -177,7 +201,7 @@ VIX突破30是重要的警戒信号。历史经验显示，VIX持续在30以上�
   <td>N/A</td>
 </tr>
 <tr>
-  <td>道琼斯工业指数</td>
+  <td>道瓊斯工業指數</td>
   <td>48684.80</td>
   <td>🔴 -0.84%</td>
   <td>49071.82</td>
@@ -187,7 +211,7 @@ VIX突破30是重要的警戒信号。历史经验显示，VIX持续在30以上�
   <td>N/A</td>
 </tr>
 <tr>
-  <td>VIX恐慌指数</td>
+  <td>VIX恐慌指數</td>
   <td>32.26</td>
   <td>🟢 +13.43%</td>
   <td>28.63</td>
@@ -197,69 +221,67 @@ VIX突破30是重要的警戒信号。历史经验显示，VIX持续在30以上�
   <td>N/A</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
-<h3>三、消息催化 📰</h3>
+<h3>三、訊息催化 📰</h3>
 
-<p>今日暂无可参考的具体市场新闻数据，以下分析基于指数结构与波动率信号进行推断，存在不确定性，请以实际消息面为准。</p>
+<p>今日暫無可參考的具體市場新聞資料，以下分析基於指數結構與波動率訊號進行推斷，存在不確定性，請以實際訊息面為準。</p>
 
-<p>从价格行为本身来看，此次下跌呈现出三大特征：其一，三大指数同向下行且纳指领跌，符合宏观层面风险偏好整体收缩的特征，而非单一板块事件；其二，VIX单日跳升幅度超过13%，属于非线性跳升，通常与突发性宏观扰动（如联储表态转鹰、地缘事件或重大信用风险）相关；其三，道指相对抗跌暗示资金有向防御性资产转移的迹象。</p>
+<p>從價格行為本身來看，此次下跌呈現出三大特徵：其一，三大指數同向下行且納指領跌，符合宏觀層面風險偏好整體收縮的特徵，而非單一板塊事件；其二，VIX單日跳升幅度超過13%，屬於非線性跳升，通常與突發性宏觀擾動（如聯儲表態轉鷹、地緣事件或重大信用風險）相關；其三，道指相對抗跌暗示資金有向防禦性資產轉移的跡象。</p>
 
-<p>明日需重点关注：是否有宏观政策层面的超预期表态、联储官员讲话或重要经济数据落地，以及是否存在隔夜期货市场的进一步跟跌或企稳信号。在消息面空白被填补之前，不宜轻易抄底。</p>
+<p>明日需重點關注：是否有宏觀政策層面的超預期表態、聯儲官員講話或重要經濟資料落地，以及是否存在隔夜期貨市場的進一步跟跌或企穩訊號。在訊息面空白被填補之前，不宜輕易抄底。</p>
+</section>
+<section class="card">
+<h3>四、明日交易計劃 🎯</h3>
 
-<hr />
+<p><strong>結論：防守</strong></p>
 
-<h3>四、明日交易计划 🎯</h3>
+<p>當前市場處於波動率抬升、指數結構破位的防守轉向階段，不具備進攻條件。</p>
 
-<p><strong>结论：防守</strong></p>
-
-<p>当前市场处于波动率抬升、指数结构破位的防守转向阶段，不具备进攻条件。</p>
-
-<p><strong>仓位区间建议</strong></p>
-
-<ul>
-<li>激进账户：降至30%以下，保留充足现金应对进一步下探</li>
-<li>均衡账户：维持20%-40%仓位，以防御性品种为主</li>
-<li>保守账户：以现金或短久期固收为主，权益仓位控制在20%以内</li>
-</ul>
-
-<p><strong>关注方向</strong></p>
+<p><strong>倉位區間建議</strong></p>
 
 <ul>
-<li>道指成分中的防御性蓝筹（消费必需、医疗健康、公用事业方向）</li>
-<li>若VIX出现明显回落（跌破28），可关注标普500是否重新站上7050作为企稳信号</li>
-<li>隔夜期货与亚太市场开盘情绪作为前瞻参考</li>
+<li>激進賬戶：降至30%以下，保留充足現金應對進一步下探</li>
+<li>均衡賬戶：維持20%-40%倉位，以防禦性品種為主</li>
+<li>保守賬戶：以現金或短久期固收為主，權益倉位控制在20%以內</li>
 </ul>
 
-<p><strong>回避方向</strong></p>
+<p><strong>關注方向</strong></p>
 
 <ul>
-<li>高估值科技成长股（纳指成分中PE>50的标的）</li>
-<li>对流动性敏感的小盘成长股</li>
-<li>任何依赖风险偏好扩张的主题性仓位</li>
+<li>道指成分中的防禦性藍籌（消費必需、醫療健康、公用事業方向）</li>
+<li>若VIX出現明顯回落（跌破28），可關注標普500是否重新站上7050作為企穩訊號</li>
+<li>隔夜期貨與亞太市場開盤情緒作為前瞻參考</li>
 </ul>
 
-<p><strong>触发失效条件</strong><br />
-若明日标普500收复7100并站稳，同时VIX回落至28以下，则防守框架失效，可考虑切换至均衡仓位，重新评估进攻机会。</p>
+<p><strong>迴避方向</strong></p>
 
-<hr />
+<ul>
+<li>高估值科技成長股（納指成分中PE>50的標的）</li>
+<li>對流動性敏感的小盤成長股</li>
+<li>任何依賴風險偏好擴張的主題性倉位</li>
+</ul>
 
-<h3>五、风险提示 ⚠️</h3>
+<p><strong>觸發失效條件</strong><br />
+若明日標普500收復7100並站穩，同時VIX回落至28以下，則防守框架失效，可考慮切換至均衡倉位，重新評估進攻機會。</p>
+</section>
+<section class="card">
+<h3>五、風險提示 ⚠️</h3>
 
 <ol>
-<li><p><strong>波动率持续高企风险</strong>：VIX在32以上运行期间，市场日内波幅可能显著放大，止损设置需要留出更宽的缓冲空间，避免被正常波动震出。</p></li>
-<li><p><strong>消息面空白风险</strong>：本次大跌的具体催化因素尚不明确，若后续出现重大负面消息确认，则当前跌幅可能仅是初段，需防范二次下探。</p></li>
-<li><p><strong>纳指破位风险</strong>：纳斯达克若有效跌破23000，技术上将打开更大下行空间，科技仓位需提前设定应对预案。</p></li>
-<li><p><strong>流动性收紧风险</strong>：高VIX环境下，部分资产的买卖价差扩大，流动性溢价上升，在极端波动时段需注意成交滑点风险。</p></li>
-<li><p><strong>反弹陷阱风险</strong>：在确认底部之前，超跌反弹可能出现但不可持续，不宜在未见明确企稳信号前追涨。</p></li>
+<li><p><strong>波動率持續高企風險</strong>：VIX在32以上執行期間，市場日內波幅可能顯著放大，止損設定需要留出更寬的緩衝空間，避免被正常波動震出。</p></li>
+<li><p><strong>訊息面空白風險</strong>：本次大跌的具體催化因素尚不明確，若後續出現重大負面訊息確認，則當前跌幅可能僅是初段，需防範二次下探。</p></li>
+<li><p><strong>納指破位風險</strong>：納斯達克若有效跌破23000，技術上將開啟更大下行空間，科技倉位需提前設定應對預案。</p></li>
+<li><p><strong>流動性收緊風險</strong>：高VIX環境下，部分資產的買賣價差擴大，流動性溢價上升，在極端波動時段需注意成交滑點風險。</p></li>
+<li><p><strong>反彈陷阱風險</strong>：在確認底部之前，超跌反彈可能出現但不可持續，不宜在未見明確企穩訊號前追漲。</p></li>
 </ol>
-
-<hr />
-
+</section>
+<section class="card">
 <blockquote>
-  <p>建议仅供参考，不构成投资建议。市场存在不确定性，请结合自身风险承受能力审慎决策。</p>
+  <p>建議僅供參考，不構成投資建議。市場存在不確定性，請結合自身風險承受能力審慎決策。</p>
 </blockquote>
-
-        </body>
-        </html>
-        
+</section>
+<p class="foot">內容由 AI 依公開資料自動產生，僅供參考，不構成投資建議。</p>
+</main>
+</body>
+</html>
