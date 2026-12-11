@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="dsa-report-site 2">
+<meta name="description" content="三大指數集體重挫逾3%、VIX單日跳升26%，市場進入明確防守模式，明日首要任務是確認標普500能否守住7000點整數關口。">
+<title>🎯 大盤復盤</title>
+<style>
+:root {
+  --bg: #f4f6f9; --card: #ffffff; --text: #1f2933; --muted: #66727f; --line: #e3e8ee;
+  --accent: #2563eb; --accent-soft: #e8f0fe; --head: #f7f9fb; --quote: #f1f5ff;
+  --hi: #15803d; --mid: #b7791f; --lo: #c53030;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f141a; --card: #171e26; --text: #e4e9ef; --muted: #98a4b3; --line: #2a333e;
+    --accent: #6ea8fe; --accent-soft: #1d2a3f; --head: #1c242e; --quote: #1a2433;
+    --hi: #4ade80; --mid: #f6c35b; --lo: #f87171;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei",
+    "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 16px; line-height: 1.75; letter-spacing: .01em;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topbar {
+  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px;
+  padding: 10px 16px; background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+.topbar .brand { font-weight: 600; font-size: 15px; color: var(--text); }
+.topbar .back { font-size: 15px; white-space: nowrap; }
+.topbar .spacer { flex: 1; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 16px 16px 40px; }
+.page-head { padding: 8px 2px 4px; }
+.page-head .meta { color: var(--muted); font-size: 14px; }
+.page-head h1 { margin: 4px 0 12px; font-size: 26px; line-height: 1.35; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.toc a {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px;
+  background: var(--accent-soft); color: var(--accent); font-weight: 500;
+}
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 18px 20px; margin: 0 0 16px; box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+  overflow-wrap: anywhere;
+}
+.card > :first-child { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+h2 { font-size: 21px; line-height: 1.4; margin: 1.2em 0 .6em; }
+h3 {
+  font-size: 17px; margin: 1.4em 0 .5em; padding-left: 10px; border-left: 4px solid var(--accent);
+  line-height: 1.4;
+}
+h4 { font-size: 16px; margin: 1.2em 0 .4em; }
+p { margin: 0 0 .8em; }
+ul, ol { margin: 0 0 .9em; padding-left: 1.4em; }
+li { margin: .25em 0; }
+li::marker { color: var(--muted); }
+strong { font-weight: 650; }
+blockquote {
+  margin: 0 0 1em; padding: 10px 14px; background: var(--quote); border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+}
+blockquote p:last-child { margin-bottom: 0; }
+em { color: var(--muted); font-style: normal; font-size: 14px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em;
+  background: var(--head); padding: .1em .35em; border-radius: 4px; }
+pre { background: var(--head); padding: 12px; border-radius: 10px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+img { max-width: 100%; height: auto; }
+.table-wrap {
+  overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 1em;
+  border: 1px solid var(--line); border-radius: 10px;
+}
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--head); font-weight: 600; white-space: nowrap; color: var(--muted); font-size: 14px; }
+tbody tr:last-child td { border-bottom: none; }
+td:first-child, th:first-child { position: sticky; left: 0; background: var(--card); }
+th:first-child { background: var(--head); }
+.stats {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 0 0 1em;
+}
+.stat { background: var(--head); border-radius: 10px; padding: 8px 12px; }
+.stat dt { font-size: 13px; color: var(--muted); }
+.stat dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.picks { list-style: none; padding: 0; margin: 0 0 1em; }
+.picks li { margin: 0; border-bottom: 1px solid var(--line); }
+.picks li:last-child { border-bottom: none; }
+.picks a {
+  display: grid; grid-template-columns: 1.6em 1fr auto auto; grid-template-areas: "icon name action score" "icon name trend score";
+  column-gap: 10px; align-items: center; padding: 10px 2px; color: var(--text);
+}
+.picks a:hover { text-decoration: none; background: var(--head); }
+.pick-icon { grid-area: icon; }
+.pick-name { grid-area: name; font-weight: 600; line-height: 1.4; }
+.pick-name small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; }
+.pick-action { grid-area: action; font-size: 14px; text-align: right; }
+.pick-trend { grid-area: trend; font-size: 13px; color: var(--muted); text-align: right; }
+.pick-score {
+  grid-area: score; min-width: 2.6em; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums;
+  border-radius: 8px; padding: 4px 6px; background: var(--head);
+}
+.pick-score.hi { color: var(--hi); } .pick-score.mid { color: var(--mid); } .pick-score.lo { color: var(--lo); }
+.foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 24px; }
+@media (max-width: 600px) {
+  body { font-size: 16px; line-height: 1.7; }
+  .wrap { padding: 12px 12px 32px; }
+  .card { padding: 14px 14px; border-radius: 12px; }
+  .page-head h1 { font-size: 22px; }
+  h2 { font-size: 19px; }
+  table { font-size: 14px; }
+  th, td { padding: 7px 10px; }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .stat { padding: 6px 10px; }
+  .stat dd { font-size: 15px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="back" href="../../index.html">← 全部報告</a><span class="spacer"></span><span class="brand">每日股票分析報告</span>
+</header>
+<main class="wrap">
+<div class="page-head"><div class="meta">2026-12-11（週五） · 大盤復盤</div><h1>🎯 大盤復盤</h1></div>
+<section class="card">
+<h2>2026-12-11 大盤復盤</h2>
+
+<blockquote>
+  <p>三大指數集體重挫逾3%、VIX單日跳升26%，市場進入明確防守模式，明日首要任務是確認標普500能否守住7000點整數關口。</p>
+</blockquote>
+</section>
+<section class="card">
+<h3>一、盤面總覽 📊</h3>
+
+<p>今日美股遭遇全線拋售，標普500、納斯達克與道指跌幅均超2.9%，三者方向高度一致，顯示本次下跌並非結構性輪動，而是系統性風險偏好收縮。VIX恐慌指數單日暴漲26.53%至26.23，已突破20這一"警戒閾值"並向25上方加速，表明期權市場正在為更大波動定價。當前新聞催化資訊缺失，無法明確指向單一觸發事件，但指數與波動率的聯動幅度本身已傳遞出足夠清晰的訊號：今日賣盤並非技術性回撥，而是帶有情緒性踩踏特徵。</p>
+</section>
+<section class="card">
+<ul>
+<li><strong>盤面訊號</strong>：37/100（偏弱，偏防守）</li>
+<li><strong>訊號依據</strong>：主要指數平均漲跌幅 -3.02%</li>
+<li><strong>操作建議</strong>：風險偏高，優先控制回撤，避免追高弱反彈。</li>
+</ul>
+
+<h3>二、指數結構 📉</h3>
+
+<p>三大指數同步下挫且跌幅接近，說明今日沒有明顯的護盤力量，也沒有哪個板塊在相對意義上扮演避風港角色——這是最值得警惕的訊號之一。</p>
+
+<p>道指以3.13%的跌幅領跌，在三者中表現最弱，暗示傳統藍籌與週期權重股承壓更重，市場對經濟基本面的擔憂可能在價格中有所體現。納斯達克跌3.03%，科技成長股同樣未能倖免，高估值資產在波動率抬升環境下首當其衝。標普500跌2.91%，作為綜合基準，其7046點收盤位距離7000點整數心理關口僅約47點緩衝，該位置在技術上具有重要參考意義。</p>
+
+<p>關鍵觀察：若標普500明日跌破7000點並有效確認，將開啟進一步探底空間，下方可參考6900-6850區間的潛在支撐；若能在7000點附近企穩反彈，則存在超跌修復的交易機會。VIX維持在25以上是整體風險偏好尚未修復的確認訊號，需持續跟蹤。</p>
+</section>
+<section class="card">
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>指數</th>
+  <th>最新</th>
+  <th>漲跌幅</th>
+  <th>開盤</th>
+  <th>最高</th>
+  <th>最低</th>
+  <th>振幅</th>
+  <th>成交額(億)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>標普500指數</td>
+  <td>7046.57</td>
+  <td>🔴 -2.91%</td>
+  <td>7206.08</td>
+  <td>7266.13</td>
+  <td>7038.67</td>
+  <td>3.13%</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>納斯達克綜合指數</td>
+  <td>23334.34</td>
+  <td>🔴 -3.03%</td>
+  <td>23872.02</td>
+  <td>24194.92</td>
+  <td>23303.29</td>
+  <td>3.71%</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>道瓊斯工業指數</td>
+  <td>49148.59</td>
+  <td>🔴 -3.13%</td>
+  <td>50310.74</td>
+  <td>50480.35</td>
+  <td>49106.27</td>
+  <td>2.71%</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>VIX恐慌指數</td>
+  <td>26.23</td>
+  <td>🟢 +26.53%</td>
+  <td>21.70</td>
+  <td>26.53</td>
+  <td>19.89</td>
+  <td>32.03%</td>
+  <td>N/A</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>三、訊息催化 📰</h3>
+
+<p>今日無可引用的具體新聞資料，以下分析基於價格行為與波動率結構本身。</p>
+
+<p>VIX單日26%的跳升幅度屬於統計上的極端值，歷史上此類單日波動率躍升往往對應以下幾類情景：宏觀政策意外（如美聯儲表態轉鷹、財政政策衝擊）、地緣政治突發事件，或市場流動性出現階段性壓力。在缺乏新聞錨定的情況下，明日開盤前需重點關注是否有隔夜宏觀事件披露——包括但不限於美聯儲官員講話、通脹或就業資料預期修正、財政談判進展等。</p>
+
+<p>三大指數同向且跌幅相近，排除了板塊輪動驅動的可能性，更接近"去風險"操作的特徵。在催化因素未明朗之前，反彈的可持續性存疑。</p>
+</section>
+<section class="card">
+<h3>四、明日交易計劃 🎯</h3>
+
+<p><strong>結論：防守</strong></p>
+
+<p>今日市場結構不支援進攻性佈局。VIX突破25、三指數同步重挫，觸發防守框架的全部條件。</p>
+
+<p><strong>倉位建議：</strong> 權益倉位建議控制在低位（參考區間：整體權益敞口壓縮至正常水平的30%-50%），保留現金或低波動資產作為緩衝墊，等待訊號明確後再行加倉。</p>
+
+<p><strong>關注方向：</strong></p>
+
+<ul>
+<li>標普500能否在7000點附近獲得支撐並形成日線級別企穩訊號</li>
+<li>VIX是否開始回落至23以下，作為情緒修復的先行指標</li>
+<li>若有宏觀資料或政策表態落地，評估其對風險偏好的實質影響</li>
+</ul>
+
+<p><strong>迴避方向：</strong></p>
+
+<ul>
+<li>高貝塔科技成長股（波動率環境下首先承壓）</li>
+<li>在缺乏明確催化的情況下追空或追多，均屬低勝率操作</li>
+</ul>
+
+<p><strong>觸發失效條件：</strong> 若標普500明日開盤後快速收復7100點以上，且VIX同步回落至23以下，則防守框架失效，可考慮切換至均衡倉位，重新評估進攻機會。</p>
+</section>
+<section class="card">
+<h3>五、風險提示 ⚠️</h3>
+
+<ol>
+<li><p><strong>波動率持續高企風險：</strong> VIX已進入26區間，若未來數日持續走高，市場可能進入更長週期的震盪消化階段，單日反彈的可持續性將受到壓制。</p></li>
+<li><p><strong>關鍵整數關口失守風險：</strong> 標普500若跌破7000點，可能觸發程式化止損與被動減倉，加速下行動能。</p></li>
+<li><p><strong>資訊真空風險：</strong> 當前缺乏明確的新聞催化資訊，這意味著市場對任何突發訊息的反應可能被放大，需保持倉位靈活性。</p></li>
+<li><p><strong>流動性風險：</strong> 年末臨近，機構資金存在節假日前調倉需求，可能加劇波動的不對稱性。</p></li>
+<li><p><strong>尾部風險不可忽視：</strong> 在宏觀背景不明朗、波動率跳升的組合下，單邊押注方向的風險收益比顯著惡化，建議以保本優先於進攻。</p></li>
+</ol>
+</section>
+<section class="card">
+<blockquote>
+  <p>建議僅供參考，不構成任何投資建議。市場存在不確定性，投資者應根據自身風險承受能力獨立決策。</p>
+</blockquote>
+</section>
+<p class="foot">內容由 AI 依公開資料自動產生，僅供參考，不構成投資建議。</p>
+</main>
+</body>
+</html>
