@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="dsa-report-site 2">
+<meta name="description" content="納指領漲、道指小幅下挫，市場內部出現結構性分化，VIX大幅回落顯示情緒修復，但三大指數未能形成合力，明日重點觀察納指能否維持強勢並帶動標普突破震盪區間。">
+<title>🎯 大盤復盤</title>
+<style>
+:root {
+  --bg: #f4f6f9; --card: #ffffff; --text: #1f2933; --muted: #66727f; --line: #e3e8ee;
+  --accent: #2563eb; --accent-soft: #e8f0fe; --head: #f7f9fb; --quote: #f1f5ff;
+  --hi: #15803d; --mid: #b7791f; --lo: #c53030;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f141a; --card: #171e26; --text: #e4e9ef; --muted: #98a4b3; --line: #2a333e;
+    --accent: #6ea8fe; --accent-soft: #1d2a3f; --head: #1c242e; --quote: #1a2433;
+    --hi: #4ade80; --mid: #f6c35b; --lo: #f87171;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei",
+    "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 16px; line-height: 1.75; letter-spacing: .01em;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topbar {
+  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px;
+  padding: 10px 16px; background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+.topbar .brand { font-weight: 600; font-size: 15px; color: var(--text); }
+.topbar .back { font-size: 15px; white-space: nowrap; }
+.topbar .spacer { flex: 1; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 16px 16px 40px; }
+.page-head { padding: 8px 2px 4px; }
+.page-head .meta { color: var(--muted); font-size: 14px; }
+.page-head h1 { margin: 4px 0 12px; font-size: 26px; line-height: 1.35; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.toc a {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px;
+  background: var(--accent-soft); color: var(--accent); font-weight: 500;
+}
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 18px 20px; margin: 0 0 16px; box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+  overflow-wrap: anywhere;
+}
+.card > :first-child { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+h2 { font-size: 21px; line-height: 1.4; margin: 1.2em 0 .6em; }
+h3 {
+  font-size: 17px; margin: 1.4em 0 .5em; padding-left: 10px; border-left: 4px solid var(--accent);
+  line-height: 1.4;
+}
+h4 { font-size: 16px; margin: 1.2em 0 .4em; }
+p { margin: 0 0 .8em; }
+ul, ol { margin: 0 0 .9em; padding-left: 1.4em; }
+li { margin: .25em 0; }
+li::marker { color: var(--muted); }
+strong { font-weight: 650; }
+blockquote {
+  margin: 0 0 1em; padding: 10px 14px; background: var(--quote); border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+}
+blockquote p:last-child { margin-bottom: 0; }
+em { color: var(--muted); font-style: normal; font-size: 14px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em;
+  background: var(--head); padding: .1em .35em; border-radius: 4px; }
+pre { background: var(--head); padding: 12px; border-radius: 10px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+img { max-width: 100%; height: auto; }
+.table-wrap {
+  overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 1em;
+  border: 1px solid var(--line); border-radius: 10px;
+}
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--head); font-weight: 600; white-space: nowrap; color: var(--muted); font-size: 14px; }
+tbody tr:last-child td { border-bottom: none; }
+td:first-child, th:first-child { position: sticky; left: 0; background: var(--card); }
+th:first-child { background: var(--head); }
+.stats {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 0 0 1em;
+}
+.stat { background: var(--head); border-radius: 10px; padding: 8px 12px; }
+.stat dt { font-size: 13px; color: var(--muted); }
+.stat dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.picks { list-style: none; padding: 0; margin: 0 0 1em; }
+.picks li { margin: 0; border-bottom: 1px solid var(--line); }
+.picks li:last-child { border-bottom: none; }
+.picks a {
+  display: grid; grid-template-columns: 1.6em 1fr auto auto; grid-template-areas: "icon name action score" "icon name trend score";
+  column-gap: 10px; align-items: center; padding: 10px 2px; color: var(--text);
+}
+.picks a:hover { text-decoration: none; background: var(--head); }
+.pick-icon { grid-area: icon; }
+.pick-name { grid-area: name; font-weight: 600; line-height: 1.4; }
+.pick-name small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; }
+.pick-action { grid-area: action; font-size: 14px; text-align: right; }
+.pick-trend { grid-area: trend; font-size: 13px; color: var(--muted); text-align: right; }
+.pick-score {
+  grid-area: score; min-width: 2.6em; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums;
+  border-radius: 8px; padding: 4px 6px; background: var(--head);
+}
+.pick-score.hi { color: var(--hi); } .pick-score.mid { color: var(--mid); } .pick-score.lo { color: var(--lo); }
+.foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 24px; }
+@media (max-width: 600px) {
+  body { font-size: 16px; line-height: 1.7; }
+  .wrap { padding: 12px 12px 32px; }
+  .card { padding: 14px 14px; border-radius: 12px; }
+  .page-head h1 { font-size: 22px; }
+  h2 { font-size: 19px; }
+  table { font-size: 14px; }
+  th, td { padding: 7px 10px; }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .stat { padding: 6px 10px; }
+  .stat dd { font-size: 15px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="back" href="../../index.html">← 全部報告</a><span class="spacer"></span><span class="brand">每日股票分析報告</span>
+</header>
+<main class="wrap">
+<div class="page-head"><div class="meta">2026-12-12（週六） · 大盤復盤</div><h1>🎯 大盤復盤</h1></div>
+<section class="card">
+<h2>2026-12-12 大盤復盤</h2>
+
+<blockquote>
+  <p>納指領漲、道指小幅下挫，市場內部出現結構性分化，VIX大幅回落顯示情緒修復，但三大指數未能形成合力，明日重點觀察納指能否維持強勢並帶動標普突破震盪區間。</p>
+</blockquote>
+</section>
+<section class="card">
+<h3>一、盤面總覽 📊</h3>
+
+<p>今日市場呈現明顯的內部分化格局：納斯達克強勢上漲逾1%，標普500溫和跟漲0.28%，而道瓊斯則逆勢下跌0.31%，三大指數走勢背離，說明今日行情並非全面性做多，而是由科技/成長類資產驅動的結構性上漲。最值得關注的是VIX恐慌指數單日暴跌11.36%至23.25，這是情緒面的重要積極訊號，表明市場對短期尾部風險的定價正在快速消化。當前無新聞催化劑資訊可供參考，整體風險狀態偏中性、區域性偏樂觀。</p>
+</section>
+<section class="card">
+<ul>
+<li><strong>盤面訊號</strong>：51/100（震盪，需觀察）</li>
+<li><strong>訊號依據</strong>：主要指數平均漲跌幅 +0.35%</li>
+<li><strong>操作建議</strong>：訊號分化，控制倉位並等待量價確認。</li>
+</ul>
+
+<h3>二、指數結構 📈</h3>
+
+<p><strong>納斯達克（+1.09%）</strong> 是今日當之無愧的主角，強勢表現暗示科技、半導體或成長類個股存在明顯的資金承接力量。在VIX大幅下行的背景下，高貝塔、高估值的成長股往往是受益最直接的品種，納指的漲幅與此邏輯高度吻合。</p>
+
+<p><strong>標普500（+0.28%）</strong> 跟漲但幅度有限，說明大盤整體仍處於謹慎修復階段，科技權重對指數形成正向貢獻，但其他成分股的拖累使得整體漲幅被壓縮。7066點一線需持續關注，若能在此基礎上放量突破，則短期趨勢將進一步明朗。</p>
+
+<p><strong>道瓊斯（-0.31%）</strong> 的下跌是今日最需警惕的訊號。道指以傳統行業、工業、金融類藍籌為主，其走弱意味著價值股、週期股今日承壓，市場的風險偏好並非全面回暖，而是集中於科技成長賽道。這種分化若持續，將使大盤上行的基礎顯得不夠穩固。</p>
+
+<p><strong>VIX（23.25，-11.36%）</strong> 仍處於23以上的相對高位，歷史上20以上的VIX水平意味著市場仍處於中等偏高的不確定性區間，單日大幅回落更多反映短期情緒緩解，而非系統性風險的徹底解除，需保持警惕。</p>
+</section>
+<section class="card">
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>指數</th>
+  <th>最新</th>
+  <th>漲跌幅</th>
+  <th>開盤</th>
+  <th>最高</th>
+  <th>最低</th>
+  <th>振幅</th>
+  <th>成交額(億)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>標普500指數</td>
+  <td>7066.17</td>
+  <td>🟢 +0.28%</td>
+  <td>7035.73</td>
+  <td>7124.74</td>
+  <td>7029.13</td>
+  <td>1.36%</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>納斯達克綜合指數</td>
+  <td>23587.96</td>
+  <td>🟢 +1.09%</td>
+  <td>23358.51</td>
+  <td>23717.38</td>
+  <td>23278.07</td>
+  <td>1.88%</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>道瓊斯工業指數</td>
+  <td>48993.88</td>
+  <td>🔴 -0.31%</td>
+  <td>48968.95</td>
+  <td>49501.76</td>
+  <td>48968.95</td>
+  <td>1.08%</td>
+  <td>N/A</td>
+</tr>
+<tr>
+  <td>VIX恐慌指數</td>
+  <td>23.25</td>
+  <td>🔴 -11.36%</td>
+  <td>27.37</td>
+  <td>27.95</td>
+  <td>22.68</td>
+  <td>20.09%</td>
+  <td>N/A</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>三、訊息催化 📰</h3>
+
+<p>今日無具體新聞資料提供，以下分析基於指數結構本身的邏輯推斷：</p>
+
+<p>VIX單日下跌超11%，通常對應某種短期利空因素的消退——可能是宏觀資料落地、政策表態邊際緩和或市場對此前恐慌的修正性回補。結合納指的強勢表現，科技成長方向的情緒修復是當前最具說服力的主線敘事。</p>
+
+<p>道指的相對弱勢則提示，週期性行業或傳統藍籌並未獲得同等的情緒提振，可能存在宏觀增長預期仍偏保守的背景壓制。</p>
+
+<p>由於缺乏具體新聞催化，明日需重點關注是否有宏觀經濟資料（如通脹、就業、零售銷售等）或美聯儲相關表態落地，這將是決定當前修復行情能否延續的關鍵變數。</p>
+</section>
+<section class="card">
+<h3>四、明日交易計劃 🎯</h3>
+
+<p><strong>當前建議：均衡偏進攻</strong></p>
+
+<p>今日VIX大幅回落疊迦納指強勢，情緒面短期改善明確，但道指走弱和指數分化限制了全面進攻的信心，建議以均衡為主基調、在科技成長方向保留適度進攻性倉位。</p>
+
+<p><strong>倉位區間建議：</strong> 整體倉位控制在六至七成，科技成長方向可適當超配，週期/工業/金融方向保持低配或觀望。</p>
+
+<p><strong>重點關注方向：</strong></p>
+
+<ul>
+<li>納指相關科技、半導體、AI概念方向，今日強勢能否延續是核心看點</li>
+<li>VIX是否進一步回落至20以下，若能跌破20將開啟更大的做多空間</li>
+</ul>
+
+<p><strong>主動迴避方向：</strong></p>
+
+<ul>
+<li>道指權重的傳統藍籌、工業、能源類個股，今日相對弱勢，短期缺乏輪動動力</li>
+<li>高槓杆、高波動的小盤股，在VIX仍處23以上時風險回報比偏低</li>
+</ul>
+
+<p><strong>觸發失效條件：</strong> 若明日納指出現高開低走、跌幅超過0.8%，或VIX重新反彈突破25，則今日情緒修復邏輯宣告失效，應立即切換至防守模式，降低整體倉位至四成以下，等待新的方向確認。</p>
+</section>
+<section class="card">
+<h3>五、風險提示 ⚠️</h3>
+
+<ol>
+<li><p><strong>VIX仍處高位：</strong> 23.25雖較前日大幅回落，但歷史經驗表明，VIX在20-25區間的市場仍屬於波動放大期，單日的情緒修復不等於趨勢反轉，需防範二次波動。</p></li>
+<li><p><strong>指數分化風險：</strong> 納指與道指今日走勢背離，若這一分化持續或加劇，標普500將面臨方向選擇壓力，震盪加劇的可能性上升。</p></li>
+<li><p><strong>缺乏新聞催化支撐：</strong> 今日無明確新聞驅動，純情緒修復行情的持續性通常弱於基本面驅動，一旦有負面訊息出現，反彈可能迅速逆轉。</p></li>
+<li><p><strong>宏觀不確定性：</strong> 在無法確認當前宏觀政策路徑的情況下，任何方向性押注都應配合嚴格止損紀律執行。</p></li>
+</ol>
+</section>
+<section class="card">
+<blockquote>
+  <p>本報告僅基於所提供的量化資料進行結構性分析，建議僅供參考，不構成任何投資建議。市場存在風險，交易需謹慎。</p>
+</blockquote>
+</section>
+<p class="foot">內容由 AI 依公開資料自動產生，僅供參考，不構成投資建議。</p>
+</main>
+</body>
+</html>
