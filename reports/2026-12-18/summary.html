@@ -1,0 +1,2663 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="dsa-report-site 2">
+<meta name="description" content="共分析 12 檔股票 | 🟢買入:0 🟡觀望:6 🔴賣出:6 市場狀態：美股 · 盤中">
+<title>🎯 2026-12-18 決策儀表板</title>
+<style>
+:root {
+  --bg: #f4f6f9; --card: #ffffff; --text: #1f2933; --muted: #66727f; --line: #e3e8ee;
+  --accent: #2563eb; --accent-soft: #e8f0fe; --head: #f7f9fb; --quote: #f1f5ff;
+  --hi: #15803d; --mid: #b7791f; --lo: #c53030;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f141a; --card: #171e26; --text: #e4e9ef; --muted: #98a4b3; --line: #2a333e;
+    --accent: #6ea8fe; --accent-soft: #1d2a3f; --head: #1c242e; --quote: #1a2433;
+    --hi: #4ade80; --mid: #f6c35b; --lo: #f87171;
+    color-scheme: dark;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 64px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei",
+    "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 16px; line-height: 1.75; letter-spacing: .01em;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.topbar {
+  position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px;
+  padding: 10px 16px; background: color-mix(in srgb, var(--card) 92%, transparent);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border-bottom: 1px solid var(--line);
+}
+.topbar .brand { font-weight: 600; font-size: 15px; color: var(--text); }
+.topbar .back { font-size: 15px; white-space: nowrap; }
+.topbar .spacer { flex: 1; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 16px 16px 40px; }
+.page-head { padding: 8px 2px 4px; }
+.page-head .meta { color: var(--muted); font-size: 14px; }
+.page-head h1 { margin: 4px 0 12px; font-size: 26px; line-height: 1.35; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.toc a {
+  display: inline-block; padding: 4px 12px; border-radius: 999px; font-size: 14px;
+  background: var(--accent-soft); color: var(--accent); font-weight: 500;
+}
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 18px 20px; margin: 0 0 16px; box-shadow: 0 1px 2px rgba(15, 23, 42, .04);
+  overflow-wrap: anywhere;
+}
+.card > :first-child { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+h2 { font-size: 21px; line-height: 1.4; margin: 1.2em 0 .6em; }
+h3 {
+  font-size: 17px; margin: 1.4em 0 .5em; padding-left: 10px; border-left: 4px solid var(--accent);
+  line-height: 1.4;
+}
+h4 { font-size: 16px; margin: 1.2em 0 .4em; }
+p { margin: 0 0 .8em; }
+ul, ol { margin: 0 0 .9em; padding-left: 1.4em; }
+li { margin: .25em 0; }
+li::marker { color: var(--muted); }
+strong { font-weight: 650; }
+blockquote {
+  margin: 0 0 1em; padding: 10px 14px; background: var(--quote); border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+}
+blockquote p:last-child { margin-bottom: 0; }
+em { color: var(--muted); font-style: normal; font-size: 14px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em;
+  background: var(--head); padding: .1em .35em; border-radius: 4px; }
+pre { background: var(--head); padding: 12px; border-radius: 10px; overflow-x: auto; }
+pre code { background: none; padding: 0; }
+img { max-width: 100%; height: auto; }
+.table-wrap {
+  overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 1em;
+  border: 1px solid var(--line); border-radius: 10px;
+}
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { padding: 8px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--head); font-weight: 600; white-space: nowrap; color: var(--muted); font-size: 14px; }
+tbody tr:last-child td { border-bottom: none; }
+td:first-child, th:first-child { position: sticky; left: 0; background: var(--card); }
+th:first-child { background: var(--head); }
+.stats {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 8px; margin: 0 0 1em;
+}
+.stat { background: var(--head); border-radius: 10px; padding: 8px 12px; }
+.stat dt { font-size: 13px; color: var(--muted); }
+.stat dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.picks { list-style: none; padding: 0; margin: 0 0 1em; }
+.picks li { margin: 0; border-bottom: 1px solid var(--line); }
+.picks li:last-child { border-bottom: none; }
+.picks a {
+  display: grid; grid-template-columns: 1.6em 1fr auto auto; grid-template-areas: "icon name action score" "icon name trend score";
+  column-gap: 10px; align-items: center; padding: 10px 2px; color: var(--text);
+}
+.picks a:hover { text-decoration: none; background: var(--head); }
+.pick-icon { grid-area: icon; }
+.pick-name { grid-area: name; font-weight: 600; line-height: 1.4; }
+.pick-name small { display: block; color: var(--muted); font-weight: 400; font-size: 13px; }
+.pick-action { grid-area: action; font-size: 14px; text-align: right; }
+.pick-trend { grid-area: trend; font-size: 13px; color: var(--muted); text-align: right; }
+.pick-score {
+  grid-area: score; min-width: 2.6em; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums;
+  border-radius: 8px; padding: 4px 6px; background: var(--head);
+}
+.pick-score.hi { color: var(--hi); } .pick-score.mid { color: var(--mid); } .pick-score.lo { color: var(--lo); }
+.foot { color: var(--muted); font-size: 13px; text-align: center; margin-top: 24px; }
+@media (max-width: 600px) {
+  body { font-size: 16px; line-height: 1.7; }
+  .wrap { padding: 12px 12px 32px; }
+  .card { padding: 14px 14px; border-radius: 12px; }
+  .page-head h1 { font-size: 22px; }
+  h2 { font-size: 19px; }
+  table { font-size: 14px; }
+  th, td { padding: 7px 10px; }
+  .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .stat { padding: 6px 10px; }
+  .stat dd { font-size: 15px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+<a class="back" href="../../index.html">← 全部報告</a><span class="spacer"></span><span class="brand">每日股票分析報告</span>
+</header>
+<main class="wrap">
+<div class="page-head"><div class="meta">2026-12-18（週五） · 每日彙總</div><h1>🎯 2026-12-18 決策儀表板</h1></div>
+<ul class="toc"><li><a href="#s-SPCX">SPCX</a></li><li><a href="#s-TSM">TSM</a></li><li><a href="#s-RKLB">RKLB</a></li><li><a href="#s-GOOGL">GOOGL</a></li><li><a href="#s-VOO">VOO</a></li><li><a href="#s-DAL">DAL</a></li><li><a href="#s-BAC">BAC</a></li><li><a href="#s-ONDA">ONDA</a></li><li><a href="#s-MSFT">MSFT</a></li><li><a href="#s-JPM">JPM</a></li><li><a href="#s-NVDA">NVDA</a></li><li><a href="#s-RXRX">RXRX</a></li></ul>
+<section class="card">
+<blockquote>
+  <p>共分析 <strong>12</strong> 檔股票 | 🟢買入:0 🟡觀望:6 🔴賣出:6<br />
+  市場狀態：美股 · 盤中</p>
+</blockquote>
+
+<h2>📊 分析結果摘要</h2>
+
+<ul class="picks"><li><a href="#s-SPCX"><span class="pick-icon">🟡</span><span class="pick-name">Space Exploration Technologies<small>SPCX</small></span><span class="pick-action">持有</span><span class="pick-score mid" title="評分">59</span><span class="pick-trend">看多</span></a></li><li><a href="#s-TSM"><span class="pick-icon">⚪</span><span class="pick-name">Taiwan Semiconductor Manufactur<small>TSM</small></span><span class="pick-action">觀望</span><span class="pick-score mid" title="評分">48</span><span class="pick-trend">震盪</span></a></li><li><a href="#s-RKLB"><span class="pick-icon">⚪</span><span class="pick-name">Rocket Lab Corporation<small>RKLB</small></span><span class="pick-action">觀望</span><span class="pick-score mid" title="評分">45</span><span class="pick-trend">震盪</span></a></li><li><a href="#s-GOOGL"><span class="pick-icon">⚪</span><span class="pick-name">Alphabet Inc.<small>GOOGL</small></span><span class="pick-action">觀望</span><span class="pick-score mid" title="評分">42</span><span class="pick-trend">震盪</span></a></li><li><a href="#s-VOO"><span class="pick-icon">⚪</span><span class="pick-name">Vanguard S&amp;P 500 ETF<small>VOO</small></span><span class="pick-action">觀望</span><span class="pick-score mid" title="評分">42</span><span class="pick-trend">震盪</span></a></li><li><a href="#s-DAL"><span class="pick-icon">🟠</span><span class="pick-name">Delta Air Lines, Inc.<small>DAL</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">38</span><span class="pick-trend">看空</span></a></li><li><a href="#s-BAC"><span class="pick-icon">🟠</span><span class="pick-name">Bank of America Corporation<small>BAC</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">38</span><span class="pick-trend">看空</span></a></li><li><a href="#s-ONDA"><span class="pick-icon">⚪</span><span class="pick-name">Onda Holdings（ONDA）<small>ONDA</small></span><span class="pick-action">觀望</span><span class="pick-score lo" title="評分">35</span><span class="pick-trend">震盪</span></a></li><li><a href="#s-MSFT"><span class="pick-icon">🟠</span><span class="pick-name">Microsoft Corporation<small>MSFT</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">35</span><span class="pick-trend">看空</span></a></li><li><a href="#s-JPM"><span class="pick-icon">🟠</span><span class="pick-name">JP Morgan Chase &amp; Co.<small>JPM</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">35</span><span class="pick-trend">看空</span></a></li><li><a href="#s-NVDA"><span class="pick-icon">🟠</span><span class="pick-name">NVIDIA Corporation<small>NVDA</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">32</span><span class="pick-trend">看空</span></a></li><li><a href="#s-RXRX"><span class="pick-icon">🟠</span><span class="pick-name">Recursion Pharmaceuticals, Inc.<small>RXRX</small></span><span class="pick-action">減倉</span><span class="pick-score lo" title="評分">22</span><span class="pick-trend">看空</span></a></li></ul>
+</section>
+<section class="card">
+<h2 id="s-SPCX">🟡 Space Exploration Technologies (SPCX)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 技術面強勢看多，基本面現金流健康但估值極高，訊息面資料缺失，綜合情緒偏多但需謹慎控倉<br />
+<strong>📊 業績預期</strong>: 最近報告期2026-09-30：營業收入145.75億元，歸母淨利潤44.04億元，經營現金流96.31億元，現金流表現強勁；但ROE資料缺失，無分紅，PE 627倍估值極高，市場給予高溢價反映高成長預期，需持續關注業績兌現情況</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：PE高達627倍，估值極度偏高，存在估值泡沫風險，需警惕業績不及預期引發殺估值</li>
+<li>風險點2：行情資料為降級（fallback）來源，技術資料僅部分可用，資料可靠性存在一定折扣</li>
+<li>風險點3：籌碼分佈資料缺失，無法評估獲利盤壓力及主力持倉結構</li>
+<li>風險點4：新聞資料缺失，無法排除近期減持公告、監管處罰或重大利空事件</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：均線系統呈強勢多頭髮散排列，趨勢強度90/100，技術面訊號明確</li>
+<li>利好2：縮量回踩MA5，乖離率僅0.86%，處於最佳買點區間，介入價效比高</li>
+<li>利好3：RSI約60.9，多頭力量充足，未到超買區域，仍有上行空間</li>
+<li>利好4：大盤環境2026-12-17三大指數普漲，VIX大幅回落至18.55，市場風險偏好修復</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未搜尋到相關新聞，訊息面資料缺失，無法判斷近期催化劑或風險事件</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>🟡 持有</strong> | 看多</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 持有觀察：市場資金流服務暫不支援，買入結論缺少資金面確認，先按觀察處理。</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 今日內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉先不追買，等待資金流恢復、支撐確認或有效突破後再行動。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉以關鍵支撐為風控線，資金流恢復前控制倉位。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>150.56</dd></div><div class="stat"><dt>昨收</dt><dd>152.41</dd></div><div class="stat"><dt>開盤</dt><dd>151.46</dd></div><div class="stat"><dt>最高</dt><dd>153.30</dd></div><div class="stat"><dt>最低</dt><dd>148.49</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-1.21%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-1.85</dd></div><div class="stat"><dt>振幅</dt><dd>3.16%</dd></div><div class="stat"><dt>成交量</dt><dd>4139.75 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>150.56</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 強勢多頭排列：MA5(149.28) &gt; MA10(143.17) &gt; MA20(138.28)，均線發散上行，趨勢強度90/100 | 多頭排列: ✅ 是 | 趨勢強度: 84/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>150.56</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>149.28</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>143.17</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>138.28</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>0.86% 安全</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>149.28</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>153.3</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>成交量較昨日僅0.36倍，縮量回調特徵明顯，表明拋壓減輕，主力洗盤跡象，屬於健康回踩；量比及換手率資料缺失，無法進一步精確判斷</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>等待確認</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 14:30 EST（收盤前約30分鐘，觀察尾盤量價走勢）</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：價格能否在MA5（149.28元）上方企穩，若有效站穩且量能溫和放大，可輕倉介入</li>
+<li>觀察條件2：關注153.30元前高壓力位能否有效突破，突破後放量確認則可加倉</li>
+<li>觀察條件3：若價格跌破149.28元（MA5）且成交量放大，則暫停買入計劃轉為觀望</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情資料為fallback降級來源，技術資料僅partial部分可用，籌碼及新聞資料均缺失，資料品質75/100，置信度定為中；盤中判斷僅供參考，不得作為完整日線復盤依據</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料來源為fallback降級，即時價格可信度存在折扣，量比及換手率資料缺失</li>
+<li>技術指標為partial部分可用，存在盤中即時疊加告警（intraday_realtime_overlay），今日日線尚未完成不可作為完整日線分析</li>
+<li>籌碼分佈資料缺失，無法評估獲利比例、平均成本及集中度</li>
+<li>新聞資料缺失，無法排除近3日內重大利空事件</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>149.28元（MA5附近，當前已貼近，乖離率0.86%為最佳介入區）</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>143.17元（MA10附近，若回踩至此可加倉）</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>136.00元（MA20為138.28元，跌破MA20後下方約1.6%設止損，對應約-9.7%風險）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>165.00元（參考前高153.30元突破後上方整數關口，約+9.6%空間）</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：1-2成（輕倉，高估值+資料不完整+conservative大盤環境，控制風險）</p>
+
+<ul>
+<li>建倉策略: 分批建倉：當前價150.56元附近輕倉1成介入；若回踩MA10（143.17元）獲支撐確認後再加1成；放量有效突破153.30元前高後可追加至3成</li>
+<li>風控策略: 嚴格執行止損：跌破MA5（149.28元）減半倉位，跌破MA20（138.28元）全部止損出局；單筆最大虧損控制在總資金2%以內；PE 627倍估值極高，不宜重倉</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>✅ 檢查項1：多頭排列——MA5(149.28) &gt; MA10(143.17) &gt; MA20(138.28)，強勢多頭髮散，滿足</li>
+<li>✅ 檢查項2：乖離率合理——MA5乖離率+0.86%，處於最佳安全區間（&lt;2%），滿足</li>
+<li>✅ 檢查項3：量能配合——成交量0.36倍昨日，縮量回調洗盤特徵，配合回踩邏輯，滿足</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認近期是否有減持/處罰/利空，存在不確定性</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料缺失，無法評估，存在不確定性</li>
+<li>❌ 檢查項6：PE估值合理——PE 627倍，估值極度偏高，存在估值風險，需警惕</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 70%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 15%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 強勢多頭排列+縮量回踩MA5，乖離率僅0.86%處於最佳買點區間<br />
+<strong>🐻 最強看空訊號</strong>: PE 627倍估值極度偏高，疊加籌碼及新聞資料缺失帶來的不確定性</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>145.75 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>44.04 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>96.31 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>N/A</dd></div><div class="stat"><dt>營收同比</dt><dd>161.39%</dd></div><div class="stat"><dt>淨利同比</dt><dd>517.84%</dd></div><div class="stat"><dt>毛利率</dt><dd>56.76%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.0000 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>0</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.00%</dd></div><div class="stat"><dt>最近除息日</dt><dd>N/A</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Industrials / Aerospace &amp; Defense</p>
+
+<p><em>📋 資料來源：技術資料：storage.get_analysis_context（日線available）+ intraday_realtime_overlay（partial）；行情資料：fallback降級來源；基本面：realtime_quote（available）；籌碼資料：缺失；新聞資料：缺失；大盤摘要：market_review_runtime（不可信背景參考）；資料品質評分75/100</em></p>
+</section>
+<section class="card">
+<h2 id="s-TSM">⚪ Taiwan Semiconductor Manufactur (TSM)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 訊息面資料缺失，無法評估近期輿情；技術面呈弱勢多頭震盪，大盤迴暖提供支撐，整體情緒中性偏謹慎。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026-09-30，營業收入約1.49萬億新臺幣，歸母淨利潤約7630億新臺幣，ROE 41.86%，經營現金流充裕，基本面維持強勁。TTM股息率約1.15%，分紅穩定。整體業績層面無明顯擔憂，但需關注下季度AI晶片需求及先進製程產能利用率指引。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：均線結構未達標準多頭排列，MA10低於MA20約10美元，趨勢仍偏弱，存在均線壓制風險</li>
+<li>風險點2：MA5乖離率+4.97%逼近5%警戒線，MA10乖離率+5.37%已超5%，當前價格偏高，追高風險較大</li>
+<li>風險點3：行情資料為fallback降級、技術資料partial，即時資料品質受限，判斷存在不確定性</li>
+<li>風險點4：新聞資料缺失，無法排除近期減持公告、監管動態或地緣政治（臺海）風險事件</li>
+<li>風險點5：市淨率67.94倍顯著偏高，估值溢價較大，若市場風險偏好收縮可能承壓</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：大盤環境偏暖，2026-12-17美股三大指數齊漲，VIX回落至18.55，市場風險偏好修復，對半導體龍頭有支撐</li>
+<li>利好2：縮量回調形態具備洗盤特徵，短期拋壓減輕，若市場繼續修復則有望重拾升勢</li>
+<li>利好3：基本面紮實，ROE達41.86%，經營現金流強勁（約9198億新臺幣），PE約22.9倍在半導體龍頭中屬合理區間</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未獲取到TSM相關新聞，訊息面資料缺失，無法判斷近期催化劑或利空事件，請投資者自行關注台積電官方公告及SEC披露。</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>⚪ 觀望</strong> | 震盪</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 弱勢多頭結構+乖離率臨界，等待回踩MA20支撐確認後再介入</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 本週內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者暫勿追高，等待股價回踩346元附近（MA20）獲得支撐後，以縮量確認為前提分批輕倉介入，首倉不超過3成。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者可持股觀察，嚴守MA20（約346元）為止損參考線，若跌破則減倉至半倉或清倉；若股價企穩並重新向上則可持有待漲。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>353.71</dd></div><div class="stat"><dt>昨收</dt><dd>357.07</dd></div><div class="stat"><dt>開盤</dt><dd>352.74</dd></div><div class="stat"><dt>最高</dt><dd>354.89</dd></div><div class="stat"><dt>最低</dt><dd>348.32</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-0.94%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-3.36</dd></div><div class="stat"><dt>振幅</dt><dd>1.84%</dd></div><div class="stat"><dt>成交量</dt><dd>453.08 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>353.71</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 弱勢多頭：MA5(336.96) &gt; MA10(335.67)，但MA10 ≤ MA20(346.08)，不滿足標準多頭排列（MA5>MA10>MA20） | 多頭排列: ❌ 否 | 趨勢強度: 55/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>353.71</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>336.96</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>335.67</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>346.08</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>4.97% 警戒</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>346.08</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>360.0</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>成交量較昨日僅0.29倍，呈現明顯縮量回調特徵，拋壓減輕，具備洗盤特徵；但量比與換手率資料缺失，無法精確判斷主力行為，需保持謹慎。</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 15:30 ET（臨近收盤前30分鐘確認收盤位置及量能）</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：股價是否回踩至346元（MA20）附近並獲得支撐，若出現縮量止跌企穩則為買點訊號</li>
+<li>觀察條件2：成交量是否出現異常放量（若盤中突然放量上攻突破355-360元區間，可輕倉追蹤但需同步設止損）</li>
+<li>觀察條件3：大盤VIX是否繼續回落，若市場恐慌情緒再度升溫則暫停所有買入操作</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情資料為fallback降級、技術資料partial，即時資料品質存在限制（綜合資料品質75/100）；籌碼資料缺失、新聞資料缺失，盤中判斷基於日線歷史資料推算，置信度設為中。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料：realtime_provider_fallback降級，當前價格及漲跌幅為估算值，非即時精確報價</li>
+<li>技術資料：partial（intraday_realtime_overlay），盤中指標可能存在延遲或不完整</li>
+<li>籌碼資料：missing，無法評估獲利比例、平均成本及籌碼集中度</li>
+<li>新聞資料：missing，無法評估近3日訊息面風險</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>346.08元附近（MA20支撐位），縮量回踩確認後介入</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>335.67元附近（MA10支撐位），若MA20失守後在此尋找支撐</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>343.00元（跌破MA20約346元下方3美元緩衝，或跌幅超過3%時執行）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>360.00元（近期高點/整數關口壓力），強勢突破後可看365-370元</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：空倉者首倉3成，持倉者維持現有倉位不加倉</p>
+
+<ul>
+<li>建倉策略: 分批建倉：第一批3成倉在346元附近（MA20支撐確認+縮量）介入；若繼續下探至336元附近（MA5）再補2成；不在當前353元價位追高。</li>
+<li>風控策略: 以MA20（346元）為核心止損參考線，跌破後減倉至半倉觀察；跌破MA10（335元）則清倉止損；單筆最大虧損控制在3-5%以內。</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——當前MA5>MA10但MA10≤MA20，不滿足標準多頭排列（MA5>MA10>MA20）</li>
+<li>⚠️ 檢查項2：乖離率合理——MA5乖離率+4.97%逼近警戒線，MA10乖離率+5.37%已超5%，當前價位不宜追高</li>
+<li>✅ 檢查項3：量能配合——縮量回調（成交量僅昨日0.29倍），洗盤特徵明顯，量能方向正面</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認訊息面乾淨，存在不確定性</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料不可用，無法評估獲利盤壓力及籌碼集中度</li>
+<li>✅ 檢查項6：PE估值合理——動態PE約22.9倍，對於全球晶圓代工龍頭屬合理；但市淨率67.94倍偏高需關注</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 20%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 縮量回調洗盤特徵（成交量僅昨日0.29倍，拋壓減輕）<br />
+<strong>🐻 最強看空訊號</strong>: 均線結構未達標準多頭排列（MA10≤MA20），乖離率臨界警戒</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>14942.43 億新臺幣</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>7630.64 億新臺幣</dd></div><div class="stat"><dt>經營現金流</dt><dd>9197.75 億新臺幣</dd></div><div class="stat"><dt>ROE</dt><dd>41.86%</dd></div><div class="stat"><dt>營收同比</dt><dd>50.95%</dd></div><div class="stat"><dt>淨利同比</dt><dd>68.71%</dd></div><div class="stat"><dt>毛利率</dt><dd>65.85%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>4.0780 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>1.15%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-12-10</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Technology / Semiconductors</p>
+
+<p><em>📋 資料來源：資料來源：行情資料（fallback降級，非即時精確報價）、日線資料（storage.get_analysis_context，截至2026-12-17）、技術資料（partial，含盤中即時疊加層）、基本面資料（realtime_quote）；籌碼分佈資料不可用；新聞資料不可用。資料品質綜合評分75/100，置信度中等。</em></p>
+</section>
+<section class="card">
+<h2 id="s-RKLB">⚪ Rocket Lab Corporation (RKLB)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 訊息面資料缺失，輿情情緒無法量化評估；基於基本面持續虧損與技術面弱勢排列，整體情緒中性偏謹慎。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026Q3：營業收入2.68億美元，歸母淨利潤虧損7,967萬美元，經營現金流715萬美元（小幅轉正）。公司仍處於虧損擴張階段，盈利拐點尚未到來，需持續關注後續季報收入增速與虧損收窄進度。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：技術面弱勢空頭排列（MA5&lt;MA10），趨勢未確認轉多，追高風險存在</li>
+<li>風險點2：公司持續虧損——最新季度歸母淨利潤為-7,967萬美元，ROE為-6.41%，盈利能力尚未改善</li>
+<li>風險點3：市淨率6.28倍，估值偏高，動態PE資料缺失但虧損狀態下PE無參考意義</li>
+<li>風險點4：縮量上漲、量能不足，若大盤情緒回落可能承壓回調</li>
+<li>風險點5：新聞資料缺失，無法排除近期減持、監管或行業政策利空</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：大盤環境偏暖——道指、標普500、納指昨日同步上漲，VIX回落至18.55，市場風險偏好修復有利於成長股</li>
+<li>利好2：乖離率僅+1.21%，價格貼近MA5，若技術面轉多則介入成本較低</li>
+<li>利好3：經營現金流轉正（715萬美元），顯示運營層面有所改善</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未檢索到RKLB相關新聞，訊息面資料缺失，無法評估近期催化劑或風險事件。</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>⚪ 觀望</strong> | 震盪</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 均線弱勢空頭排列、縮量上漲動能不足，當前觀望等待多頭確認</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 本週內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者暫勿介入：MA5（56.29）&lt;MA10（56.37），空頭排列未修復，等待MA5重新上穿MA10且價格有效站穩後再評估建倉，理想買點參考56.00-56.30區間回踩MA5支撐確認。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者控制倉位：當前持倉可繼續持有，但不建議加倉；若價格跌破MA20（54.48）需堅決止損；若價格有效突破近期高點（58.46附近）且放量配合，可考慮小幅加倉。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>56.97</dd></div><div class="stat"><dt>昨收</dt><dd>56.75</dd></div><div class="stat"><dt>開盤</dt><dd>55.43</dd></div><div class="stat"><dt>最高</dt><dd>58.46</dd></div><div class="stat"><dt>最低</dt><dd>55.19</dd></div><div class="stat"><dt>漲跌幅</dt><dd>0.39%</dd></div><div class="stat"><dt>漲跌額</dt><dd>0.22</dd></div><div class="stat"><dt>振幅</dt><dd>5.76%</dd></div><div class="stat"><dt>成交量</dt><dd>670.48 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>56.97</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 弱勢空頭排列：MA5（56.29）&lt; MA10（56.37），但MA10（56.37）&gt; MA20（54.48）；均線整體呈震盪纏繞，非標準多頭排列 | 多頭排列: ❌ 否 | 趨勢強度: 40/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>56.97</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>56.29</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>56.37</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>54.48</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>1.21% 安全</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>54.48</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>58.46</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>量比資料缺失；今日成交量較昨日僅約0.3倍，屬明顯縮量上漲，價格小幅上行但成交萎縮，表明上攻動能不足，市場參與意願偏弱，需警惕假突破風險。</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>觀察</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 14:30 EST（收盤前30分鐘）確認日線收盤均線形態</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：MA5是否重新上穿MA10——若日內收盤MA5>MA10，均線結構改善，可升級為輕倉介入訊號</li>
+<li>觀察條件2：成交量是否放大配合——若下午成交量較上午顯著放大（量比&gt;1.5）且價格站穩57元上方，動能改善</li>
+<li>觀察條件3：價格是否有效突破今日高點58.46元——突破且放量則短線看多訊號增強</li>
+<li>觀察條件4：價格是否跌破56.00元（MA5支撐）——若跌破則回踩支撐測試，需觀察是否企穩</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情資料為fallback降級狀態，技術資料為partial部分可用，籌碼與新聞資料均缺失，資料品質綜合75/100；盤中今日日線未完成，結論為階段性判斷，置信度定為中。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>限制1：行情資料為fallback降級，即時價格可能存在延遲或偏差，盤中價格僅供參考</li>
+<li>限制2：技術資料partial（盤中即時疊加），均線數值基於昨日收盤+今日估算，非最終確認值</li>
+<li>限制3：籌碼分佈資料完全缺失，無法評估籌碼結構健康度</li>
+<li>限制4：新聞資料缺失，訊息面風險無法排查</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>56.00-56.30元（回踩MA5附近，需確認支撐有效且均線轉為多頭排列）</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>55.50-56.00元（回踩MA10附近，需縮量企穩確認）</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>54.48元（跌破MA20即止損，或較買入價下跌5%觸發硬止損）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>58.46元（今日盤中高點/近期壓力位），突破後看60.00整數關口</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：0-2成（觀望為主，等待訊號確認）</p>
+
+<ul>
+<li>建倉策略: 分批建倉：等待MA5重新上穿MA10（多頭排列恢復）後，第一批1成試倉；若價格回踩MA5獲得支撐且放量確認，第二批1成跟進；合計不超過2成。</li>
+<li>風控策略: 止損紀律：跌破MA20（54.48元）立即全部止損，不猶豫；單筆最大虧損控制在總倉位2%以內；當前大盤環境標註conservative，整體倉位宜輕不宜重。</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——MA5（56.29）&lt; MA10（56.37），未滿足MA5>MA10>MA20多頭排列，當前為弱勢空頭</li>
+<li>✅ 檢查項2：乖離率合理——乖離率+1.21%，處於安全範圍（&lt;5%），無追高風險</li>
+<li>⚠️ 檢查項3：量能配合——縮量上漲（成交量僅昨日0.3倍），上攻動能不足，量能未有效配合</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認訊息面乾淨，存在不確定性</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料缺失，無法評估獲利比例與籌碼集中度</li>
+<li>❌ 檢查項6：PE估值合理——公司持續虧損，PE無意義；市淨率6.28倍偏高，估值存在溢價風險</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 20%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 乖離率僅+1.21%，價格貼近MA5，若均線轉多則介入成本低<br />
+<strong>🐻 最強看空訊號</strong>: MA5&lt;MA10弱勢空頭排列，趨勢強度僅40/100，縮量上漲動能不足</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>2.68 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>-7967.70 萬美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>715.30 萬美元</dd></div><div class="stat"><dt>ROE</dt><dd>-6.41%</dd></div><div class="stat"><dt>營收同比</dt><dd>72.71%</dd></div><div class="stat"><dt>淨利同比</dt><dd>-336.42%</dd></div><div class="stat"><dt>毛利率</dt><dd>36.21%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.0000 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>0</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.00%</dd></div><div class="stat"><dt>最近除息日</dt><dd>N/A</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Industrials / Aerospace &amp; Defense</p>
+
+<p><em>📋 資料來源：資料來源：行情資料（fallback降級）、日線資料（storage.get_analysis_context）、技術資料（partial，含盤中即時疊加）、基本面資料（realtime_quote）；籌碼分佈資料缺失；新聞資料缺失。資料品質評分75/100。</em></p>
+</section>
+<section class="card">
+<h2 id="s-GOOGL">⚪ Alphabet Inc. (GOOGL)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 訊息面資料缺失，輿情情緒無法量化判斷；基本面強勁與技術面空頭排列形成背離，市場短期存在分歧。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026-09-30，營收1275.77億美元，歸母淨利潤261.70億美元，經營現金流422.90億美元，ROE 44.29%，業績表現強勁。近12個月分紅0.87元/股，股息率0.31%。整體基本面健康，無業績變臉跡象，但需關注下一季度財報指引。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：均線空頭排列（MA5&lt;MA10&lt;MA20），技術結構偏空，趨勢尚未確認反轉，做多風險較高。</li>
+<li>風險點2：縮量上漲，成交量較昨日僅0.36倍，上攻動能明顯不足，價格漲勢可持續性存疑。</li>
+<li>風險點3：新聞資料缺失，無法排除近期是否存在監管、反壟斷或業績相關負面事件，資訊盲區需警惕。</li>
+<li>風險點4：當前價282.20已高於MA20（279.46），若回落跌破MA20將確認空頭延續，止損壓力較大。</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：基本面紮實，TTM市盈率僅14.74倍，對於科技龍頭而言估值具有吸引力，安全邊際較高。</li>
+<li>利好2：ROE高達44.29%，經營現金流422.9億美元，盈利品質優異，基本面偏多，但技術面尚未確認。</li>
+<li>利好3：大盤環境偏暖，2026-12-17三大指數普漲，VIX回落至18.55，市場風險偏好修復中，有利於科技股估值修復。</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未搜尋到相關新聞，訊息面資料缺失，無法判斷近期催化劑。</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>⚪ 觀望</strong> | 震盪</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 空頭排列未破，當前價位觀望為主，等待均線修復多頭結構後再考慮介入。</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 不急</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：當前均線為空頭排列（MA5&lt;MA10&lt;MA20），嚴禁追高建倉，等待MA5上穿MA10形成初步多頭訊號，且價格回踩MA5獲得支撐後，再以輕倉試探性介入。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：若持倉成本低於MA20（約279.46元）且有浮盈，可繼續持有但需嚴格設定止損於MA20下方約276元；若成本高於當前價或已跌破MA20，建議逢高減倉控制風險。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>282.20</dd></div><div class="stat"><dt>昨收</dt><dd>279.92</dd></div><div class="stat"><dt>開盤</dt><dd>279.32</dd></div><div class="stat"><dt>最高</dt><dd>282.25</dd></div><div class="stat"><dt>最低</dt><dd>276.03</dd></div><div class="stat"><dt>漲跌幅</dt><dd>0.81%</dd></div><div class="stat"><dt>漲跌額</dt><dd>2.27</dd></div><div class="stat"><dt>振幅</dt><dd>2.22%</dd></div><div class="stat"><dt>成交量</dt><dd>1297.24 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>282.20</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(271.46) &lt; MA10(275.29) &lt; MA20(279.46)，當前價格282.20已站上MA20上方，但均線系統仍呈空頭排列，趨勢尚未反轉 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>282.2</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>271.46</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>275.29</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>279.46</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>3.96% 警戒</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>279.46</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>285.0</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>量比及換手率資料缺失，無法精確判斷。從成交量較昨日變化0.36倍來看，今日明顯縮量，價格小幅上漲+0.81%屬於縮量上漲，上攻動能不足，需警惕無量拉升後的回撥風險。</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 收盤後（約16:00 ET）進行日線復盤，確認今日收盤價與均線關係</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：價格能否在MA20（279.46元）上方企穩，若跌破MA20且收盤確認則趨勢進一步走弱，考慮持倉者減倉</li>
+<li>觀察條件2：成交量是否出現明顯放量（量比&gt;1.5），若放量伴隨價格有效突破285元壓力位，可視為短期反彈訊號</li>
+<li>觀察條件3：MA5是否開始向上彎折並向MA10靠攏，這是均線結構改善的先行訊號</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 置信度為中：行情資料為fallback降級來源，技術資料為partial部分可用，籌碼資料缺失，新聞資料缺失；多項關鍵資料不完整，盤中判斷存在較大不確定性，結論以保守為主。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料為fallback降級來源，盤中估算價282.195可能與即時成交價存在偏差</li>
+<li>技術指標為partial部分可用（intraday_realtime_overlay），量比和換手率均缺失，無法精確評估量能</li>
+<li>籌碼分佈資料完全缺失，無法判斷主力持倉成本和獲利盤分佈</li>
+<li>新聞資料完全缺失，訊息面存在盲區，無法排除近期重大事件</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>271.00-272.00元（MA5附近，等待價格回踩MA5並獲得支撐確認，同時需MA5開始上穿MA10）</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>275.00-276.00元（MA10附近，若均線結構改善為MA5>MA10後，回踩MA10支撐可輕倉介入）</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>276.00元（跌破MA20約279.46元下方3%緩衝位，或日線收盤跌破279元止損出局）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>290.00-295.00元（前期整數關口及技術壓力區，均線多頭排列確認後上看295元）</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：0-2成（觀望為主，當前不宜建倉）</p>
+
+<ul>
+<li>建倉策略: 分批建倉策略：第一步等待均線結構改善（MA5上穿MA10），第二步等待價格回踩支撐均線獲得確認，第三步以1-2成輕倉試探，突破前高後再加倉至3-4成。</li>
+<li>風控策略: 風控策略：嚴格執行止損紀律，單筆虧損不超過總倉位2%；空頭排列期間不加倉；若跌破MA20（279.46元）立即止損；縮量上漲階段不追高。</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——當前MA5(271.46)&lt;MA10(275.29)&lt;MA20(279.46)，為空頭排列，不滿足做多前提條件</li>
+<li>✅ 檢查項2：乖離率合理——MA5乖離率+3.96%，在安全範圍內（&lt;5%），未觸發嚴禁追高警報</li>
+<li>⚠️ 檢查項3：量能配合——縮量上漲（成交量僅昨日0.36倍），上攻動能不足，量能不配合突破</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認訊息面乾淨，存在資訊盲區風險</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料缺失，無法判斷獲利比例、平均成本及集中度</li>
+<li>✅ 檢查項6：PE估值合理——動態PE僅14.74倍，對科技龍頭而言估值合理偏低，無估值泡沫風險</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 55%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 30%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 基本面強勁：PE僅14.74倍+ROE 44.29%+強勁現金流，估值具備安全邊際<br />
+<strong>🐻 最強看空訊號</strong>: 空頭排列：MA5&lt;MA10&lt;MA20，技術結構明確偏空，趨勢未確認反轉</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>1275.77 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>261.70 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>422.90 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>44.29%</dd></div><div class="stat"><dt>營收同比</dt><dd>24.65%</dd></div><div class="stat"><dt>淨利同比</dt><dd>-25.18%</dd></div><div class="stat"><dt>毛利率</dt><dd>60.86%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.8700 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.31%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-12-07</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Communication Services / Internet Content &amp; Information</p>
+
+<p><em>📋 資料來源：資料來源：行情資料（fallback降級來源，存在偏差風險）、日線資料（storage.get_analysis_context，可用）、技術指標（partial部分可用，含intraday_realtime_overlay）、基本面資料（realtime_quote，可用）；籌碼分佈資料缺失；新聞資料缺失；大盤環境摘要（market_review_runtime，不可信背景資料）。資料品質評分75/100。</em></p>
+</section>
+<section class="card">
+<h2 id="s-VOO">⚪ Vanguard S&amp;P 500 ETF (VOO)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 市場情緒短期修復，但VOO自身技術結構偏弱，縮量反彈訊號不強，整體情緒中性偏謹慎。<br />
+<strong>📊 業績預期</strong>: VOO為指數跟蹤ETF，業績預期基於標普500成分股整體表現。近12個月每股現金分紅7.428美元，TTM股息率約1.11%，分紅穩定（年度4次）。PE（動態）22.09倍，PB 1.71倍，估值處於歷史合理偏高區間，無重大異常。財報結構化資料缺失，無法提供營收/利潤等指標判斷。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：均線空頭排列未破局——MA5&lt;MA10&lt;MA20結構完整，技術面主判斷偏空，當日反彈屬於空頭結構中的反彈，非趨勢逆轉訊號</li>
+<li>風險點2：縮量上漲動能存疑——成交量僅為昨日0.35倍，價量背離，反彈可持續性需要後續放量驗證</li>
+<li>風險點3：資料品質受限——行情資料為fallback降級、技術資料為partial，即時精度不足，盤中結論存在不確定性</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：大盤環境改善——參考2026-12-17大盤資料，標普500指數漲1.22%，VIX回落至18.55，市場恐慌情緒顯著釋放，系統性風險短期下降</li>
+<li>利好2：價格站上全部均線——當前價格669.32已站上MA5/MA10/MA20全部均線，若能持續收盤維持，有助於均線結構逐步修復</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日無可用新聞資料（新聞資料來源缺失），無法提供訊息面判斷。大盤背景參考（2026-12-17）：美股三大指數同向上揚，標普500漲1.22%，VIX恐慌指數大幅回落至18.55，市場風險偏好處於修復通道，但漲勢驅動邏輯尚待確認。</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>⚪ 觀望</strong> | 震盪</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 空頭排列未破局，縮量反彈待確認，當前觀望等待均線修復訊號</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 本週內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者暫不介入：均線仍呈空頭排列（MA5&lt;MA10&lt;MA20），技術結構未確認轉多，等待MA5有效上穿MA10後再考慮輕倉佈局，理想入場區間$648-$655。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者持倉觀察：當日反彈幅度+1.27%但成交量萎縮（量比N/A，成交量僅0.35倍昨日水平），縮量上漲難言趨勢逆轉，嚴守$648（MA5）作為短期止損參考，若收盤跌回MA20以下則考慮減倉。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>669.32</dd></div><div class="stat"><dt>昨收</dt><dd>660.95</dd></div><div class="stat"><dt>開盤</dt><dd>661.12</dd></div><div class="stat"><dt>最高</dt><dd>669.59</dd></div><div class="stat"><dt>最低</dt><dd>659.09</dd></div><div class="stat"><dt>漲跌幅</dt><dd>1.27%</dd></div><div class="stat"><dt>漲跌額</dt><dd>8.37</dd></div><div class="stat"><dt>振幅</dt><dd>1.59%</dd></div><div class="stat"><dt>成交量</dt><dd>478.57 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>669.32</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(648.83) &lt; MA10(653.42) &lt; MA20(660.16)，三線均低於當前價格669.32，價格站上全部均線但均線本身仍呈空頭排列，趨勢尚未確認反轉 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>669.32</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>648.83</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>653.42</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>660.16</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>3.16% 警戒</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>660.16</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>675.0</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>當日成交量約為昨日0.35倍，屬於明顯縮量；價格上漲+1.27%但量能嚴重萎縮，縮量上漲表明上攻動能不足，市場參與度低，反彈可持續性存疑，需等待後續放量確認。量比與換手率資料缺失，無法進一步量化。</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>觀察</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 15:50（美東時間，收盤前10分鐘確認日線收盤位置）</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：當日收盤能否有效站穩MA20（$660.16）以上，若收盤跌回$660以下則看漲邏輯進一步削弱</li>
+<li>觀察條件2：下午盤成交量是否出現明顯放大（相較上午成交量），若放量配合價格上行則反彈訊號增強</li>
+<li>觀察條件3：關注$669-$670區域能否突破並站穩，若盤中高點$669.59未能突破則形成日內壓力</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 置信度為中：行情資料為fallback降級、技術資料為partial，即時精度受限；籌碼資料缺失；新聞資料缺失；資料品質綜合評分73/100。盤中判斷存在不確定性，不支援高置信度結論。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料為fallback降級（realtime_provider_fallback），當前盤中價格$669.32為估算值，非即時確認價格</li>
+<li>技術資料為partial（intraday_realtime_overlay），均線數值基於昨日收盤日線，今日日線尚未完成，即時覆蓋不完整</li>
+<li>籌碼分佈資料缺失（chip_distribution_missing），無法判斷獲利比例、平均成本和集中度</li>
+<li>新聞資料缺失（news_context_missing），無法進行訊息面驗證，近3日輿情無法核實</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>$648.83附近（MA5支撐位，回踩確認後介入）</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>$653.42附近（MA10支撐位，若MA5失守可在此觀察企穩）</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>$655.00以下收盤（跌破MA10視為趨勢繼續走弱，或跌破MA20$660.16則立即止損）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>$675.00-$680.00（前期整數關口及技術壓力區）</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：0-2成（觀望為主，不建議當前追高介入）</p>
+
+<ul>
+<li>建倉策略: 分批建倉策略：第一批等待價格回踩MA5（$648-$650區間）且出現縮量企穩訊號後以1成倉位試探；第二批等待均線結構修復為多頭排列（MA5>MA10>MA20）後再加倉至3-5成；當前價位偏離MA5達3.16%，不建議直接追高建倉。</li>
+<li>風控策略: 風控策略：嚴守MA20（$660.16）為關鍵支撐，日線收盤跌破MA20立即止損；資料品質受限期間倉位不超過2成；大盤VIX若重新回升至20以上需重新評估風險暴露。</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——當前MA5(648.83)&lt;MA10(653.42)&lt;MA20(660.16)，呈空頭排列，核心買入條件不滿足</li>
+<li>⚠️ 檢查項2：乖離率合理——乖離率MA5為+3.16%，處於2-5%警戒區間，可小倉介入但需謹慎，非最佳買點</li>
+<li>❌ 檢查項3：量能配合——成交量為昨日0.35倍，縮量上漲，量價背離，上攻動能不足，不符合放量突破條件</li>
+<li>⚠️ 檢查項4：無重大利空——近3日新聞資料缺失，無法確認訊息面，大盤背景偏正面，標註為謹慎觀察</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼分佈資料不可用，無法判斷，標註為資料缺失</li>
+<li>✅ 檢查項6：PE估值合理——動態PE 22.09倍，PB 1.71倍，標普500ETF估值處於歷史合理區間，無明顯高估警報</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 20%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 價格站上MA20且當日漲幅+1.27%，大盤VIX回落至18.55市場風險偏好修復<br />
+<strong>🐻 最強看空訊號</strong>: 均線空頭排列（MA5&lt;MA10&lt;MA20）完整，縮量上漲動能不足（成交量僅0.35倍昨日）</p>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>7.4280 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>1.11%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-09-28</dd></div></dl>
+
+<p><em>📋 資料來源：資料來源：分析上下文包（pack_version=1.0）；行情資料：fallback降級（realtime_provider_fallback）；日線資料：storage.get_analysis_context（最新完整日線2026-12-17）；技術資料：partial（intraday_realtime_overlay）；籌碼資料：缺失（chip_distribution_missing）；基本面資料：partial（realtime_quote）；新聞資料：缺失（news_context_missing）；大盤摘要：market_review_runtime（不可信背景資料）。資料品質綜合評分：73/100。</em></p>
+</section>
+<section class="card">
+<h2 id="s-DAL">🟠 Delta Air Lines, Inc. (DAL)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 新聞資料缺失，輿情無法判斷；技術面偏空，基本面中性偏穩，整體情緒謹慎觀望。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026-09-30：營業收入201.86億美元，歸母淨利潤7.56億美元，經營現金流17.13億美元，ROE 15.91%。盈利能力尚可，現金流較為健康，但具體前瞻性業績預告資料缺失，無法判斷下季度增長預期。TTM股息率約0.99%，分紅穩定（年度4次）。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：均線空頭排列（MA5&lt;MA10&lt;MA20），技術面趨勢結構偏空，趨勢強度僅25/100，做多需承擔逆勢風險。</li>
+<li>風險點2：縮量上漲動能不足，當前反彈至MA10附近（81.10）面臨均線壓力，若無放量配合，衝高回落機率較高。</li>
+<li>風險點3：MA20（82.24）構成較強壓力位，價格距MA20仍有約1%差距，突破難度較大。</li>
+<li>風險點4：新聞資料缺失，無法排除近期是否有減持公告、業績預警或行業監管利空，資訊盲區需保持警惕。</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：乖離率僅+1.02%，價格貼近MA5，當前位置未出現追高風險，若趨勢轉多則有較好介入機會。</li>
+<li>利好2：大盤環境（參考2026-12-17資料）三大指數普漲，VIX回落至18.55，市場風險偏好有所修復，對個股形成一定支撐（注：大盤資料來源標註為不可信背景，僅供參考）。</li>
+<li>利好3：PE（動態）16.25倍，PB 2.37倍，航空板塊估值相對合理，基本面無明顯高估風險；ROE 15.91%顯示盈利能力尚可。</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】新聞資料缺失，近3日內無可用輿情資訊，無法判斷訊息面催化或利空，建議關注達美航空官方公告及主流財經媒體。</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>🟠 減倉</strong> | 看空</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 空頭排列未破局，縮量反彈不追，持倉者逢高減倉等待趨勢反轉確認</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 本週內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者嚴禁介入：均線空頭排列（MA5&lt;MA10&lt;MA20），趨勢強度僅25/100，等待MA5上穿MA10形成多頭排列後再考慮建倉，當前不操作。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者逢高減倉：當前盤中反彈至81.43，可在81.00-81.50區間分批減倉至輕倉（2成以內），設止損位79.50，若價格有效跌破79.50則清倉。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>81.43</dd></div><div class="stat"><dt>昨收</dt><dd>80.11</dd></div><div class="stat"><dt>開盤</dt><dd>80.39</dd></div><div class="stat"><dt>最高</dt><dd>81.50</dd></div><div class="stat"><dt>最低</dt><dd>79.70</dd></div><div class="stat"><dt>漲跌幅</dt><dd>1.65%</dd></div><div class="stat"><dt>漲跌額</dt><dd>1.32</dd></div><div class="stat"><dt>振幅</dt><dd>2.25%</dd></div><div class="stat"><dt>成交量</dt><dd>202.65 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>81.43</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(80.61) &lt; MA10(81.10) &lt; MA20(82.24)，三線向下發散，短中期趨勢均偏弱 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>81.43</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>80.61</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>81.1</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>82.24</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>1.02% 安全</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>79.7</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>82.24</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>量比資料缺失；成交量較昨日僅0.32倍，屬於明顯縮量。縮量上漲表明買盤力量不足，上攻動能較弱，反彈可信度偏低，需警惕衝高回落。</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高</dd></div><div class="stat"><dt>下次檢查</dt><dd>今日美東時間15:30（收盤前30分鐘）確認收盤價與均線關係；下一個完整分析檢查點為2026-12-18收盤後復盤。</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：價格能否有效突破MA10（81.10）並站穩，若突破且成交量同步放大（量比&gt;1.5），可視為短線反彈訊號，但空頭排列未改變，仍不建議重倉介入。</li>
+<li>觀察條件2：價格是否回落至MA5（80.61）以下，若跌破MA5且無法快速收復，則空頭訊號進一步確認，持倉者應加速減倉。</li>
+<li>觀察條件3：關注今日收盤價是否能站上MA10（81.10），這是判斷短期反彈是否有效的關鍵節點。</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 置信度為中：行情資料為fallback降級來源，技術資料為partial部分可用，籌碼資料缺失，新聞資料缺失；資料品質綜合評分75/100。核心均線資料（MA5/MA10/MA20）可用，空頭排列判斷具備一定可靠性，但即時量比、換手率等關鍵量能指標缺失，限制了盤中精準判斷能力。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料為fallback降級來源，即時報價存在延遲或估算誤差，盤中價格判斷需謹慎。</li>
+<li>技術資料為partial部分可用，量比、換手率等盤中量能指標缺失，無法精確評估當前買賣力量對比。</li>
+<li>籌碼分佈資料完全缺失，無法判斷獲利盤壓力和主力成本區間。</li>
+<li>新聞資料完全缺失，無法排除近3日記憶體在重大訊息面變化，存在資訊盲區風險。</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>暫不設定——當前空頭排列未解除，不建議買入；若MA5上穿MA10形成多頭排列且價格回踩MA5獲支撐，理想買入區間約80.00-80.80元。</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>等待MA20（82.24）被有效突破且站穩後，回踩MA20確認支撐時可輕倉介入，參考價82.00-82.30元。</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>79.50元（跌破今日最低點79.70附近，或較當前價下跌約2.4%）；持倉者若跌破此位須清倉。</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>若趨勢反轉，第一目標82.24元（MA20壓力位），第二目標84.00-85.00元（前期整數關口）。</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：0-2成（極輕倉或空倉）</p>
+
+<ul>
+<li>建倉策略: 當前不建議新建倉位。持倉者在81.00-81.50區間分批減倉，每次減倉1成，目標降至輕倉（2成以內）。待均線多頭排列確認後，可在MA5支撐處分兩批建倉：第一批50%倉位在MA5附近，第二批50%在回踩確認後加倉。</li>
+<li>風控策略: 嚴格執行止損紀律：持倉跌破79.50元無條件清倉；單筆最大虧損控制在2%以內；空頭排列期間不加倉；縮量反彈不追漲，等待放量確認後再行動。</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——當前MA5(80.61)&lt;MA10(81.10)&lt;MA20(82.24)，空頭排列，不滿足買入條件</li>
+<li>✅ 檢查項2：乖離率合理——當前乖離率+1.02%，處於安全範圍（&lt;5%），未出現追高風險</li>
+<li>⚠️ 檢查項3：量能配合——成交量僅昨日0.32倍，明顯縮量，縮量上漲動能不足，不滿足放量突破要求</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認訊息面是否存在利空，存在資訊盲區</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷籌碼結構健康狀況</li>
+<li>✅ 檢查項6：PE估值合理——動態PE 16.25倍，PB 2.37倍，航空股估值處於合理區間，無明顯高估風險</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 20%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 乖離率安全（+1.02%），價格貼近MA5，位置風險低；PE估值合理（16.25倍）<br />
+<strong>🐻 最強看空訊號</strong>: 空頭排列（MA5&lt;MA10&lt;MA20），趨勢強度僅25/100，縮量上漲動能不足</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>201.86 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>7.56 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>17.13 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>15.91%</dd></div><div class="stat"><dt>營收同比</dt><dd>21.07%</dd></div><div class="stat"><dt>淨利同比</dt><dd>-46.65%</dd></div><div class="stat"><dt>毛利率</dt><dd>17.90%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.8060 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.99%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-10-15</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Industrials / Airlines</p>
+
+<p><em>📋 資料來源：資料來源：行情資料（fallback降級來源，存在延遲風險）、日線資料（storage.get_analysis_context，可用）、技術指標資料（partial部分可用，含盤中即時疊加）、基本面資料（realtime_quote，可用）；籌碼分佈資料缺失；新聞資料缺失。資料品質綜合評分75/100，置信度中等。</em></p>
+</section>
+<section class="card">
+<h2 id="s-BAC">🟠 Bank of America Corporation (BAC)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 訊息面空白、技術面偏空、基本面估值合理但無催化，當前情緒中性偏謹慎。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026年9月30日：營收約299.58億美元，歸母淨利潤約65.41億美元，ROE約10.73%，盈利能力尚可；但經營現金流為-64.99億美元需關注，整體基本面穩健但無明顯超預期亮點。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：空頭排列結構（MA5&lt;MA10&lt;MA20）尚未逆轉，趨勢性壓力持續存在</li>
+<li>風險點2：縮量上漲動能不足，當日漲幅1.46%缺乏量能支撐，存在假突破風險</li>
+<li>風險點3：經營現金流為負（-64.99億美元），需關注後續季報改善情況</li>
+<li>風險點4：行情資料為降級來源（fallback），即時價格存在偏差風險，決策需保守</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：PE僅11.17倍、PB約1.19倍，估值處於歷史合理偏低區間，具備一定安全邊際</li>
+<li>利好2：TTM股息率約2.56%，分紅穩定（近12個月每股分紅1.20美元），具備防禦價值</li>
+<li>利好3：大盤環境改善，VIX回落至18.55，市場風險偏好修復有助於銀行股情緒回暖</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未檢索到BAC相關重大新聞，訊息面暫無明確催化劑，分析以技術面為主要依據。</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>🟠 減倉</strong> | 看空</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: BAC空頭排列未改，縮量反彈不可追，持倉者逢高減倉等待趨勢確認</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 本週內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：當前空頭排列結構下嚴禁建倉，等待MA5>MA10>MA20多頭排列形成後再考慮介入，目前觀望。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：當前反彈屬技術性縮量回升，建議利用反彈至46.7-46.8區域逢高減倉至輕倉，嚴格執行止損，跌破45.00則清倉。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>46.78</dd></div><div class="stat"><dt>昨收</dt><dd>46.11</dd></div><div class="stat"><dt>開盤</dt><dd>46.24</dd></div><div class="stat"><dt>最高</dt><dd>46.78</dd></div><div class="stat"><dt>最低</dt><dd>46.10</dd></div><div class="stat"><dt>漲跌幅</dt><dd>1.46%</dd></div><div class="stat"><dt>漲跌額</dt><dd>0.67</dd></div><div class="stat"><dt>振幅</dt><dd>1.49%</dd></div><div class="stat"><dt>成交量</dt><dd>1636.14 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>46.78</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(45.23) &lt; MA10(45.63) &lt; MA20(46.74)，三線向下發散，趨勢偏空 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>46.785</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>45.229</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>45.631</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>46.743</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>3.44% 警戒</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>45.23</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>47.5</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>今日較昨日成交量僅0.31倍，屬明顯縮量；縮量上漲說明多方推動力弱，空頭結構下縮量反彈可信度低，不具備趨勢反轉訊號。</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 收盤後（約16:00 ET）進行日線復盤，確認收盤價與均線關係</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：當日收盤價是否能守住46.74（MA20），若收盤跌破MA20則空頭訊號進一步確認</li>
+<li>觀察條件2：下午成交量是否放大，若出現放量下跌需立即觸發減倉止損</li>
+<li>觀察條件3：關注47.50壓力位能否有效突破，若無放量突破則反彈可信度極低</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情資料為fallback降級來源，技術資料部分可用（intraday_realtime_overlay），籌碼資料缺失，新聞資料缺失；資料品質75/100，置信度定為中級，不可升為高。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料為fallback降級來源，即時價格46.785可能存在偏差，建議以券商實盤價格為準</li>
+<li>籌碼分佈資料缺失，無法評估獲利盤壓力及主力成本分佈</li>
+<li>新聞資料缺失，訊息面分析僅基於基本面財報資料，無法覆蓋近期突發事件</li>
+<li>今日日線尚未完成，盤中均線數值為估算，收盤後需重新確認</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>45.30元（MA5附近，需均線轉為多頭排列後方可考慮）</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>45.65元（MA10附近，同樣需等待多頭排列確認）</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>45.00元（跌破MA5支撐且接近整數關口，觸發清倉）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>48.50元（前期高點/整數關口壓力區）</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：0成（空倉觀望）；持倉者降至2成以內</p>
+
+<ul>
+<li>建倉策略: 當前不建議新建倉位。待MA5上穿MA10、MA10上穿MA20形成多頭排列，且乖離率&lt;2%時，可首批建倉3成，確認站穩後再加至5-6成。</li>
+<li>風控策略: 持倉者設定46.00元為減倉觸發點，跌破45.00元強制止損清倉；任何情況下不得在當前空頭排列結構下加倉。</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——當前MA5(45.23)&lt;MA10(45.63)&lt;MA20(46.74)，空頭排列，不滿足</li>
+<li>⚠️ 檢查項2：乖離率合理——相對MA5乖離率3.44%，處於警戒區間（2-5%），可小倉但結合空頭排列綜合判斷為不宜介入</li>
+<li>❌ 檢查項3：量能配合——成交量僅昨日0.31倍，縮量上漲，動能不足，不滿足放量突破條件</li>
+<li>⚠️ 檢查項4：無重大利空——近3日無明確利空新聞，但經營現金流為負需持續關注</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷，標記為待確認</li>
+<li>✅ 檢查項6：PE估值合理——PE約11.17倍、PB約1.19倍，估值合理偏低，滿足</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 20%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 估值合理偏低（PE約11.17倍、股息率2.56%），大盤VIX回落風險偏好修復<br />
+<strong>🐻 最強看空訊號</strong>: 空頭排列（MA5&lt;MA10&lt;MA20）+ 縮量上漲動能不足</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>299.58 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>65.41 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>-64.99 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>10.73%</dd></div><div class="stat"><dt>營收同比</dt><dd>3.16%</dd></div><div class="stat"><dt>淨利同比</dt><dd>-17.23%</dd></div><div class="stat"><dt>毛利率</dt><dd>0.00%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>1.2000 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>2.56%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-12-04</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Financial Services / Banks - Diversified</p>
+
+<p><em>📋 資料來源：行情資料：fallback降級來源（即時行情降級）；日線資料：storage.get_analysis_context（2026-12-17完整日線）；技術資料：部分可用（intraday_realtime_overlay）；籌碼資料：缺失；基本面資料：realtime_quote；新聞資料：缺失；大盤摘要：market_review_runtime（不可信背景資料）</em></p>
+</section>
+<section class="card">
+<h2 id="s-ONDA">⚪ Onda Holdings（ONDA） (ONDA)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 訊息面空白，資料全面缺失，市場情緒無法評估，當前處於完全資訊盲區。<br />
+<strong>📊 業績預期</strong>: 資料缺失，無法判斷。財報資料（營收、淨利潤、ROE、現金流）均顯示N/A，禁止編造業績預期。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：所有核心資料（行情、日線、技術指標、籌碼）均缺失，資料品質評分僅38/100，處於資料盲區，操作風險極高。</li>
+<li>風險點2：ONDA為小市值股票，流動性風險不可忽視，資料缺失可能與流動性不足或交易異常有關，需謹慎對待。</li>
+<li>風險點3：無新聞覆蓋，資訊透明度低，存在資訊不對稱風險，散戶處於明顯劣勢。</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：大盤環境偏暖，2026-12-17美股三大指數普漲，道指領漲1.45%，VIX恐慌指數大幅回落至18.55，市場風險偏好處於修復通道，對個股有一定提振作用。</li>
+<li>利好2：暫無其他可驗證的個股利好，資料缺失期間不做正面推斷。</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未搜尋到ONDA相關新聞，訊息面空白，無法判斷近期催化劑或利空事件。</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>⚪ 觀望</strong> | 震盪</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 關鍵資料全面缺失，無法判斷趨勢，嚴禁操作，等待資料確認後再決策。</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 不急</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者建議：當前行情、均線、籌碼資料全部缺失，無任何技術依據支撐建倉，請勿盲目介入，等待資料恢復後重新評估。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者建議：資料盲區期間維持現有倉位不動，不加倉不減倉，密切關注是否有重大利空公告，若有則優先止損保護本金。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>N/A</dd></div><div class="stat"><dt>昨收</dt><dd>N/A</dd></div><div class="stat"><dt>開盤</dt><dd>N/A</dd></div><div class="stat"><dt>最高</dt><dd>N/A</dd></div><div class="stat"><dt>最低</dt><dd>N/A</dd></div><div class="stat"><dt>漲跌幅</dt><dd>N/A</dd></div><div class="stat"><dt>漲跌額</dt><dd>N/A</dd></div><div class="stat"><dt>振幅</dt><dd>N/A</dd></div><div class="stat"><dt>成交量</dt><dd>N/A</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 資料缺失，無法判斷均線排列狀態 | 多頭排列: ❌ 否 | 趨勢強度: 0/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>None% 資料缺失，無法判斷</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>None</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>None</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (資料缺失，無法判斷) | 換手率 None%<br />
+💡 <em>資料缺失，無法判斷量能狀態，禁止基於猜測做出量價判斷。</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 收盤後（美東時間16:00）進行盤後復盤，屆時日線資料應已完整，重新評估技術形態。</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：等待行情資料恢復，確認當前價格與MA5/MA10/MA20的相對位置，乖離率需&lt;5%方可考慮介入。</li>
+<li>觀察條件2：關注是否有公司公告、SEC檔案或重大新聞披露，尤其是減持、業績預警、監管處罰等利空訊號。</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情、日線、技術指標、籌碼資料全部缺失，資料品質評分僅38/100，盲區操作風險極高，置信度強制設為低。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>資料限制1：即時行情缺失（missing_reason: realtime_quote_missing），無法獲取當前價格、漲跌幅、成交量等關鍵盤中資料。</li>
+<li>資料限制2：日線資料缺失（missing_reason: daily_bars_missing），均線系統（MA5/MA10/MA20）無法計算，趨勢判斷完全失效。</li>
+<li>資料限制3：技術指標缺失（missing_reason: trend_result_missing），RSI、MACD、乖離率等技術訊號均無法評估。</li>
+<li>資料限制4：籌碼分佈缺失（missing_reason: chip_distribution_missing），獲利比例、平均成本、集中度均不可用。</li>
+<li>quote: missing</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>資料缺失，無法給出具體價格，待行情資料恢復後重新計算MA5附近買點。</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>資料缺失，無法給出具體價格，待MA10資料恢復後評估。</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>資料缺失，無法給出具體價格，建議持倉者以成本價下方5-8%作為臨時止損參考。</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>資料缺失，無法給出具體價格，待技術資料恢復後確認前高壓力位。</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：0成（空倉觀望）</p>
+
+<ul>
+<li>建倉策略: 當前處於資料盲區，不建議任何建倉操作。待行情資料、均線系統、籌碼資料全部恢復後，若滿足多頭排列、乖離率&lt;5%、量能配合三項條件，再考慮首倉介入不超過3成。</li>
+<li>風控策略: 資料盲區期間嚴格執行零操作原則；若已持倉，設定心理止損線，一旦發現重大利空公告立即執行止損；不追高、不抄底、不加倉。</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列（MA5>MA10>MA20）——資料缺失，無法確認，預設不滿足</li>
+<li>❌ 檢查項2：乖離率合理（&lt;5%）——資料缺失，無法計算，嚴禁追高</li>
+<li>❌ 檢查項3：量能配合（縮量回調/放量突破）——資料缺失，無法判斷</li>
+<li>⚠️ 檢查項4：無重大利空——近3日無新聞，訊息面空白，不能排除未知風險</li>
+<li>❌ 檢查項5：籌碼健康——資料不可用，無法評估</li>
+<li>❌ 檢查項6：PE估值合理——基本面資料不支援，無法判斷</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 0%</li>
+<li>📰 新聞輿情: 25%</li>
+<li>📊 基本面: 0%</li>
+<li>🌐 市場環境: 75%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 大盤環境偏暖，VIX回落，市場風險偏好修復<br />
+<strong>🐻 最強看空訊號</strong>: 核心資料全面缺失，資料品質極差，資訊盲區風險極高</p>
+
+<p><em>📋 資料來源：資料來源說明：本次分析所依賴的核心資料（即時行情、日線歷史、技術指標、籌碼分佈）均處於缺失狀態（missing），資料品質評分38/100。大盤環境摘要來源於market_review_runtime（2026-12-17），作為不可信背景資料參考使用。新聞資料未搜尋到任何相關內容。所有結論均在嚴重資料限制下做出，置信度為低。</em></p>
+</section>
+<section class="card">
+<h2 id="s-MSFT">🟠 Microsoft Corporation (MSFT)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 新聞資料缺失，輿情無法評估；技術面空頭主導，基本面支撐良好，市場情緒偏暖但個股趨勢待確認<br />
+<strong>📊 業績預期</strong>: 最近報告期2026-09-30營業收入922.79億美元，歸母淨利潤366.29億美元，經營現金流580億美元，ROE34.2%，基本面表現優秀。當前動態PE約23.5倍，估值處於合理偏低區間。股息率0.82%，TTM分紅4次，分紅穩定。基本面偏多，但技術面尚未確認。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：均線系統呈強勢空頭排列，MA5&lt;MA10&lt;MA20發散下行，趨勢強度僅10/100，技術面主要方向向下</li>
+<li>風險點2：縮量反彈可信度低，成交量僅為昨日0.37倍，上攻動能明顯不足，需警惕反彈夭折後繼續下行</li>
+<li>風險點3：當前價格450.09處於MA10（443.69）與MA20（462.46）之間，MA20壓力位顯著，空頭趨勢下反彈至壓力位後易再度回落</li>
+<li>風險點4：新聞資料缺失，無法排查減持公告、監管處罰、業績預警等重大利空事件，存在資訊盲區</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：基本面紮實，PE23.5倍估值合理，ROE達34.2%，顯著高於科技行業平均水平</li>
+<li>利好2：經營現金流580億美元，盈利品質高，歸母淨利潤366億美元，財務健康度強</li>
+<li>利好3：大盤環境偏暖，2026-12-17道指漲1.45%、標普漲1.22%、VIX回落至18.55，市場風險偏好修復有助於個股超跌反彈</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內無可用新聞資料，新聞資料來源缺失，無法提供輿情參考，請自行關注官方公告及財經媒體</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>🟠 減倉</strong> | 看空</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 空頭排列未破，逢反彈減倉，空倉者嚴禁追高等待技術確認</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 本週內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：嚴禁追高，當前價450.09元偏離MA10達+1.44%、偏離MA20達-2.7%，均線空頭排列未逆轉，等待MA5>MA10>MA20多頭排列形成後再考慮建倉，理想介入區間為440-445元附近且需均線轉多確認</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：趨勢仍為空頭排列，今日反彈屬超跌修復，建議逢反彈分批減倉至低倉位（2成以內），嚴格執行止損，跌破441.78元（今日低點）立即止損</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>450.09</dd></div><div class="stat"><dt>昨收</dt><dd>439.20</dd></div><div class="stat"><dt>開盤</dt><dd>445.00</dd></div><div class="stat"><dt>最高</dt><dd>451.06</dd></div><div class="stat"><dt>最低</dt><dd>441.78</dd></div><div class="stat"><dt>漲跌幅</dt><dd>2.48%</dd></div><div class="stat"><dt>漲跌額</dt><dd>10.89</dd></div><div class="stat"><dt>振幅</dt><dd>2.11%</dd></div><div class="stat"><dt>成交量</dt><dd>1311.17 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>450.09</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 強勢空頭排列：MA5(432.41) &lt; MA10(443.69) &lt; MA20(462.46)，均線發散下行，當前價格450.09位於MA10與MA20之間 | 多頭排列: ❌ 否 | 趨勢強度: 10/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>450.09</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>432.41</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>443.69</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>462.46</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>4.09% 警戒</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>443.69</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>462.46</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>量比資料缺失；成交量較昨日僅0.37倍，屬於明顯縮量上漲，上攻動能不足，反彈可信度偏低，需警惕量能不配合導致的假突破</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 收盤前30分鐘（約15:30 EST）確認日線收盤位置與量能</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：價格能否有效站穩MA10（443.69元）並放量，若縮量虛破則反彈不可信</li>
+<li>觀察條件2：價格是否觸及MA20（462.46元）壓力位，若接近則持倉者減倉訊號觸發</li>
+<li>觀察條件3：今日收盤是否出現放量陽線收復MA10之上，若成立則明日可觀察均線是否有轉多跡象</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情資料為fallback降級，技術資料為partial部分可用，籌碼資料缺失，新聞資料缺失，綜合資料品質75/100，置信度定為中；盤中即時資料存在滯後風險，結論僅供參考</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料為fallback降級來源，即時價格可能存在偏差，建議以券商即時報價為準</li>
+<li>技術資料為partial部分可用，量比、換手率等關鍵量能指標缺失，無法完整評估量能配合情況</li>
+<li>籌碼分佈資料完全缺失，無法評估籌碼集中度、獲利比例和平均成本</li>
+<li>新聞資料完全缺失，無法排查近期重大利空或利好事件，存在資訊盲區</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>443.69元附近（MA10支撐位，需同步確認均線轉為多頭排列）</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>432.41元附近（MA5支撐，但當前MA5仍在下行，需等待MA5止跌企穩）</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>441.78元（今日盤中低點，跌破後趨勢進一步惡化立即止損）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>462.46元（MA20壓力位，空頭趨勢下反彈目標，不宜設定過高）</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：持倉者降至2成以內，空倉者保持觀望</p>
+
+<ul>
+<li>建倉策略: 空倉者不建議現價介入；若後續MA5>MA10>MA20多頭排列形成，可在首次回踩MA5獲得支撐時分兩批建倉，每批3成，總倉位不超過6成</li>
+<li>風控策略: 持倉者設定硬止損於441.78元，跌破無條件執行；反彈至462元附近MA20壓力位時減倉；任何情況下不加倉，不追高</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——當前MA5(432.41)&lt;MA10(443.69)&lt;MA20(462.46)，為強勢空頭排列，不滿足</li>
+<li>⚠️ 檢查項2：乖離率合理——偏離MA5為+4.09%，處於警戒區間（2-5%），未超5%紅線，但空頭趨勢下意義有限</li>
+<li>⚠️ 檢查項3：量能配合——縮量上漲，成交量僅昨日0.37倍，量能不支援有效突破，量比資料缺失</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法確認，存在資訊盲區，請自行核查</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷</li>
+<li>✅ 檢查項6：PE估值合理——動態PE約23.5倍，對於微軟體量屬合理估值，不存在高估風險</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 20%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 基本面優秀：ROE34.2%、PE23.5倍合理、經營現金流580億美元，疊加大盤VIX回落風險偏好修復<br />
+<strong>🐻 最強看空訊號</strong>: 強勢空頭排列：MA5&lt;MA10&lt;MA20均線發散下行，趨勢強度僅10/100，系統評分32/100，縮量反彈動能不足</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>922.79 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>366.29 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>580.00 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>34.22%</dd></div><div class="stat"><dt>營收同比</dt><dd>18.80%</dd></div><div class="stat"><dt>淨利同比</dt><dd>32.01%</dd></div><div class="stat"><dt>毛利率</dt><dd>67.66%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>3.7100 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.82%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-11-19</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Technology / Software - Infrastructure</p>
+
+<p><em>📋 資料來源：資料來源：分析上下文包（pack_version=1.0）；行情資料狀態=fallback降級；日線資料狀態=available（來源：storage.get_analysis_context，最新完整日線2026-12-17）；技術資料狀態=partial部分可用（盤中即時疊加）；籌碼資料=缺失；基本面資料=available（來源：realtime_quote）；新聞資料=缺失；大盤摘要=不可信背景資料（2026-12-17）。資料品質綜合評分75/100。</em></p>
+</section>
+<section class="card">
+<h2 id="s-JPM">🟠 JP Morgan Chase &amp; Co. (JPM)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 技術面偏空、基本面穩健，大盤環境修復中，整體情緒中性偏謹慎，短期反彈不改空頭排列主趨勢。<br />
+<strong>📊 業績預期</strong>: 最近報告期2026-09-30，營收501.72億美元，歸母淨利潤149.36億美元，經營現金流331.61億美元，ROE 18.0%，業績表現穩健。當前無最新業績預警訊號，基本面無明顯利空。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：均線空頭排列（MA5&lt;MA10&lt;MA20），趨勢結構偏空，技術面主導方向向下</li>
+<li>風險點2：縮量反彈，成交量僅為昨日0.37倍，上攻動能不足，反彈可持續性存疑</li>
+<li>風險點3：MA20（311.11元）構成較強壓力，股價距壓力位約1.9%，突破難度較大</li>
+<li>風險點4：新聞資料缺失，無法排除潛在利空事件風險，需保持警惕</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：基本面紮實，PE約12.8倍處於銀行股合理區間，ROE 18%屬於優質水平</li>
+<li>利好2：TTM股息率約2.01%，分紅穩定（近12個月每股分紅6.15美元），具備一定防禦價值</li>
+<li>利好3：大盤環境偏暖，2026-12-17道指漲1.45%、VIX回落至18.55，市場風險偏好修復有助於短期支撐</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未搜尋到摩根大通相關新聞，訊息面暫無明確催化劑，分析以技術面為主要依據。</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>🟠 減倉</strong> | 看空</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 空頭排列未破局，反彈縮量不可追，持倉者逐步減倉等待均線修復。</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 本週內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者嚴禁追高，等待均線重新形成多頭排列（MA5>MA10>MA20）後再考慮建倉，當前不介入。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者利用反彈機會逐步減倉至輕倉（2成以內），設止損於MA20（約311.11元）下方，若股價有效跌破302元則加速止損。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>305.36</dd></div><div class="stat"><dt>昨收</dt><dd>300.90</dd></div><div class="stat"><dt>開盤</dt><dd>303.58</dd></div><div class="stat"><dt>最高</dt><dd>305.41</dd></div><div class="stat"><dt>最低</dt><dd>301.72</dd></div><div class="stat"><dt>漲跌幅</dt><dd>1.48%</dd></div><div class="stat"><dt>漲跌額</dt><dd>4.46</dd></div><div class="stat"><dt>振幅</dt><dd>1.23%</dd></div><div class="stat"><dt>成交量</dt><dd>342.06 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>305.36</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(296.55) &lt; MA10(302.79) &lt; MA20(311.11)，三線向下發散，趨勢偏弱 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>305.36</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>296.55</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>302.79</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>311.11</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>2.97% 安全</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>302.79</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>311.11</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>今日量比資料缺失，成交量342萬股較昨日僅0.37倍，屬於明顯縮量。縮量反彈上攻動能不足，價格上漲缺乏資金持續跟進，反彈可信度偏低，需警惕回落風險。</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>觀察</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 15:30 ET（收盤前30分鐘，確認收盤價位置與均線關係）</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：股價能否在302.79元（MA10）上方穩住，若跌破則加速減倉</li>
+<li>觀察條件2：成交量是否有效放大（量比&gt;1.5），縮量反彈不追，放量上攻才可觀察突破訊號</li>
+<li>觀察條件3：是否有突破311.11元（MA20）的有效訊號，若無放量突破則維持空頭排列判斷</li>
+<li>觀察條件4：關注尾盤資金流向，若出現大單淨流出則提前減倉</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情資料為fallback降級來源，技術資料為partial部分可用，籌碼與新聞資料均缺失，即時盤中資料品質受限，綜合置信度為中等，不得評為高置信度。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料：來源為fallback降級，即時報價可能存在延遲或偏差，當前盤中價305.36元僅為估算值</li>
+<li>技術資料：partial部分可用，含盤中即時疊加警告，均線數值基於昨日收盤日線計算，今日日線尚未完成</li>
+<li>籌碼資料：完全缺失，無法判斷獲利比例、平均成本和集中度</li>
+<li>新聞資料：完全缺失，訊息面風險無法有效排查</li>
+<li>量比/換手率：N/A，量能分析僅依據成交量絕對值與昨日比較</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>暫不設定——當前空頭排列未破局，待MA5>MA10>MA20多頭排列形成後，回踩MA5附近（屆時參考MA5即時值）再考慮介入</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>若股價回踩302.79元（MA10）獲得支撐並伴隨放量，可小倉試探性觀察，但需同步確認均線結構改善</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>持倉者設於301.72元（今日低點）下方；若跌破302元則加速減倉；跌破296元（MA5）則清倉</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>目標位（若持倉）：反彈至309-311元（MA20壓力區）時減倉，不建議持倉等待突破MA20</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：持倉者降至2成以內；空倉者保持0倉</p>
+
+<ul>
+<li>建倉策略: 當前階段不建議新建倉位。若未來均線修復為多頭排列，可分兩批建倉：第一批在MA5回踩確認支撐時建3成，第二批在突破前高放量確認後追加2成。</li>
+<li>風控策略: 嚴格執行止損紀律，單筆損失不超過總倉位2%。空頭排列期間不加倉、不補倉。反彈至MA20壓力區（311元附近）時主動減倉，不賭突破。</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——當前MA5(296.55)&lt;MA10(302.79)&lt;MA20(311.11)，空頭排列，不滿足買入前提</li>
+<li>✅ 檢查項2：乖離率合理——MA5乖離率+2.97%，處於安全範圍（&lt;5%），未觸發嚴禁追高</li>
+<li>⚠️ 檢查項3：量能配合——縮量反彈（成交量僅昨日0.37倍），量比資料缺失，上攻動能不足，量能不配合</li>
+<li>⚠️ 檢查項4：無重大利空——新聞資料缺失，無法完全排除利空，訊息面不確定性存在</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷獲利比例與集中度，健康狀況未知</li>
+<li>✅ 檢查項6：PE估值合理——PE約12.8倍，PB約2.31倍，對於大型銀行股屬於合理偏低區間，估值無泡沫風險</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 20%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 基本面紮實：PE 12.8倍+ROE 18%+穩定分紅，估值具備安全邊際<br />
+<strong>🐻 最強看空訊號</strong>: 空頭排列：MA5&lt;MA10&lt;MA20三線向下發散，系統評分36/100，趨勢強度僅25/100</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>501.72 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>149.36 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>331.61 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>18.01%</dd></div><div class="stat"><dt>營收同比</dt><dd>8.07%</dd></div><div class="stat"><dt>淨利同比</dt><dd>6.36%</dd></div><div class="stat"><dt>毛利率</dt><dd>0.00%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>6.1500 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>2.01%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-10-06</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Financial Services / Banks - Diversified</p>
+
+<p><em>📋 資料來源：資料來源：行情資料（fallback降級來源，即時報價估算）、日線資料（storage.get_analysis_context，最新完整日線2026-12-17）、技術資料（partial部分可用，含盤中即時疊加）、基本面資料（realtime_quote）；籌碼資料缺失、新聞資料缺失；資料品質評分75/100，整體可用但存在已知限制。</em></p>
+</section>
+<section class="card">
+<h2 id="s-NVDA">🟠 NVIDIA Corporation (NVDA)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 訊息面空白，基本面強勁但技術面偏空，市場情緒處於觀望修復階段<br />
+<strong>📊 業績預期</strong>: 截至2026-10-31報告期，營業收入約1158億美元，歸母淨利潤約724億美元，經營現金流約241億美元，ROE高達117.4%。基本面極為強勁，業績支撐充分，但當前股價技術面走弱與基本面形成背離，屬於"基本面偏多、技術面尚未確認"情形。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：均線空頭排列（MA5&lt;MA10&lt;MA20），趨勢結構偏空，做多需承擔逆勢風險</li>
+<li>風險點2：乖離率+7.08%嚴重超標（&gt;5%紅線），當前價格已明顯偏離短期均線，追高風險極高</li>
+<li>風險點3：股價低於MA20（139.11元），MA20形成上方壓力，短期反彈空間受壓制</li>
+<li>風險點4：量比及換手率資料缺失，無法精確評估資金流向，增加判斷不確定性</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：基本面極為強勁，PE僅14.75倍（對AI晶片龍頭而言估值合理），ROE高達117.4%，盈利能力突出</li>
+<li>利好2：縮量回調形態具備洗盤特徵，若後續放量突破MA20（139.11元）則可能觸發趨勢反轉訊號</li>
+<li>利好3：大盤環境偏暖（道指+1.45%、VIX回落至18.55），市場風險偏好修復有利於成長股估值修復</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未搜尋到NVDA相關重大新聞，訊息面暫無明確催化劑，建議以技術面為主要決策依據</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>🟠 減倉</strong> | 看空</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 空頭排列+乖離率超標，技術面偏空，減倉等待均線修復後再介入</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 本週內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者嚴禁追高，當前乖離MA5達+7.08%，等待股價回踩MA5（約128.24元）附近且形成多頭排列後再考慮建倉</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者建議減倉至輕倉（2成以內），設止損於MA20（約139.11元）下方跌破即止，等待均線重新多頭排列後加倉</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>137.32</dd></div><div class="stat"><dt>昨收</dt><dd>137.77</dd></div><div class="stat"><dt>開盤</dt><dd>137.65</dd></div><div class="stat"><dt>最高</dt><dd>137.69</dd></div><div class="stat"><dt>最低</dt><dd>134.57</dd></div><div class="stat"><dt>漲跌幅</dt><dd>-0.32%</dd></div><div class="stat"><dt>漲跌額</dt><dd>-0.45</dd></div><div class="stat"><dt>振幅</dt><dd>2.26%</dd></div><div class="stat"><dt>成交量</dt><dd>1.11 億股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>137.32</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(128.24) &lt; MA10(128.79) &lt; MA20(139.11)，股價(137.32)位於MA5/MA10上方但低於MA20，均線結構偏空 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>137.32</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>128.24</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>128.79</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>139.11</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>7.08% 危險</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>134.57</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>139.11</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>成交量較昨日僅0.29倍，屬顯著縮量回調；從形態看具備洗盤特徵，但在空頭排列背景下縮量也可能是買盤萎縮，需結合均線修復情況綜合判斷，不可單獨作為買入依據</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高</dd></div><div class="stat"><dt>下次檢查</dt><dd>2026-12-18 收盤後（約16:00 ET）復盤日線形態，確認收盤價與MA20的位置關係</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：股價能否守住今日低點134.57元，若跌破則短期下行壓力加劇</li>
+<li>觀察條件2：股價能否有效突破並站穩MA20（139.11元），若放量突破則趨勢可能反轉</li>
+<li>觀察條件3：成交量是否出現異常放大，若縮量繼續則維持洗盤判斷，若放量下跌則需加速減倉</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 行情資料為fallback降級，技術資料為partial部分可用，籌碼資料缺失，新聞資料缺失，綜合資料品質75/100，置信度定為中；盤中判斷以日線均線結構和乖離率為主要依據，即時細節有限</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料為fallback降級狀態，即時價格可能存在延遲或偏差</li>
+<li>技術資料為partial部分可用，量比、換手率等關鍵指標缺失，無法精確評估資金流向</li>
+<li>籌碼分佈資料完全缺失，無法評估獲利盤壓力和籌碼健康度</li>
+<li>新聞資料缺失，訊息面風險無法充分評估</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>128.50元附近（MA5/MA10聚合區域，回踩確認支撐且均線轉為多頭排列）</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>131.00元（MA5上方緩衝區，需配合放量確認）</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>133.50元（今日低點134.57元下方，或跌破MA20的139.11元視為趨勢惡化訊號）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>145.00元（前高/整數關口壓力區域，突破MA20後第一目標）</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：2成以內（輕倉觀望）</p>
+
+<ul>
+<li>建倉策略: 分批建倉策略：當前不建倉；第一批（1成）等待股價回踩MA5（128.24元）附近且日線收陽確認支撐；第二批（1成）等待均線形成多頭排列（MA5>MA10>MA20）後追加</li>
+<li>風控策略: 風控策略：任何建倉均須設定止損，跌破建倉價3%或跌破MA20（139.11元）無條件止損出局；當前持倉者減倉至2成以內，不加倉不追高</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——當前MA5(128.24)&lt;MA10(128.79)&lt;MA20(139.11)，空頭排列，不滿足</li>
+<li>❌ 檢查項2：乖離率合理——當前乖離MA5達+7.08%，嚴重超過5%紅線，嚴禁追高</li>
+<li>✅ 檢查項3：量能配合——縮量回調（成交量0.29倍），具備洗盤形態特徵</li>
+<li>⚠️ 檢查項4：無重大利空——近3日無明確利空訊息，但訊息面資料缺失，存在不確定性</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷，不確定</li>
+<li>✅ 檢查項6：PE估值合理——PE 14.75倍，對AI晶片龍頭而言估值偏低，基本面支撐充分</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 70%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 20%</li>
+<li>🌐 市場環境: 5%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 基本面極強：ROE 117%、PE 14.75倍、營收利潤雙高，估值具備安全邊際<br />
+<strong>🐻 最強看空訊號</strong>: 空頭排列+乖離率+7.08%雙重超標：均線結構偏空且價格嚴重偏離短期均線，技術面主導當前判斷</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-10-31</dd></div><div class="stat"><dt>營業收入</dt><dd>1158.44 億美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>724.43 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>240.77 億美元</dd></div><div class="stat"><dt>ROE</dt><dd>117.36%</dd></div><div class="stat"><dt>營收同比</dt><dd>103.21%</dd></div><div class="stat"><dt>淨利同比</dt><dd>107.70%</dd></div><div class="stat"><dt>毛利率</dt><dd>74.92%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.7600 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>4</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.55%</dd></div><div class="stat"><dt>最近除息日</dt><dd>2026-12-02</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Technology / Semiconductors</p>
+
+<p><em>📋 資料來源：日線資料：storage.get_analysis_context（可用）；行情資料：fallback降級（即時精度受限）；技術資料：partial部分可用（量比/換手率缺失）；籌碼資料：缺失；新聞資料：缺失；基本面資料：realtime_quote（可用）；大盤摘要：market_review_runtime（不可信背景參考）</em></p>
+</section>
+<section class="card">
+<h2 id="s-RXRX">🟠 Recursion Pharmaceuticals, Inc. (RXRX)</h2>
+
+<h3>📰 重要資訊速覽</h3>
+
+<p><strong>💭 輿情情緒</strong>: 訊息面空白，技術面空頭排列，基本面持續虧損，市場情緒中性偏謹慎，短線反彈依賴大盤情緒帶動而非自身催化。<br />
+<strong>📊 業績預期</strong>: 公司處於臨床階段生物技術公司，當前無商業化產品收入，季度營收僅約1855萬美元（主要為合作收入），淨虧損約1.19億美元，經營現金流持續為負。短期內盈利無望，估值依賴管線進展預期。市淨率1.92倍，估值相對合理但風險較高。</p>
+
+<p><strong>🚨 風險警報</strong>:</p>
+
+<ul>
+<li>風險點1：基本面持續虧損——最近報告期（2026Q3）歸母淨利潤虧損約1.19億美元，經營現金流-7740萬美元，ROE為-48.7%，公司尚處於燒錢研發階段，無盈利能力。</li>
+<li>風險點2：空頭排列確認——MA5&lt;MA10&lt;MA20，均線系統發出強烈賣出訊號，趨勢強度僅25/100，技術面無多頭支撐。</li>
+<li>風險點3：乖離率嚴重超標——相對MA5乖離率達+8.58%，遠超5%追高紅線，短線回撥風險極大。</li>
+<li>風險點4：縮量上漲可信度低——今日成交量僅為昨日0.25倍，反彈無量能支撐，存在假突破風險。</li>
+<li>風險點5：行情資料降級——當前行情為fallback資料，即時性存疑，實際價格可能存在偏差，需謹慎參考。</li>
+</ul>
+
+<p><strong>✨ 利好催化</strong>:</p>
+
+<ul>
+<li>利好1：大盤環境修復——美股三大指數今日普漲，VIX恐慌指數大幅回落至18.55，市場風險偏好改善，對小盤成長股有短線情緒提振。</li>
+<li>利好2：短線超跌反彈——今日盤中價格從開盤$2.99上漲至$3.10，漲幅2.35%，短線有反彈動能，但技術面尚未確認趨勢反轉。</li>
+</ul>
+
+<p><strong>📢 最新動態</strong>: 【最新訊息】近3日內未搜尋到RXRX相關重要新聞，訊息面空白，無法判斷近期催化劑。</p>
+
+<h3>📌 核心結論</h3>
+
+<p><strong>🟠 減倉</strong> | 看空</p>
+
+<blockquote>
+  <p><strong>一句話決策</strong>: 空頭排列疊加乖離率嚴重超標，空倉者嚴禁追高，持倉者逢高減倉</p>
+</blockquote>
+
+<p>⏰ <strong>時效性</strong>: 今日內</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>持倉情況</th>
+  <th>操作建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🆕 <strong>空倉者</strong></td>
+  <td>空倉者：嚴禁追高！當前乖離MA5達+8.58%，遠超5%紅線，等待股價回落至MA20（約$2.95）附近且均線重新多頭排列後再評估入場機會。</td>
+</tr>
+<tr>
+  <td>💼 <strong>持倉者</strong></td>
+  <td>持倉者：趨勢空頭排列確認，建議今日逢高減倉30-50%，剩餘倉位嚴格設定止損於$2.85（MA5下方），防止反彈結束後繼續下行。</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3>📈 當日行情</h3>
+
+<dl class="stats"><div class="stat"><dt>收盤</dt><dd>3.10</dd></div><div class="stat"><dt>昨收</dt><dd>3.03</dd></div><div class="stat"><dt>開盤</dt><dd>2.99</dd></div><div class="stat"><dt>最高</dt><dd>3.16</dd></div><div class="stat"><dt>最低</dt><dd>2.98</dd></div><div class="stat"><dt>漲跌幅</dt><dd>2.35%</dd></div><div class="stat"><dt>漲跌額</dt><dd>0.07</dd></div><div class="stat"><dt>振幅</dt><dd>6.01%</dd></div><div class="stat"><dt>成交量</dt><dd>633.28 萬股</dd></div><div class="stat"><dt>成交額</dt><dd>N/A</dd></div></dl>
+
+<dl class="stats"><div class="stat"><dt>當前價</dt><dd>3.10</dd></div><div class="stat"><dt>量比</dt><dd>N/A</dd></div><div class="stat"><dt>換手率</dt><dd>N/A</dd></div><div class="stat"><dt>行情來源</dt><dd>降級兜底</dd></div></dl>
+
+<h3>📊 資料透視</h3>
+
+<p><strong>均線排列</strong>: 空頭排列：MA5(2.856) &lt; MA10(2.926) &lt; MA20(2.945)，均線向下發散，趨勢偏弱 | 多頭排列: ❌ 否 | 趨勢強度: 25/100</p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>價格指標</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>當前價</td>
+  <td>3.1012</td>
+</tr>
+<tr>
+  <td>MA5</td>
+  <td>2.8562</td>
+</tr>
+<tr>
+  <td>MA10</td>
+  <td>2.9256</td>
+</tr>
+<tr>
+  <td>MA20</td>
+  <td>2.9453</td>
+</tr>
+<tr>
+  <td>乖離率(MA5)</td>
+  <td>8.58% 危險</td>
+</tr>
+<tr>
+  <td>支撐位</td>
+  <td>2.9453</td>
+</tr>
+<tr>
+  <td>壓力位</td>
+  <td>3.165</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>成交量</strong>: 量比 None (縮量) | 換手率 None%<br />
+💡 <em>縮量上漲（成交量僅為昨日0.25倍），上攻動能嚴重不足，短線反彈缺乏資金支撐，可信度低，需警惕假突破後回落</em></p>
+
+<p><strong>籌碼</strong>: 籌碼分佈未啟用或資料來源暫不可用，未納入籌碼判斷。</p>
+
+<h3>🛡️ 盤中決策護欄</h3>
+
+<dl class="stats"><div class="stat"><dt>行動視窗</dt><dd>盤中跟蹤</dd></div><div class="stat"><dt>當前動作</dt><dd>禁止追高</dd></div><div class="stat"><dt>下次檢查</dt><dd>美東時間2026-12-18 14:30（收盤前30分鐘，觀察尾盤走勢與成交量）</dd></div></dl>
+
+<p><strong>觀察條件</strong>:</p>
+
+<ul>
+<li>觀察條件1：股價是否回落至$2.95（MA20）以下並獲得支撐——若有效支撐則關注均線修復進度</li>
+<li>觀察條件2：成交量是否出現明顯放大（超過昨日均量）——無量反彈不可信，放量才有參考價值</li>
+<li>觀察條件3：大盤是否維持強勢——若納指轉跌，RXRX跟跌機率極高，需立即執行減倉</li>
+</ul>
+
+<p><strong>置信度理由</strong>: 置信度低：行情資料為fallback降級，技術資料部分可用（intraday_realtime_overlay），籌碼資料完全缺失，新聞資料缺失，綜合資料品質75/100，盤中判斷存在較大不確定性。</p>
+
+<p><strong>資料限制</strong>:</p>
+
+<ul>
+<li>行情資料為fallback降級，即時價格存在偏差風險，當前顯示價格$3.10僅供參考</li>
+<li>籌碼分佈資料完全缺失，無法評估獲利盤壓力和平均持倉成本</li>
+<li>新聞資料缺失，無法排查近期重大利空事件（如減持、臨床失敗等）</li>
+<li>量比和換手率資料缺失，量能分析僅依賴相對昨日變化量，精度有限</li>
+<li>quote: fallback</li>
+</ul>
+
+<h3>🎯 作戰計劃</h3>
+
+<p><strong>📍 操作點位</strong></p>
+
+<div class="table-wrap"><table>
+<thead>
+<tr>
+  <th>操作點位</th>
+  <th>當前價</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>🎯 理想買入點</td>
+  <td>$2.95元（回踩MA20附近，需確認均線重新多頭排列）</td>
+</tr>
+<tr>
+  <td>🔵 次優買入點</td>
+  <td>$2.93元（MA10附近，需量能配合放量確認）</td>
+</tr>
+<tr>
+  <td>🛑 止損位</td>
+  <td>$2.85元（跌破MA5下方約1%，或較當前價下跌約8%）</td>
+</tr>
+<tr>
+  <td>🎊 目標位</td>
+  <td>$3.16元（今日盤中高點/短期壓力位）；若趨勢反轉確認可看$3.50</td>
+</tr>
+</tbody>
+</table></div>
+
+<p><strong>💰 倉位建議</strong>: 建議倉位：0成（空倉觀望）；持倉者減至2成以內</p>
+
+<ul>
+<li>建倉策略: 嚴禁當前價位追高；等待股價回落至$2.93-$2.95區間，且MA5>MA10>MA20多頭排列重新確認後，可小倉試探性建倉，首倉不超過2成。</li>
+<li>風控策略: 任何買入必須設定止損$2.85，單筆最大虧損控制在5%以內；持倉者今日逢高減倉，不設目標價追漲，以保護本金為首要任務。</li>
+</ul>
+
+<p><strong>✅ 檢查清單</strong></p>
+
+<ul>
+<li>❌ 檢查項1：多頭排列——當前為空頭排列（MA5&lt;MA10&lt;MA20），不滿足買入條件</li>
+<li>❌ 檢查項2：乖離率合理——當前乖離MA5達+8.58%，遠超5%紅線，嚴禁追高</li>
+<li>⚠️ 檢查項3：量能配合——今日縮量上漲（成交量僅昨日0.25倍），量能嚴重不足，反彈可信度低</li>
+<li>⚠️ 檢查項4：無重大利空——訊息面空白無法確認，但基本面持續虧損為結構性風險</li>
+<li>⚠️ 檢查項5：籌碼健康——籌碼資料缺失，無法判斷，視為不確定風險</li>
+<li>❌ 檢查項6：PE估值合理——公司持續虧損，PE無意義（N/A），ROE為-48.7%，估值風險較高</li>
+</ul>
+
+<h3>🎯 訊號歸因分析</h3>
+
+<p><strong>歸因權重</strong>:</p>
+
+<ul>
+<li>📈 技術指標: 65%</li>
+<li>📰 新聞輿情: 5%</li>
+<li>📊 基本面: 20%</li>
+<li>🌐 市場環境: 10%</li>
+</ul>
+
+<p><strong>🐂 最強看多訊號</strong>: 大盤VIX回落、市場風險偏好修復帶來的短線情緒提振<br />
+<strong>🐻 最強看空訊號</strong>: 空頭排列（MA5&lt;MA10&lt;MA20）疊加乖離率+8.58%嚴重超標，系統評分僅21/100</p>
+
+<h3>💼 財務摘要</h3>
+
+<dl class="stats"><div class="stat"><dt>報告期</dt><dd>2026-09-30</dd></div><div class="stat"><dt>營業收入</dt><dd>1855.20 萬美元</dd></div><div class="stat"><dt>歸母淨利潤</dt><dd>-1.19 億美元</dd></div><div class="stat"><dt>經營現金流</dt><dd>-7740.60 萬美元</dd></div><div class="stat"><dt>ROE</dt><dd>-48.72%</dd></div><div class="stat"><dt>營收同比</dt><dd>258.49%</dd></div><div class="stat"><dt>淨利同比</dt><dd>26.64%</dd></div><div class="stat"><dt>毛利率</dt><dd>0.00%</dd></div></dl>
+
+<h3>💵 股東回報</h3>
+
+<dl class="stats"><div class="stat"><dt>近12月每股現金分紅(稅前)</dt><dd>0.0000 美元</dd></div><div class="stat"><dt>近12月分紅次數</dt><dd>0</dd></div><div class="stat"><dt>TTM 股息率</dt><dd>0.00%</dd></div><div class="stat"><dt>最近除息日</dt><dd>N/A</dd></div></dl>
+
+<h3>🧩 關聯板塊</h3>
+
+<p>Healthcare / Biotechnology</p>
+
+<p><em>📋 資料來源：資料來源：分析上下文包（pack_version=1.0）；行情資料：fallback降級（即時性存疑）；日線資料：storage.get_analysis_context（最新完整日線2026-12-17）；技術資料：部分可用（intraday_realtime_overlay）；籌碼資料：缺失；基本面資料：realtime_quote；新聞資料：缺失；大盤摘要：market_review_runtime（不可信背景資料）。綜合資料品質評分75/100。</em></p>
+</section>
+<section class="card">
+<p><em>報告生成時間：2026-12-18 16:30:20</em><br />
+<em>分析模型：claude-sonnet-4-6</em></p>
+</section>
+<p class="foot">內容由 AI 依公開資料自動產生，僅供參考，不構成投資建議。</p>
+</main>
+</body>
+</html>
